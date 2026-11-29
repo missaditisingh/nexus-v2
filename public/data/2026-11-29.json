@@ -1,0 +1,555 @@
+{
+  "date": "2026-11-29",
+  "label": "Today",
+  "lastUpdated": "2026-11-29T14:43:30.559Z",
+  "agentLog": [
+    {
+      "timestamp": "14:42:25",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit e7b04fd: \"chore(data): auto-publish daily briefing [2026-11-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:42:25",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:42:30",
+      "module": "SCOUT",
+      "message": "Scouted 108 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:42:30",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:42:30",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 75 off-beat/redundant wires. 33 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:42:30",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:42:30",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:43:30",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 22 items (15 via LLM, 7 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 17519. Est cost: $0.00340.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:43:30",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:43:30",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (22 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:43:30",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-11-29 live (22 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [],
+        "research": [
+          {
+            "id": "ai-venture-research-20261129-5",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "Attack Policy Choices Mislead AI Safety Monitor Evaluations",
+            "summary": "An evaluation of an ex-production OpenAI monitor showed false negative rates ranging from 0.5% to 23.0% depending on the attack policy method and optimization level. Results transferred to a held-out GPT-5.4 target monitor, demonstrating that basic attack proxies can give false confidence in monitor strength. Justifying whether these proxy attack policies accurately reflect deployment performance remains an open problem.",
+            "tag": "MONITOR_EVALS",
+            "url": "http://arxiv.org/abs/2611.34934v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 8.8,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261129-15",
+            "source": "MIT Tech Review AI",
+            "date": "2026-11-23",
+            "headline": "Philosopher questions Anthropic's AI consciousness risk factor argument",
+            "summary": "Anthropic listed the possibility of AI sentience as an investment risk factor prior to going public. However, a legendary philosopher remains unconvinced by this consciousness argument.",
+            "tag": "AI-VENTURE",
+            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.7
+            }
+          },
+          {
+            "id": "ai-venture-research-20261129-12",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "Researchers Introduce Mixture-of-Loops Transformer to Balance Expressivity and Efficiency",
+            "summary": "The Mixture-of-Loops Transformer (MoLT) uses keys and values as memory for selective reuse across depths and loops to improve upon standard looped Transformers. Pretraining evaluations show that U-shaped MoLT outperforms baseline models across various token scales, delivering higher token efficiency and improved perplexity and accuracy.",
+            "tag": "AI-VENTURE",
+            "url": "http://arxiv.org/abs/2611.34923v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261129-17",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "Can image generation help visual reasoning? An empirical study",
+            "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2611.34935v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261129-18",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "A gene informed benchmark for BioScoring of pathology foundation models",
+            "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2611.34930v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261129-14",
+            "source": "The Verge AI",
+            "date": "2026-11-25",
+            "headline": "Amazon and Meta discuss ending Muse AI shopping block",
+            "summary": "Amazon is in talks regarding potentially allowing Meta's Muse AI agent to shop on its online marketplace. The discussions focus on product recommendations and the impact on Amazon's advertising revenue.",
+            "tag": "AI-VENTURE",
+            "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 6.5
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261129-1",
+            "source": "FTC Press",
+            "date": "2026-11-24",
+            "headline": "SHEIN Agrees to Pay $100 Million Over FTC Deception Allegations",
+            "summary": "SHEIN will pay $100 million in consumer redress to settle Federal Trade Commission allegations of unfair and deceptive practices. The agency alleged the retailer suppressed negative reviews, broke shipping promises, and made deceptive supply chain and cotton-origin claims while generating billions. The FTC also cited SHEIN for making it unreasonably difficult for millions of consumers to resolve purchase issues.",
+            "tag": "REGULATION",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 8.2,
+              "relevance": 8.8,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261129-3",
+            "source": "FTC Press",
+            "date": "2026-11-25",
+            "headline": "FTC Prohibits Anticompetitive Entanglements Between Beretta and Sturm Ruger",
+            "summary": "The Federal Trade Commission has finalized an order addressing antitrust concerns related to a stock purchase agreement between firearm manufacturers Beretta Holding S.A. and Sturm, Ruger & Co. Inc. The action resolves regulatory issues by formally prohibiting anticompetitive entanglements between the two companies.",
+            "tag": "ANTITRUST",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261129-4",
+            "source": "FTC Press",
+            "date": "2026-11-25",
+            "headline": "FTC Narrows 2018 Northrop Grumman Order Scope to Solid Rocket Motors",
+            "summary": "The Federal Trade Commission has modified a 2018 order related to Northrop Grumman Corporation's acquisition of defense contractor Orbital ATK. The updated order narrows its regulatory scope to apply strictly to missile competitions involving large solid rocket motors.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261129-21",
+            "source": "MarketWatch Top",
+            "date": "2026-11-29",
+            "headline": "A stock-market bottom could be forming — but the Fed remains a wild card",
+            "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261129-22",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-11-27",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-11-27.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261129-9",
+            "source": "ScienceDaily",
+            "date": "2026-11-29",
+            "headline": "Protein acts as molecular brake restricting damaged nerve fiber regeneration",
+            "summary": "Mount Sinai scientists have discovered a hidden molecular brake that restricts the regeneration of damaged nerve fibers. Releasing this brake improved movement and sensory recovery in injured mice, raising hopes for new treatments for spinal cord injuries and other neurological conditions.",
+            "tag": "NEUROSCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261129-11",
+            "source": "ScienceDaily",
+            "date": "2026-11-28",
+            "headline": "Yale Researchers Discover Calorie Restriction Lowers Anti-Aging Immune Protein",
+            "summary": "Yale scientists found that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation. This reduction appears to occur independently of weight loss, suggesting that blocking the protein could potentially mimic the health benefits of eating less.",
+            "tag": "FRONTIER",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "science-frontier-20261129-13",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "Neural Network Decoders Improve Qubit Loss Handling in Quantum Codes",
+            "summary": "Researchers have developed a loss-aware convolutional neural-network decoder framework to address computational complexity challenges in simulating and decoding qubit loss for high-rate qLDPC codes. Enabled by a novel sampler called slim, the decoder matches expensive most-likely error decoder accuracy at lower latency on the surface code. Furthermore, studies on the bivariate bicycle code demonstrate significantly enhanced sub-threshold error rate scaling and lower logical error rates for loss-dominated models.",
+            "tag": "QUANTUM",
+            "url": "http://arxiv.org/abs/2611.34891v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261129-19",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "Schrödinger's Legacy: The Wave Function and Quantum Reality",
+            "summary": "The article discusses how Schrödinger arrived at the formulation of wave mechanics and his legacy on the philosophy of quantum mechanics, focusing in particular on the metaphysics of the wave function. Schrödinger's interpretation of the wave function as electron charge density is generally dismissed or presented only as a curious historical example in the literature. On a closer look, however, while this interpretation was eventually abandoned in favor of Born's statistical interpretation, Schrödinger's idea survived in modern realist approaches to the wave function, such as the mass-density approach and the multi-field interpretation.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2611.34895v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261129-20",
+            "source": "arXiv Preprint",
+            "date": "2026-11-25",
+            "headline": "Transition Path Sampling for Rare Events in Non-Markovian Open Quantum Systems",
+            "summary": "Rare transitions govern the dynamics of many open quantum systems, but their probabilities and rates are difficult to calculate. Transition path sampling (TPS) of quantum systems has so far been limited to Markovian, perturbative descriptions. Here, we formulate TPS for non-Markovian quantum state diffusion, which is exact for Gaussian baths, extending it to non-Markovian and strongly coupled open quantum systems.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2611.34883v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261129-16",
+            "source": "Wired Culture",
+            "date": "2026-11-24",
+            "headline": "Inside the Chinese City Where Furniture Dupes Are Made",
+            "summary": "Across social media, influencers share the fake luxury pieces they got directly from China—for one-tenth the price. Here’s where that viral sofa came from.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261129-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-29",
+            "headline": "Prediction Markets Achieve High Accuracy But Fail To Deliver Promised Social Benefits",
+            "summary": "Although prediction markets have proven more accurate than traditional experts, real-world decision-makers rarely use their data to manage economic or social risks. Instead of fulfilling academics' vision of broad social utility, platforms like Kalshi derive most revenue from sports and short-term financial gambling. Consequently, early academic advocates remain conflicted over whether these markets provide meaningful societal value.",
+            "tag": "PREDICTION_MKT",
+            "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 7.5,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261129-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-28",
+            "headline": "Underdog Houthi forces gain strategic advantage over Saudi Arabia using cheap weapons",
+            "summary": "Despite Saudi Arabia's immense investment in advanced Western weaponry, Houthi rebels have utilized simpler artillery, drones, and adapted components to target critical economic infrastructure. The conflict demonstrates how agile, self-sufficient militant forces can put wealthier powers on the defensive using cost-effective armaments. Consequently, major powers are observing these tactics as a potential indicator of future warfare dynamics.",
+            "tag": "CONFLICT",
+            "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9.8,
+              "relevance": 8.5,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "culture-voices-20261129-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-27",
+            "headline": "A Curated Holiday Gift Guide for Navigating the AI Apocalypse",
+            "summary": "This article explores how gifting can help people navigate the subtle, ongoing societal shifts brought on by artificial intelligence rather than a total extinction event. By focusing on practical items that counter threats like misinformation, the decline of expertise, and lost serendipity, the text reframes holiday shopping as a way to defend against modern technological erosion.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261129-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-28",
+            "headline": "Conservative Nonprofits Weaponize the Civil Rights Act of 1866 Against Minority Programs",
+            "summary": "Following the Supreme Court's 2023 affirmative action decision, conservative nonprofits have launched lawsuits using the Civil Rights Act of 1866 to target scholarships, grants, and professional directories intended for minority Americans. These groups argue that programs benefiting racial minorities violate the statute's contract provisions, prompting widespread legal challenges and preemptive changes by corporations and organizations. Despite persisting racial wealth gaps and disparities in funding, courts are now grappling with these legal challenges to race-conscious programs.",
+            "tag": "CIVIL RIGHTS",
+            "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 7.4,
+              "relevance": 9.2,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "culture-voices-20261129-10",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-26",
+            "headline": "Adopting the Scandinavian Compromise to Balance Economic Dynamism and Inclusion",
+            "summary": "America faces dual crises of economic dynamism and social inclusion, which have fueled widespread psychological distress, pessimism, and political polarization. By looking to Scandinavian models, the nation could potentially combine generous welfare and social insurance policies with aggressive free-market reforms and labor flexibility. Achieving this compromise requires both progressives and conservatives to abandon partisan delusions of total victory and accept policies outside their traditional comfort zones.",
+            "tag": "SCANDINAVIA",
+            "url": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 6.7
+            }
+          }
+        ]
+      }
+    }
+  }
+}
