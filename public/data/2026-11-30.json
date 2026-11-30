@@ -1,0 +1,516 @@
+{
+  "date": "2026-11-30",
+  "label": "Today",
+  "lastUpdated": "2026-11-30T06:15:09.778Z",
+  "agentLog": [
+    {
+      "timestamp": "06:12:53",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 3f0090f: \"feat(pipeline): gate publishing on edition validit\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:12:53",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:13:04",
+      "module": "SCOUT",
+      "message": "Scouted 85 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:13:04",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:13:05",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 63 off-beat/redundant wires. 22 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:13:05",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:13:05",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:15:09",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 20 items (10 via LLM, 10 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 14730. Est cost: $0.00271.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:15:09",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:15:09",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (20 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "06:15:09",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-11-30 live (20 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261130-10",
+            "source": "TechCrunch AI",
+            "date": "2026-11-29",
+            "headline": "Indian AI startup Rocket shuts down after funding cancellation",
+            "summary": "Rocket, an Indian competitor to Lovable and Replit backed by Accel and Salesforce Ventures, is shutting down operations. The startup stated it was left with only months of runway after investors canceled a planned funding round.",
+            "tag": "AI-VENTURE",
+            "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261130-14",
+            "source": "TechCrunch AI",
+            "date": "2026-11-29",
+            "headline": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+            "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261130-12",
+            "source": "MIT Tech Review AI",
+            "date": "2026-11-23",
+            "headline": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+            "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing.",
+            "tag": "RESEARCH",
+            "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261130-11",
+            "source": "The Verge AI",
+            "date": "2026-11-25",
+            "headline": "Amazon is reportedly in talks to end Muse AI shopping block",
+            "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, […].",
+            "tag": "EARNINGS",
+            "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261130-15",
+            "source": "The Verge AI",
+            "date": "2026-11-29",
+            "headline": "Jensen Huang scheduled to testify before Congress this week",
+            "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261130-1",
+            "source": "FTC Press",
+            "date": "2026-11-24",
+            "headline": "SHEIN Pays $100 Million to Settle FTC Allegations of Deceptive Practices",
+            "summary": "SHEIN agreed to pay $100 million in consumer redress to settle Federal Trade Commission allegations regarding deceptive practices. The agency alleged the retailer suppressed negative reviews, broke shipping promises, and made deceptive supply chain and cotton-origin claims. Additionally, the FTC cited SHEIN for making it unreasonably difficult for consumers to resolve purchase issues.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 8.2,
+              "relevance": 9,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261130-3",
+            "source": "FTC Press",
+            "date": "2026-11-25",
+            "headline": "FTC Finalizes Order to Prevent Anticompetitive Entanglements Between Beretta and Ruger",
+            "summary": "The Federal Trade Commission has finalized an order addressing antitrust concerns involving firearm manufacturers Beretta Holding S.A. and Sturm, Ruger & Co. Inc. The action resolves issues stemming from a stock purchase agreement by prohibiting anticompetitive entanglements between the companies.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261130-4",
+            "source": "FTC Press",
+            "date": "2026-11-25",
+            "headline": "FTC Narrows Scope of Northrop Grumman 2018 Acquisition Order",
+            "summary": "The Federal Trade Commission modified a 2018 order regarding Northrop Grumman Corporation's acquisition of aerospace contractor Orbital ATK. The action narrows the order's scope to apply exclusively to missile competitions involving large solid rocket motors. This ruling grants in part and denies in part a petition filed by Northrop Grumman.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.2,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261130-17",
+            "source": "MarketWatch Top",
+            "date": "2026-11-29",
+            "headline": "A stock-market bottom could be forming — but the Fed remains a wild card",
+            "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261130-20",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-11-27",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-11-27.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261130-9",
+            "source": "ScienceDaily",
+            "date": "2026-11-30",
+            "headline": "Anti-aging supplement improves blood vessel function and reduces blood pressure",
+            "summary": "A six-month clinical trial showed that a nutritional supplement targeting aging mechanisms improved blood vessel function, reduced arterial stiffness, and lowered blood pressure. Certain improvements were observed within just one hour of the initial dose.",
+            "tag": "FRONTIER",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261130-16",
+            "source": "Phys.org",
+            "date": "2026-11-29",
+            "headline": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+            "summary": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quantum arrival-time problem, and it concerns the probabilities of different arrival times, rather than predicting exactly when a particle will arrive.",
+            "tag": "PHYSICS",
+            "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.7
+            }
+          },
+          {
+            "id": "science-frontier-20261130-18",
+            "source": "Phys.org",
+            "date": "2026-11-29",
+            "headline": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+            "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in their surroundings, which can lead to errors.",
+            "tag": "PHYSICS",
+            "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.4
+            }
+          },
+          {
+            "id": "science-frontier-20261130-19",
+            "source": "Phys.org",
+            "date": "2026-11-29",
+            "headline": "Bumblebee workers housed alone lived three times longer than their nestmates",
+            "summary": "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumblebee workers that were given a box of their own typically lived three times as long as those that stayed in the nest. Many of the bees in these boxes even raised sons.",
+            "tag": "SCIENCE",
+            "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.4
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261130-13",
+            "source": "Wired Culture",
+            "date": "2026-11-24",
+            "headline": "Inside the Chinese City Where Furniture Dupes Are Made",
+            "summary": "Across social media, influencers share the fake luxury pieces they got directly from China—for one-tenth the price. Here’s where that viral sofa came from.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261130-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-29",
+            "headline": "Prediction markets deliver accurate forecasts but pivot heavily toward sports gambling",
+            "summary": "While modern prediction markets produce highly accurate forecasts, real-world institutions rarely use their data to make decisions or hedge risks. Instead, platforms generate the vast majority of their revenue from short-term financial bets and sports gambling. Consequently, early advocates note that the societal benefits once envisioned for these markets have largely failed to materialize.",
+            "tag": "ECONOMICS",
+            "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 8,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "culture-voices-20261130-5",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-28",
+            "headline": "Houthi Forces Gain Upper Hand Against Saudis Using Low-Cost Weapons",
+            "summary": "Houthi rebels are utilizing cheap, adapted drones and homebuilt missiles to successfully strike Saudi Arabia's critical infrastructure. The Saudis' reliance on high-cost American weapon systems leaves them vulnerable to cost-effective, long-term attrition. This shift highlights how underdog militaries can effectively challenge larger, technologically advanced powers.",
+            "tag": "FUTURE_WARFARE",
+            "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9.8,
+              "relevance": 7.5,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261130-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-27",
+            "headline": "A curated holiday shopping guide to navigating the societal shifts caused by artificial intelligence.",
+            "summary": "Rather than a total extinction event, an AI apocalypse is more likely to change ordinary life through the erosion of shared reality, expertise, and human connection. This text proposes thoughtful, practical gifts—ranging from film cameras and library cards to analog tools and physical maps—to help people navigate these digital threats.",
+            "tag": "AI_CULTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "culture-voices-20261130-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-28",
+            "headline": "Conservative Nonprofits Weaponize the Civil Rights Act of 1866 Against Minority Programs",
+            "summary": "Following the Supreme Court's 2023 affirmative action ruling, conservative groups are using the Civil Rights Act of 1866 to challenge scholarships, grants, discounts, and professional directories intended for minority Americans. Activists argue these race-conscious programs violate contract provisions, forcing corporations and organizations to alter or drop criteria designed to address persistent wealth and funding gaps.",
+            "tag": "CIVIL_RIGHTS",
+            "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 7.4,
+              "relevance": 9.2,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "culture-voices-20261130-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-26",
+            "headline": "Adapting Scandinavian Economic Models to Overcome American Polarization",
+            "summary": "The author proposes a bipartisan compromise inspired by Scandinavian economic models, which successfully combine robust welfare systems with aggressive free-market policies. By blending progressive inclusion goals like child care and social insurance with conservative dynamism goals like deregulation and low investment taxes, the United States can address its economic stagnation and class division. Implementing this model requires rejecting the delusion that either political party will achieve total victory and instead embracing a dual commitment to security and agency.",
+            "tag": "POLICY_REFORM",
+            "url": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 6.7
+            }
+          }
+        ]
+      }
+    }
+  }
+}
