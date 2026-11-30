@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
+import { validateEdition, reportVerdict } from './validate-edition.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1670,6 +1671,18 @@ function publish(dayDigest, agentLog) {
   const today = dayDigest.date;
   const targetFile = path.resolve(PUBLIC_DATA_DIR, `${today}.json`);
   const indexFile = path.resolve(PUBLIC_DATA_DIR, 'index.json');
+
+  // --- PUBLISH GATE ---------------------------------------------------------
+  // Runs before the success log entry, before the file is written, and before
+  // any git call. A rejected edition leaves the repo untouched and exits
+  // non-zero so the Action goes red.
+  const verdict = validateEdition(dayDigest);
+  reportVerdict(verdict);
+  if (!verdict.ok) {
+    process.exit(1);
+  }
+  // --------------------------------------------------------------------------
+
 
   // Count items in new digest
   let newTotalItems = 0;
