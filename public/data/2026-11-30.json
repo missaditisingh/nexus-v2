@@ -1,72 +1,78 @@
 {
   "date": "2026-11-30",
   "label": "Today",
-  "lastUpdated": "2026-11-30T06:15:09.778Z",
+  "lastUpdated": "2026-11-30T17:41:51.274Z",
   "agentLog": [
     {
       "timestamp": "06:12:53",
-      "module": "SCOUT",
-      "message": "Pipeline active on commit 3f0090f: \"feat(pipeline): gate publishing on edition validit\"",
+      "module": "SYSTEM",
+      "message": "Earlier runs today: 11 prior audit records archived from previous execution cycles.",
       "status": "ok"
     },
     {
-      "timestamp": "06:12:53",
+      "timestamp": "17:41:01",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit ebc6e4a: \"chore(data): auto-publish daily briefing [2026-11-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:41:01",
       "module": "SCOUT",
       "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
       "status": "ok"
     },
     {
-      "timestamp": "06:13:04",
+      "timestamp": "17:41:10",
       "module": "SCOUT",
-      "message": "Scouted 85 candidate signals across 5 beats (all within 7-day window).",
+      "message": "Scouted 110 candidate signals across 5 beats (all within 7-day window).",
       "status": "ok"
     },
     {
-      "timestamp": "06:13:04",
+      "timestamp": "17:41:10",
       "module": "RANK",
       "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
       "status": "ok"
     },
     {
-      "timestamp": "06:13:05",
+      "timestamp": "17:41:10",
       "module": "RANK",
-      "message": "Deduplication & relevance floor dropped 63 off-beat/redundant wires. 22 candidates evaluated.",
+      "message": "Deduplication & relevance floor dropped 64 off-beat/redundant wires. 46 candidates evaluated.",
       "status": "ok"
     },
     {
-      "timestamp": "06:13:05",
+      "timestamp": "17:41:10",
       "module": "SYNTH",
       "message": "Selecting candidates clearing quality floor for synthesis.",
       "status": "ok"
     },
     {
-      "timestamp": "06:13:05",
+      "timestamp": "17:41:11",
       "module": "SYNTH",
       "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
       "status": "ok"
     },
     {
-      "timestamp": "06:15:09",
+      "timestamp": "17:41:51",
       "module": "SYNTH",
-      "message": "Synthesis complete for 20 items (10 via LLM, 10 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 14730. Est cost: $0.00271.",
+      "message": "Synthesis complete for 30 items (15 via LLM, 15 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 33716. Est cost: $0.00578.",
       "status": "ok"
     },
     {
-      "timestamp": "06:15:09",
+      "timestamp": "17:41:51",
       "module": "EDITOR",
       "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
       "status": "ok"
     },
     {
-      "timestamp": "06:15:09",
+      "timestamp": "17:41:51",
       "module": "EDITOR",
-      "message": "Enforced strict 5-item column quotas across all beats (20 total dispatches).",
+      "message": "Daily merge: retained existing dispatches, integrated new signals, enforced strict 5-item column quotas.",
       "status": "ok"
     },
     {
-      "timestamp": "06:15:09",
+      "timestamp": "17:41:51",
       "module": "PUBLISH",
-      "message": "Artifacts committed to /public/data/. Edition 2026-11-30 live (20 dispatches).",
+      "message": "Artifacts committed to /public/data/. Edition 2026-11-30 live (33 dispatches).",
       "status": "ok"
     }
   ],
@@ -74,6 +80,26 @@
     "ai-venture": {
       "columns": {
         "venture": [
+          {
+            "id": "ai-venture-venture-20261130-25",
+            "source": "TechCrunch AI",
+            "date": "2026-11-30",
+            "headline": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+            "summary": "The eight-months-old startup Nuvacore has raised a $200 million Series A funding round. The investment was led by Coatue and brings the company's valuation to $2.2 billion.",
+            "tag": "AI-VENTURE",
+            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 7.6
+            }
+          },
           {
             "id": "ai-venture-venture-20261130-10",
             "source": "TechCrunch AI",
@@ -92,6 +118,26 @@
               "magnitude": 4.2,
               "relevance": 9.5,
               "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261130-35",
+            "source": "TechCrunch AI",
+            "date": "2026-11-30",
+            "headline": "This startup uses AI to predict building and bridge collapses from space",
+            "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
             }
           },
           {
@@ -117,6 +163,86 @@
         ],
         "research": [
           {
+            "id": "ai-venture-research-20261130-23",
+            "source": "arXiv Preprint",
+            "date": "2026-11-27",
+            "headline": "New Benchmark Tests AI Agents on Direct Neural Network Debugging",
+            "summary": "Bench the Weights evaluates whether coding agents can directly read and edit public pretrained network weights without gradients. The benchmark features 42 problems with targeted bugs, where frontier models like GPT-6.2 Astra recover up to 80% of lost performance. Performance scales with additional time and varies significantly across different model releases.",
+            "tag": "AI_RESEARCH",
+            "url": "http://arxiv.org/abs/2611.37936v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261130-29",
+            "source": "arXiv Preprint",
+            "date": "2026-11-27",
+            "headline": "CogACT2 achieves strong robotic manipulation using simple VLA architecture",
+            "summary": "Researchers present CogACT2, a 2.4B-parameter vision-language-action model that combines a vision-language model with an action transformer. The model utilizes curated heterogeneous robot demonstrations and ImageAct supervision to achieve strong performance across simulation benchmarks and real robots.",
+            "tag": "ROBOTICS",
+            "url": "http://arxiv.org/abs/2611.37948v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261130-31",
+            "source": "arXiv Preprint",
+            "date": "2026-11-27",
+            "headline": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+            "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vectors from samples taken at fixed time lags.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2611.37938v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261130-34",
+            "source": "arXiv Preprint",
+            "date": "2026-11-27",
+            "headline": "Native Position Reindexing for Sparse Attention",
+            "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2611.37952v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
             "id": "ai-venture-research-20261130-12",
             "source": "MIT Tech Review AI",
             "date": "2026-11-23",
@@ -139,6 +265,66 @@
         ],
         "titans": [
           {
+            "id": "ai-venture-titans-20261130-26",
+            "source": "The Verge AI",
+            "date": "2026-11-30",
+            "headline": "Amazon Launches New Office Apps to Challenge Microsoft and Google",
+            "summary": "Amazon Web Services has introduced Quick Docs, Quick Sheets, and Quick Slides to rival Microsoft 365 and Google Workspace. The new office suite is designed to support collaboration between people and agents in the cloud.",
+            "tag": "AI-VENTURE",
+            "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261130-30",
+            "source": "The Verge AI",
+            "date": "2026-11-30",
+            "headline": "Nvidia to enhance compliance operations and create three new executive roles",
+            "summary": "Nvidia CEO Jensen Huang announced plans to enhance compliance, training, and operations processes to prevent banned countries from accessing advanced AI chips. To achieve this, the company is creating three new executive positions: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security.",
+            "tag": "REGULATION",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261130-33",
+            "source": "The Verge AI",
+            "date": "2026-11-30",
+            "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+            "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […].",
+            "tag": "PARTNERSHIP",
+            "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 7.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.7
+            }
+          },
+          {
             "id": "ai-venture-titans-20261130-11",
             "source": "The Verge AI",
             "date": "2026-11-25",
@@ -159,13 +345,13 @@
             }
           },
           {
-            "id": "ai-venture-titans-20261130-15",
+            "id": "ai-venture-titans-20261130-36",
             "source": "The Verge AI",
-            "date": "2026-11-29",
-            "headline": "Jensen Huang scheduled to testify before Congress this week",
-            "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […].",
+            "date": "2026-11-30",
+            "headline": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+            "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.",
             "tag": "TITANS",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
             "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
             "beat": "ai-venture",
             "column": "titans",
@@ -174,8 +360,8 @@
               "corroboration": 6.5,
               "novelty": 5.2,
               "magnitude": 4.2,
-              "relevance": 6.5,
-              "total": 6.1
+              "relevance": 7.8,
+              "total": 6.3
             }
           }
         ]
@@ -253,6 +439,46 @@
       "columns": {
         "macro": [
           {
+            "id": "markets-macro-20261130-40",
+            "source": "MarketWatch Top",
+            "date": "2026-11-30",
+            "headline": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+            "summary": "Palantir is among the most notable AI gainers, with its shares vastly outperforming the S&P 500 in the years since ChatGPT burst onto the scene.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          },
+          {
+            "id": "markets-macro-20261130-41",
+            "source": "MarketWatch Top",
+            "date": "2026-11-30",
+            "headline": "These were the worst-performing stocks during a November marked by market mood swings",
+            "summary": "The month also had its share of winners among the S&P 500, led by AppLovin’s 81% gain.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          },
+          {
             "id": "markets-macro-20261130-17",
             "source": "MarketWatch Top",
             "date": "2026-11-29",
@@ -302,6 +528,46 @@
       "columns": {
         "frontier": [
           {
+            "id": "science-frontier-20261130-27",
+            "source": "Nature News",
+            "date": "2026-11-30",
+            "headline": "Biologists are increasingly adopting and utilizing quantum computers",
+            "summary": "Biologists are learning to love and utilize quantum computers in their work. This development highlights the growing intersection between quantum computing technology and biological research.",
+            "tag": "BIOLOGY",
+            "url": "https://www.nature.com/articles/d41586-026-03882-7",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "science-frontier-20261130-28",
+            "source": "Nature News",
+            "date": "2026-11-30",
+            "headline": "Frances Arnold wins award for bridging gaps in biology's infinite library",
+            "summary": "Frances Arnold's award-winning work was inspired by the gaps found within biology's infinite library. Her research navigates these unexplored biological spaces to drive scientific advancement.",
+            "tag": "BIOTECH",
+            "url": "https://www.nature.com/articles/d41586-026-03883-6",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.5
+            }
+          },
+          {
             "id": "science-frontier-20261130-9",
             "source": "ScienceDaily",
             "date": "2026-11-30",
@@ -322,63 +588,43 @@
             }
           },
           {
-            "id": "science-frontier-20261130-16",
-            "source": "Phys.org",
-            "date": "2026-11-29",
-            "headline": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
-            "summary": "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quantum arrival-time problem, and it concerns the probabilities of different arrival times, rather than predicting exactly when a particle will arrive.",
-            "tag": "PHYSICS",
-            "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+            "id": "science-frontier-20261130-32",
+            "source": "ScienceDaily",
+            "date": "2026-11-30",
+            "headline": "A single injection could help stop osteoarthritis in its tracks",
+            "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage destruction, but its levels diminish as the disease advances. In animal experiments, a single gene therapy injection produced long-lasting cartilage protection and pain relief.",
+            "tag": "BIOTECH",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
             "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
             "beat": "science",
             "column": "frontier",
             "scores": {
-              "authority": 7.6,
-              "corroboration": 3,
+              "authority": 7.5,
+              "corroboration": 9.2,
               "novelty": 5.2,
               "magnitude": 4.2,
-              "relevance": 8.8,
-              "total": 5.7
+              "relevance": 7.8,
+              "total": 6.8
             }
           },
           {
-            "id": "science-frontier-20261130-18",
-            "source": "Phys.org",
-            "date": "2026-11-29",
-            "headline": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
-            "summary": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in their surroundings, which can lead to errors.",
+            "id": "science-frontier-20261130-37",
+            "source": "arXiv Preprint",
+            "date": "2026-11-27",
+            "headline": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
+            "summary": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic Rényi measurement, where integer-order entropies are determined by the expectation value of cyclic shift operators on renormalized sites at the edge of causal-cone tensor networks for the subsystem boundary.",
             "tag": "PHYSICS",
-            "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+            "url": "http://arxiv.org/abs/2611.37950v1",
             "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
             "beat": "science",
             "column": "frontier",
             "scores": {
-              "authority": 7.6,
+              "authority": 8.6,
               "corroboration": 3,
               "novelty": 5.2,
               "magnitude": 4.2,
-              "relevance": 6.5,
-              "total": 5.4
-            }
-          },
-          {
-            "id": "science-frontier-20261130-19",
-            "source": "Phys.org",
-            "date": "2026-11-29",
-            "headline": "Bumblebee workers housed alone lived three times longer than their nestmates",
-            "summary": "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumblebee workers that were given a box of their own typically lived three times as long as those that stayed in the nest. Many of the bees in these boxes even raised sons.",
-            "tag": "SCIENCE",
-            "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "science",
-            "column": "frontier",
-            "scores": {
-              "authority": 7.6,
-              "corroboration": 3,
-              "novelty": 5.2,
-              "magnitude": 4.2,
-              "relevance": 6.5,
-              "total": 5.4
+              "relevance": 7.8,
+              "total": 5.8
             }
           }
         ]
@@ -406,9 +652,69 @@
               "relevance": 6.5,
               "total": 6.2
             }
+          },
+          {
+            "id": "culture-industry-20261130-39",
+            "source": "Ars Technica",
+            "date": "2026-11-30",
+            "headline": "OpenAI says Apple is trying to crush its hardware ambitions",
+            "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.7
+            }
           }
         ],
         "voices": [
+          {
+            "id": "culture-voices-20261130-21",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Social Media and Drill Rap Fuel a Violent Cycle of D.C. Murders",
+            "summary": "Washington, D.C., is experiencing a severe surge in gun violence linked to neighborhood crews, social media taunts, and drill rap music. The rapid transmission of diss tracks and online humiliations accelerates real-time vendettas, trapping young artists in a lethal loop of retribution, prison, and death.",
+            "tag": "VIOLENCE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.8,
+              "relevance": 9.5,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "culture-voices-20261130-22",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Make corruption unprofitable by suing participants and stripping their ill-gotten gains.",
+            "summary": "President Trump and his allies have engaged in unprecedented self-dealing and pay-to-play governance, amassing billions while corporations reap favorable regulatory treatment and government contracts. Because criminal deterrents are inadequate due to expected pardons and Supreme Court decisions, a future administration and Congress must make corruption economically irrational. By utilizing legal tools like disgorgement, civil penalties, and contract cancellations, authorities can claw back profits and make participating in corruption more costly than it is profitable.",
+            "tag": "CORRUPTION",
+            "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 8.4
+            }
+          },
           {
             "id": "culture-voices-20261130-2",
             "source": "The Atlantic Ideas",
@@ -430,6 +736,26 @@
             }
           },
           {
+            "id": "culture-voices-20261130-24",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Geneticists scrutinize race realist claims as science fails to support them",
+            "summary": "Race realists argue that disparities among racial groups are genetically determined, citing recent genetic studies to gain influence among prominent figures. However, leading geneticists maintain there is no direct evidence that genes cause average IQ differences across populations, noting that environmental factors and misinterpretations of heritability drive these conclusions. Furthermore, experts emphasize that human dignity and equality remain independent of intelligence or genetic variations.",
+            "tag": "RACE_REALISM",
+            "url": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 7.7
+            }
+          },
+          {
             "id": "culture-voices-20261130-5",
             "source": "The Atlantic Ideas",
             "date": "2026-11-28",
@@ -447,66 +773,6 @@
               "magnitude": 9.8,
               "relevance": 7.5,
               "total": 7.6
-            }
-          },
-          {
-            "id": "culture-voices-20261130-6",
-            "source": "The Atlantic Ideas",
-            "date": "2026-11-27",
-            "headline": "A curated holiday shopping guide to navigating the societal shifts caused by artificial intelligence.",
-            "summary": "Rather than a total extinction event, an AI apocalypse is more likely to change ordinary life through the erosion of shared reality, expertise, and human connection. This text proposes thoughtful, practical gifts—ranging from film cameras and library cards to analog tools and physical maps—to help people navigate these digital threats.",
-            "tag": "AI_CULTURE",
-            "url": "https://www.theatlantic.com/ideas/2026/11/gift-guide-ai-apocalypse/689561/?utm_source=feed",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "culture",
-            "column": "voices",
-            "scores": {
-              "authority": 8.8,
-              "corroboration": 6.5,
-              "novelty": 9.4,
-              "magnitude": 4.2,
-              "relevance": 8.5,
-              "total": 7.5
-            }
-          },
-          {
-            "id": "culture-voices-20261130-7",
-            "source": "The Atlantic Ideas",
-            "date": "2026-11-28",
-            "headline": "Conservative Nonprofits Weaponize the Civil Rights Act of 1866 Against Minority Programs",
-            "summary": "Following the Supreme Court's 2023 affirmative action ruling, conservative groups are using the Civil Rights Act of 1866 to challenge scholarships, grants, discounts, and professional directories intended for minority Americans. Activists argue these race-conscious programs violate contract provisions, forcing corporations and organizations to alter or drop criteria designed to address persistent wealth and funding gaps.",
-            "tag": "CIVIL_RIGHTS",
-            "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "culture",
-            "column": "voices",
-            "scores": {
-              "authority": 8.8,
-              "corroboration": 6.5,
-              "novelty": 5.2,
-              "magnitude": 7.4,
-              "relevance": 9.2,
-              "total": 7.4
-            }
-          },
-          {
-            "id": "culture-voices-20261130-8",
-            "source": "The Atlantic Ideas",
-            "date": "2026-11-26",
-            "headline": "Adapting Scandinavian Economic Models to Overcome American Polarization",
-            "summary": "The author proposes a bipartisan compromise inspired by Scandinavian economic models, which successfully combine robust welfare systems with aggressive free-market policies. By blending progressive inclusion goals like child care and social insurance with conservative dynamism goals like deregulation and low investment taxes, the United States can address its economic stagnation and class division. Implementing this model requires rejecting the delusion that either political party will achieve total victory and instead embracing a dual commitment to security and agency.",
-            "tag": "POLICY_REFORM",
-            "url": "https://www.theatlantic.com/ideas/2026/11/scandinavia-inclusion-dynamism-welfare-sweden/689556/?utm_source=feed",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "culture",
-            "column": "voices",
-            "scores": {
-              "authority": 8.8,
-              "corroboration": 6.5,
-              "novelty": 5.2,
-              "magnitude": 4.2,
-              "relevance": 9,
-              "total": 6.7
             }
           }
         ]
