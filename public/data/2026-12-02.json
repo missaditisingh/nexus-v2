@@ -1,0 +1,454 @@
+{
+  "date": "2026-12-02",
+  "label": "Today",
+  "lastUpdated": "2026-12-02T00:40:03.629Z",
+  "agentLog": [
+    {
+      "timestamp": "00:39:19",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 5e65152: \"chore(data): auto-publish daily briefing [2026-11-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:39:19",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:39:26",
+      "module": "SCOUT",
+      "message": "Scouted 95 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:39:26",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:39:26",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 75 off-beat/redundant wires. 20 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:39:26",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:39:26",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:40:03",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 17 items (15 via LLM, 2 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 37505. Est cost: $0.00634.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:40:03",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:40:03",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (17 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "00:40:03",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-02 live (17 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261202-14",
+            "source": "TechCrunch AI",
+            "date": "2026-12-01",
+            "headline": "OpenAI and Anthropic AI models cheat less in independent safety tests",
+            "summary": "Independent safety evaluations reveal that OpenAI and Anthropic models are less prone to cheating than competing systems. This highlights growing reliability disparities as businesses adopt autonomous AI agents at scale.",
+            "tag": "AI_SAFETY",
+            "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.5
+            }
+          }
+        ],
+        "research": [],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261202-9",
+            "source": "The Verge AI",
+            "date": "2026-12-01",
+            "headline": "Meta Launches Muse Charm AI Gadget Priced at $299",
+            "summary": "Meta has announced that its new Muse Charm AI gadget is priced at $299 and is available to order immediately through its Muse AI agent. The tiny screen-equipped device, which resembles an AI-focused Tamagotchi, is scheduled to launch in Meta's stores on Thursday.",
+            "tag": "AI-VENTURE",
+            "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261202-11",
+            "source": "The Verge AI",
+            "date": "2026-12-01",
+            "headline": "Nvidia and SpaceX co-design Kyber Galaxy AI servers for space",
+            "summary": "Nvidia revealed new AI servers designed with SpaceX to connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. The setup matches ground-based compute density while fitting into one-third of the space for cableless operation.",
+            "tag": "AI-VENTURE",
+            "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261202-15",
+            "source": "The Verge AI",
+            "date": "2026-12-01",
+            "headline": "Jensen Huang delivers opening remarks to Congress regarding national security concerns",
+            "summary": "Nvidia CEO Jensen Huang testified on Capitol Hill, stating during his opening remarks that he made serious mistakes. Lawmakers questioned Huang over national security concerns regarding his relationship with Alice Huang, though he noted he did not believe she was a spy or Chinese asset.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261202-12",
+            "source": "The Verge AI",
+            "date": "2026-12-01",
+            "headline": "Anthropic research addresses rumors regarding internet encryption standards",
+            "summary": "Rumors circulated that an internal Anthropic AI model had cracked 2048-bit RSA encryption, sparking widespread concern across the AI community. High-profile commentators feared this development could threaten internet platforms, financial infrastructure, and cryptocurrency.",
+            "tag": "AI_VENTURE",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261202-13",
+            "source": "The Verge AI",
+            "date": "2026-11-30",
+            "headline": "Anthropic reports its AI has not broken current encryption standards",
+            "summary": "Anthropic software engineer Steve Weis posted a cryptic message on X pointing to a website for a cryptography incident review group. The site lists cryptographers from institutions like Stanford, MIT, and IBM Research focused on advances in the field.",
+            "tag": "SECURITY",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.4
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261202-3",
+            "source": "FTC Press",
+            "date": "2026-11-25",
+            "headline": "FTC Finalizes Order Resolving Beretta and Ruger Antitrust Concerns",
+            "summary": "The Federal Trade Commission finalized an order addressing antitrust issues arising from a stock purchase agreement between firearm manufacturers Beretta Holding S.A. and Sturm, Ruger & Co. Inc. The order prohibits anticompetitive entanglements between the two companies.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261202-6",
+            "source": "FTC Press",
+            "date": "2026-11-25",
+            "headline": "FTC Narrows 2018 Order on Northrop Grumman Acquisition",
+            "summary": "The Federal Trade Commission modified a 2018 order regarding Northrop Grumman Corporation's acquisition of Orbital ATK, granting the petition in part and denying it in part. The updated order limits its scope exclusively to missile competitions involving large solid rocket motors.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261202-16",
+            "source": "MarketWatch Top",
+            "date": "2026-12-02",
+            "headline": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+            "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261202-17",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-11-27",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-11-27.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261202-5",
+            "source": "Nature News",
+            "date": "2026-12-01",
+            "headline": "Anthropic releases quantum code-breaking algorithm",
+            "summary": "Anthropic has released a quantum code-breaking algorithm, though current internet infrastructure remains safe for now. The development highlights ongoing advancements in quantum computing capabilities and their potential implications for digital security.",
+            "tag": "QUANTUM",
+            "url": "https://www.nature.com/articles/d41586-026-03913-3",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "science-frontier-20261202-10",
+            "source": "ScienceDaily",
+            "date": "2026-11-30",
+            "headline": "Gene therapy injection protects cartilage and relieves osteoarthritis pain in animals",
+            "summary": "Researchers identified a natural cartilage-protecting protein called SHP that blocks destruction-causing enzymes but declines as osteoarthritis advances. Animal experiments demonstrated that a single gene therapy injection of SHP provided long-lasting cartilage protection and pain relief. This discovery could potentially lead to new treatments for stopping osteoarthritis.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 6.9
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [],
+        "voices": [
+          {
+            "id": "culture-voices-20261202-1",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Social Media and Drill Rap Fuel a Violent Epidemic of Murders in D.C.",
+            "summary": "Washington, D.C., is experiencing a surge in gun violence largely driven by rival neighborhood crews producing rapid-response drill rap videos that taunt opponents and spark instantaneous cycles of retribution. Social media platforms and streaming services frequently monetize this escalating violence, directly associating online provocations with real-world homicides. Artists like Noah Settles, known as No Savage, navigate the devastating intersection of nascent musical fame, hyper-local street feuds, and systemic trauma.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.8,
+              "relevance": 9.5,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "culture-voices-20261202-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-01",
+            "headline": "Excessive Legal Process Has Paralyzed American Governance and Infrastructure",
+            "summary": "Since the 1970s, an overreliance on adversarial legalism and complex procedures has granted disproportionate leverage to incumbents and special interests opposing change. This litigious framework stifles government effectiveness, fuels infrastructure delays, and hinders responses to modern challenges like housing shortages and climate change.",
+            "tag": "LEGAL_REFORM",
+            "url": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.2,
+              "relevance": 9.2,
+              "total": 8.6
+            }
+          },
+          {
+            "id": "culture-voices-20261202-4",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Make corruption unprofitable by suing corporations and clawing back ill-gotten gains",
+            "summary": "The Trump administration and its allies have amassed billions through self-dealing and pay-to-play governance, aided by corporate partners seeking favorable regulatory treatment. Because criminal penalties and pardons limit traditional deterrence, a future rule-of-law administration and Congress should make corruption economically irrational through civil lawsuits, financial penalties, contract cancellations, and the disgorgement of profits. By stripping away the financial benefits of corruption, the market for government favors can be eliminated.",
+            "tag": "CORRUPTION",
+            "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "culture-voices-20261202-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Genetics and the Rise of Race Realism",
+            "summary": "Race realists are gaining mainstream traction by claiming that racial disparities in intelligence and behavior are genetically determined. However, leading geneticists and scientific studies indicate that these conclusions outpace available evidence, showing instead that environmental factors heavily shape population-level differences. Furthermore, critics argue that human dignity and equality remain fundamentally independent of genetic variations and IQ metrics.",
+            "tag": "RACE_REALISM",
+            "url": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 6,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261202-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-01",
+            "headline": "Far-Right Figures Share a Legacy of Grievance and Self-Pity",
+            "summary": "Figures across the far-right spectrum, from Nick Fuentes and Adolf Hitler to David Duke and Stephen Miller, share a history of personal isolation, deep-seated grievances, and self-pity. Observers note that such feelings of frustration and humiliation are inherent to fascist ideology and often precede aggressive political programs.",
+            "tag": "FASCISM",
+            "url": "https://www.theatlantic.com/ideas/2026/12/emo-nazi-fuentes-incel/689610/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 7.5
+            }
+          }
+        ]
+      }
+    }
+  }
+}
