@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-03",
+  "label": "Today",
+  "lastUpdated": "2026-12-03T05:51:17.242Z",
+  "agentLog": [
+    {
+      "timestamp": "05:50:26",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit ea3ff10: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:50:26",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:50:31",
+      "module": "SCOUT",
+      "message": "Scouted 113 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:50:31",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:50:31",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 77 off-beat/redundant wires. 36 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:50:31",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:50:31",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:51:17",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 21 items (14 via LLM, 7 via deterministic synthesis; top 15 LLM quota applied, 1 dropped for thin context). Tokens: 38764. Est cost: $0.00653.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:51:17",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:51:17",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (21 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "05:51:17",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-03 live (21 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [],
+        "research": [
+          {
+            "id": "ai-venture-research-20261203-11",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "Synchro unifies video world modeling through view-time autoregression",
+            "summary": "Researchers introduce Synchro, a 1.3B parameter video world model that unifies single-player, multi-player, and source-video exploration using view-time autoregression. The model conditions generation on a shared memory of observations, supported by SyncOpenVid data, sparse view-time attention, and distillation to maintain consistency across long rollouts. Synchro matches or outperforms recent models in memory consistency, cross-view synchronization, and camera control while enabling real-time generation across multiple views.",
+            "tag": "AI-VENTURE",
+            "url": "http://arxiv.org/abs/2612.04228v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261203-17",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
+            "summary": "World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same game, lighting, textures or enemies, can make their outputs drift even when the underlying physics and game engine are unchanged. With DoomShift, a controlled version of this shift in Doom, we measure what breaks and how much adaptation is needed to repair it.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.04225v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261203-18",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+            "summary": "Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding truncation and early-exit probes fail to reshape the underlying reasoning rhythm, while online length-penalized reinforcement learning (RL) requires costly verifiers and unstable training. We introduce StratEdit, an RL-free, answer-free static weight editing method with zero inference overhead.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.04220v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261203-19",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "Preserving Regularity in Finite-Precision Transformer Approximation",
+            "summary": "Quantitative Transformer approximation theory predominantly treats weights as unconstrained real numbers, leaving a gap between theoretical guarantees and the finite-precision representations used in low-bit deployment. Quantization can also increase a model's sensitivity to small input perturbations even when the approximation error remains small. We study whether finite-precision Transformers can simultaneously achieve accurate approximation, controlled storage complexity, and preservation of a prescribed regularity bound.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.04218v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261203-20",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+            "summary": "We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. The rest is left to common ground, the knowledge the user assumes the assistant shares.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.04217v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261203-12",
+            "source": "The Verge AI",
+            "date": "2026-12-02",
+            "headline": "Meta bans unlabeled realistic AI content from Instagram recommendations",
+            "summary": "Meta is expanding its AI labeling requirements on Instagram and Facebook to include photorealistic images. Unlabeled realistic AI content will now be made ineligible to appear in user recommendations under new rules announced by the company.",
+            "tag": "AI_REGULATION",
+            "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 7.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.7
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261203-13",
+            "source": "The Verge AI",
+            "date": "2026-12-02",
+            "headline": "OpenAI cuts Dots AI agent cost by $80 monthly",
+            "summary": "OpenAI is making its Dots AI agents available on the $20-per-month ChatGPT Plus tier starting today. Previously, Dots were restricted to higher-cost tiers starting at $100 per month, as well as Business Premium and Enterprise users. The agents are also expanding to the European Economic Area.",
+            "tag": "AI_VENTURE",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261203-14",
+            "source": "The Verge AI",
+            "date": "2026-12-01",
+            "headline": "Anthropic research addresses internet encryption standards",
+            "summary": "Rumors circulated that an internal Anthropic AI model had cracked 2048-bit RSA encryption, sparking widespread concern across the AI community. High-profile commentators feared the development signaled the end of internet encryption before the research finally dropped.",
+            "tag": "AI_VENTURE",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261203-15",
+            "source": "The Verge AI",
+            "date": "2026-12-02",
+            "headline": "Will Congress hunt Jensen Huang for sport?",
+            "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261203-3",
+            "source": "FTC Press",
+            "date": "2026-12-02",
+            "headline": "FTC Releases 2026 Report on Ethanol Market Concentration",
+            "summary": "The Federal Trade Commission has released its annual report examining market concentration within the ethanol sector. The publication provides official data and insights regarding the state of competition in the industry for 2026.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261203-21",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-11-27",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-11-27.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261203-4",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "Evaluating Helium Cryogenic Plants for Quantum Data Centers",
+            "summary": "Future superconducting qubit-based quantum data center scales face significant low-temperature cryogenic infrastructure challenges. Specifically, conventional cryocooler precooling of dilution refrigerators appears increasingly unattractive, prompting an evaluation of commercial helium cryogenic plant technology as an alternative.",
+            "tag": "QUANTUM",
+            "url": "http://arxiv.org/abs/2612.04207v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261203-6",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "New electromechanical platform achieves single-photon strong-coupling via inductive coupling",
+            "summary": "Researchers propose an electromechanical platform utilizing an inductive coupling between a carbon nanotube nanomechanical resonator and a superconducting transmission-line resonator. The system incorporates suspended superconductor-normal-superconductor Josephson junctions, revealing that the single-photon strong-coupling regime is achievable using established parameter values. Furthermore, the design outlines protocols for generating mechanical Schrödinger cat states within this platform.",
+            "tag": "ELECTROMECHAN",
+            "url": "http://arxiv.org/abs/2612.04316v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261203-7",
+            "source": "Nature News",
+            "date": "2026-12-02",
+            "headline": "Inverted shock waves alter fundamental gas physics",
+            "summary": "Recent findings reveal that inverted shock waves challenge established principles of gas physics. This discovery demonstrates unexpected behaviors in fluid dynamics under specific conditions.",
+            "tag": "PHYSICS",
+            "url": "https://www.nature.com/articles/d41586-026-03616-9",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "science-frontier-20261203-10",
+            "source": "ScienceDaily",
+            "date": "2026-12-02",
+            "headline": "Sucralose metabolite damages human DNA and affects gut health in laboratory tests",
+            "summary": "Laboratory experiments reveal that a chemical found in the artificial sweetener sucralose and produced during its digestion can damage DNA in human cells. Researchers also discovered concerning effects on gut health and gene activity, raising fresh safety questions.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261203-16",
+            "source": "arXiv Preprint",
+            "date": "2026-12-02",
+            "headline": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+            "summary": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.04304v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [],
+        "voices": [
+          {
+            "id": "culture-voices-20261203-1",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "No Savage and the Deadliest Era of D.C. Drill Rap",
+            "summary": "An examination of Washington D.C.'s drill-rap scene explores how social media and neighborhood feuds fuel a cycle of fatal violence for young artists like Noah Settles, known as No Savage. Despite multi-million-record deals and viral fame, performers face constant threats of imprisonment or death linked to hyper-local online beefs. The resulting culture of retaliation turns music into a digital record of real-world crime and tragedy.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/hip-hop-subgenre-drill-rap-violence/689401/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.8,
+              "relevance": 9.5,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "culture-voices-20261203-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-01",
+            "headline": "How Excessive Legal Process Paralyzed American Governance",
+            "summary": "Since the 1970s, an overreliance on adversarial legalism and procedural hurdles has severely impaired American governance, making it difficult to build infrastructure, housing, or implement vital policy. This litigious regime disproportionately empowers incumbents and elite special interest groups while eroding public trust in democratic institutions. Addressing these systemic failures requires curtailing the power of courts and streamlining administrative procedures to restore government effectiveness.",
+            "tag": "LEGAL_REFORM",
+            "url": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.2,
+              "relevance": 9.2,
+              "total": 8.6
+            }
+          },
+          {
+            "id": "culture-voices-20261203-5",
+            "source": "The Atlantic Ideas",
+            "date": "2026-11-30",
+            "headline": "Geneticists Debunk Claims Linking Race to Inherited Intelligence Disparities",
+            "summary": "Race realists are gaining influence by arguing that racial disparities in intelligence are genetically determined, despite prominent geneticists stating the science does not support these claims. While genetic variations contribute to individual traits, researchers emphasize that environment heavily influences outcomes, and no direct evidence proves that average IQ differences across populations are genetic. Furthermore, human dignity and equality remain fundamentally independent of intellectual capacity or genetic inheritance.",
+            "tag": "RACE_REALISM",
+            "url": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 7.7
+            }
+          },
+          {
+            "id": "culture-voices-20261203-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-01",
+            "headline": "Modern Mindfulness Culture Oversimplifies Traditional Meditation and Stifles Creative Wandering",
+            "summary": "Mainstream mindfulness culture often promotes constant present-moment awareness, which can generate unnecessary guilt and contrast sharply with traditional Buddhist goals of liberation from attachment. Furthermore, scientific and historical evidence indicates that mind wandering and creative incubation frequently foster vital breakthroughs and innovative problem-solving. While structured mindfulness programs like MBSR offer clinical benefits for anxiety and stress, they lack the broader context of traditional practices and should not replace the cognitive value of freewheeling thought.",
+            "tag": "MINDFULNESS",
+            "url": "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261203-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-01",
+            "headline": "Far-right figures like Nick Fuentes share a historical tradition of fascist self-pity",
+            "summary": "Figures associated with the far right, including Nick Fuentes, Adolf Hitler, David Duke, Elon Musk, and Stephen Miller, exhibit deep-seated personal grievances and a history of social isolation. Observers note that self-pity and feelings of humiliation are inherent to fascist doctrine, serving as a driving force for authoritarian beliefs. Despite the whining and perceived loser status of these figures, analysts warn that their grievances can translate into dangerous and destructive political programs.",
+            "tag": "FASCISM",
+            "url": "https://www.theatlantic.com/ideas/2026/12/emo-nazi-fuentes-incel/689610/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 7.5
+            }
+          }
+        ]
+      }
+    }
+  }
+}
