@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-06",
+  "label": "Today",
+  "lastUpdated": "2026-12-06T14:51:07.782Z",
+  "agentLog": [
+    {
+      "timestamp": "14:50:24",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit ded4d4d: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:50:24",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:50:30",
+      "module": "SCOUT",
+      "message": "Scouted 118 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:50:30",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:50:30",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 79 off-beat/redundant wires. 39 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:50:30",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:50:30",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:51:07",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 28 items (15 via LLM, 13 via deterministic synthesis; top 15 LLM quota applied, 1 dropped for thin context). Tokens: 20180. Est cost: $0.00378.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:51:07",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:51:07",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (28 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:51:07",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-06 live (28 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [],
+        "research": [
+          {
+            "id": "ai-venture-research-20261206-13",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "LiteCa delivers memory-efficient feature caching to accelerate Diffusion Transformers",
+            "summary": "LiteCa is a training-free, plug-and-play memory-efficient feature caching framework designed to accelerate Diffusion Transformers by addressing the substantial cache memory overhead of forecasting-based methods. By leveraging the low-rank structure of Adaptive Layer Normalization modulation parameters, LiteCa builds a compact cache representation and utilizes Test-Time Correction to enhance generation quality. Experiments demonstrate that LiteCa achieves a 90-99% reduction in feature-cache memory while improving inference speed, generation quality, and achieving state-of-the-art performance.",
+            "tag": "AI-VENTURE",
+            "url": "http://arxiv.org/abs/2612.06318v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261206-14",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "NoteTaker Method Improves Language Model Experiential Learning Across Tasks",
+            "summary": "Language models often struggle to abstract reusable rules from experience, recording task-specific details instead. Researchers propose NoteTaker, a method that trains a notebook model using supervised fine-tuning and reinforcement learning to optimize memory updates based on downstream task rewards. Experiments on 40-task streams show this approach raises average held-out success from 33.6 to 53.8.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.06319v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261206-17",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "Agentic Geometric Perception",
+            "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.06322v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261206-18",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+            "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.06312v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261206-22",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+            "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.06304v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261206-10",
+            "source": "The Verge AI",
+            "date": "2026-12-05",
+            "headline": "OpenAI and Anthropic uncover weaknesses in internet cryptography mathematics",
+            "summary": "OpenAI and Anthropic released a joint statement revealing that they independently identified mathematical weaknesses in current internet security cryptography. Both companies immediately disclosed these flaws to the US government, confirming their identity as the frontier AI companies previously referenced.",
+            "tag": "AI_SECURITY",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 8.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261206-19",
+            "source": "The Verge AI",
+            "date": "2026-12-04",
+            "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+            "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 7.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261206-21",
+            "source": "The Verge AI",
+            "date": "2026-12-03",
+            "headline": "Silicon Valley, is this your king?",
+            "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […].",
+            "tag": "PARTNERSHIP",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261206-1",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC and States Sue to Block Cintas Acquisition of UniFirst",
+            "summary": "The Federal Trade Commission, seven states, and the District of Columbia filed a lawsuit to stop Cintas's $5.5 billion acquisition of UniFirst. Regulators allege the merger will significantly reduce competition, increase prices, and lower service quality in the uniform rental and laundry market.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 9.2
+            }
+          },
+          {
+            "id": "politics-regulatory-20261206-3",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "Spray Foam Genie Settles FTC Charges Over Franchise Rule Violations",
+            "summary": "Spray Foam Genie and its principals agreed to settle FTC allegations of deceptive conduct violating the Franchise Rule and FTC Act. Under the proposed order, they must pay $125,000 in redress and allow franchisees to rescind contracts without penalty.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 9,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "politics-regulatory-20261206-4",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Distributes $19.6 Million to Consumers Harmed by Leader Automotive Group",
+            "summary": "The Federal Trade Commission is sending over $19.6 million to compensate consumers who were affected by the deceptive pricing practices of Leader Automotive Group and its parent company, AutoCanada Inc. This financial relief follows regulatory action addressing the dealerships' misleading pricing methods.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.2,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261206-5",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Urges Court to Reject DC Liability Theory on Gasoline Climate Impacts",
+            "summary": "The FTC filed an amicus brief supporting defendants in District of Columbia v. Exxon Mobil Corp. et al. The agency argues that the District's attempt to use deception law for failing to disclose alleged climate impacts departs from FTC Act precedent and the Green Guides.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261206-8",
+            "source": "FTC Press",
+            "date": "2026-12-02",
+            "headline": "FTC Releases 2026 Report on Ethanol Market Concentration",
+            "summary": "The Federal Trade Commission has released its annual report examining market concentration within the ethanol sector. The publication provides official data and regulatory insights regarding industry structures for 2026.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261206-15",
+            "source": "MarketWatch Top",
+            "date": "2026-12-06",
+            "headline": "Analysts predict record S&P 500 earnings despite historical overestimation",
+            "summary": "Analysts forecast record S&P 500 earnings for next year, though historical trends indicate a tendency to overestimate growth. Meanwhile, upcoming earnings reports from Adobe and Broadcom are scheduled for release this week.",
+            "tag": "MARKETS",
+            "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.7
+            }
+          },
+          {
+            "id": "markets-macro-20261206-23",
+            "source": "MarketWatch Top",
+            "date": "2026-12-06",
+            "headline": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+            "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "markets-macro-20261206-24",
+            "source": "MarketWatch Top",
+            "date": "2026-12-06",
+            "headline": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+            "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261206-9",
+            "source": "ScienceDaily",
+            "date": "2026-12-05",
+            "headline": "EPFL scientists develop new theory to stabilize nuclear fusion plasma",
+            "summary": "Researchers at EPFL have created a new theory explaining how plasma flows, magnetic fields, and particle interactions trigger a transformation that reduces turbulence and prevents heat loss. This breakthrough addresses a four-decade-old challenge in predicting the critical threshold required to keep superheated plasma stable for efficient energy production.",
+            "tag": "FRONTIER",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261206-6",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "Superconducting quantum processor simulates polaron quantum Zeno effect and entanglement dynamics",
+            "summary": "Researchers realized the Hubbard-Holstein model on a superconducting quantum processor to study electron-phonon interactions. By utilizing mid-circuit monitoring of phonons, they observed strong mobility suppression from entanglement and demonstrated that phonon measurements can restore electron mobility and melt charge-density-wave correlations.",
+            "tag": "QUANTUM",
+            "url": "http://arxiv.org/abs/2612.06317v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261206-20",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+            "summary": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.06299v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 4.4,
+              "magnitude": 6,
+              "relevance": 8.8,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "science-frontier-20261206-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+            "summary": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.06300v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "science-frontier-20261206-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-03",
+            "headline": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
+            "summary": "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control. For positive interactions sharing a product ground state with a uniform on-site excitation gap, we obtain bounds independent of the strength and support size of strictly supported distant perturbations.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.06286v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261206-27",
+            "source": "Ars Technica",
+            "date": "2026-12-06",
+            "headline": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+            "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\".",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.7
+            }
+          },
+          {
+            "id": "culture-industry-20261206-28",
+            "source": "Ars Technica",
+            "date": "2026-12-04",
+            "headline": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+            "summary": "LA used 100+ people and 2 helicopters in search for man.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.7
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261206-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-06",
+            "headline": "Massachusetts spent $1.1 billion on a slow commuter rail line",
+            "summary": "Massachusetts built the $1.1 billion South Coast Rail using a slower eastern route to avoid environmental protections in the Hockomock Swamp. Because the resulting train ride takes nearly two hours, it has failed to attract significant ridership or alleviate regional traffic and housing issues. The project highlights a broader governmental inability to weigh competing concerns and make decisive choices.",
+            "tag": "INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 8.5,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "culture-voices-20261206-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Patrick Braxton Resigns as Mayor of Newbern, Alabama, Following Legal Battles",
+            "summary": "Patrick Braxton, Newbern's first Black mayor, resigned from office in December 2025 after facing residency challenges and an election contest from his opponent, Laird Cole. The legal dispute followed years of conflict over local governance and the implementation of a new municipal sewer system. Following Braxton's resignation, the town council elevated Barbara Patrick to act as mayor, while Braxton plans to run for a full term in 2028.",
+            "tag": "CIVIC_DISPUTE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.2,
+              "relevance": 9.5,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261206-12",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Bipartisan Senate Panel grills Nvidia CEO Jensen Huang over security and China ties",
+            "summary": "At a Senate Banking Committee hearing, lawmakers from both parties heavily criticized Nvidia CEO Jensen Huang regarding national security risks, chip diversion to China, and his relationship with a Chinese tech executive. Facing intense bipartisan cross-examination, Huang claimed ignorance about security clearance forms and export control evasion, leaving politicians from both sides unconvinced.",
+            "tag": "TECH_POLITICS",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "culture-voices-20261206-11",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Former FBI official warns Nvidia scandal threatens U.S. national security",
+            "summary": "A former FBI counterintelligence specialist argues that China's infiltration of the AI industry and access to Nvidia chips, facilitated by executive indifference, compromises the military technological edge of the United States. The author warns that Chinese acquisition of advanced American AI computing power could prove fatal to U.S. service members in potential future conflicts.",
+            "tag": "COUNTERINTELLIGENCE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "culture-voices-20261206-16",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Stop Trying to Make TrumpCare Happen",
+            "summary": "A strange but alluring fantasy has taken hold in the Democratic Party’s progressive wing. It goes like this: Democrats will approach Donald Trump with a plan for creating a single-payer health-care system in the United States. They will talk the president into supporting it by putting his name on the plan, and perhaps including shiny gold cards that will be issued to every American.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/trumpcare-universal-healthcare/689661/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.5
+            }
+          }
+        ]
+      }
+    }
+  }
+}
