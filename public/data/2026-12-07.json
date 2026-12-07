@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-07",
+  "label": "Today",
+  "lastUpdated": "2026-12-07T17:50:12.672Z",
+  "agentLog": [
+    {
+      "timestamp": "17:47:45",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 79929c0: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:47:45",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:47:51",
+      "module": "SCOUT",
+      "message": "Scouted 114 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:47:51",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:47:51",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 70 off-beat/redundant wires. 44 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:47:51",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:47:51",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:50:12",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 29 items (14 via LLM, 15 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 34076. Est cost: $0.00582.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:50:12",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:50:12",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (29 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:50:12",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-07 live (29 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261207-12",
+            "source": "TechCrunch AI",
+            "date": "2026-12-06",
+            "headline": "Vibe-coding startup Anything shuts down its AI app builder",
+            "summary": "AI app builder startup Anything is shutting down its platform one year after reaching a $100M valuation. The company is currently recommending that its customers migrate their projects to rival platform Replit.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 8.2,
+              "relevance": 9.2,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261207-14",
+            "source": "TechCrunch AI",
+            "date": "2026-12-07",
+            "headline": "QIZ Security raises $19 million Series A for encryption",
+            "summary": "QIZ Security has secured $19 million in a Series A funding round to enhance online encryption capabilities. The company is focusing its efforts on a critical yet frequently overlooked component of cybersecurity amidst growing online threats.",
+            "tag": "CYBERSECURITY",
+            "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261207-19",
+            "source": "TechCrunch AI",
+            "date": "2026-12-07",
+            "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+            "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+            "tag": "M&A",
+            "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261207-21",
+            "source": "TechCrunch AI",
+            "date": "2026-12-06",
+            "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+            "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261207-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-04",
+            "headline": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+            "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.07984v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261207-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-04",
+            "headline": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+            "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.07943v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261207-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-04",
+            "headline": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+            "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.07926v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261207-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-04",
+            "headline": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+            "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.07921v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261207-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-04",
+            "headline": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+            "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.07980v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261207-18",
+            "source": "The Verge AI",
+            "date": "2026-12-05",
+            "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+            "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261207-20",
+            "source": "The Verge AI",
+            "date": "2026-12-06",
+            "headline": "Apple could build an App Store for AI agents",
+            "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261207-22",
+            "source": "The Verge AI",
+            "date": "2026-12-04",
+            "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+            "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261207-1",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC and States Sue to Block Cintas Acquisition of UniFirst",
+            "summary": "The Federal Trade Commission, seven states, and the District of Columbia filed a lawsuit to block Cintas's $5.5 billion acquisition of UniFirst. The action aims to prevent a reduction in competition within the uniform rental and laundry services market, which officials allege would lead to higher prices and poorer service.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 9.2
+            }
+          },
+          {
+            "id": "politics-regulatory-20261207-3",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "Spray Foam Genie and Principals Settle FTC Franchise Rule Charges",
+            "summary": "Spray Foam Genie and its principals agreed to settle FTC allegations of deceptive conduct violating the Franchise Rule and the FTC Act. Under the proposed order, they must pay $125,000 in redress and allow franchisees to rescind their contracts without penalty.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 9,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "politics-regulatory-20261207-4",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Sends Over $19.6 Million to Consumers Harmed by Leader Automotive Group",
+            "summary": "The Federal Trade Commission is distributing more than $19.6 million to individuals affected by deceptive pricing practices. Leader Automotive Group and its parent company, AutoCanada Inc., are the entities responsible for the harm.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261207-5",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Urges Court to Reject DC Liability Theory on Climate Impacts",
+            "summary": "The Federal Trade Commission filed an amicus brief supporting defendants in District of Columbia v. Exxon Mobil Corp. et al. The brief argues that the District's attempt to use deception law for failing to disclose alleged climate impacts departs from FTC Act precedent and Green Guides.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261207-9",
+            "source": "FTC Press",
+            "date": "2026-12-02",
+            "headline": "FTC Releases Annual Report on Ethanol Market Concentration",
+            "summary": "The Federal Trade Commission released its 2026 Report on Ethanol Market Concentration yesterday. The publication details findings concerning the market structure of the ethanol industry as part of the agency's annual reporting.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261207-29",
+            "source": "Foreign Policy",
+            "date": "2026-12-07",
+            "headline": "How Liberal Is the Liberal International Order?",
+            "summary": "Countries like India openly critiqued U.S. hypocrisy long before it was in vogue—and proved that only a liberal order could accommodate such debate.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261207-28",
+            "source": "MarketWatch Top",
+            "date": "2026-12-07",
+            "headline": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
+            "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261207-11",
+            "source": "ScienceDaily",
+            "date": "2026-12-05",
+            "headline": "EPFL scientists develop new theory to stabilize nuclear fusion plasma",
+            "summary": "Researchers at EPFL have created a new theory explaining how plasma flows, magnetic fields, and particle interactions trigger a transformation that reduces turbulence and prevents heat loss in nuclear fusion. This breakthrough addresses a four-decade challenge in predicting the critical heating threshold required to keep superheated plasma stable for efficient energy production.",
+            "tag": "FUSION",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261207-10",
+            "source": "arXiv Preprint",
+            "date": "2026-12-04",
+            "headline": "Fe(Te,Se) microbridge photodetectors demonstrate fast reset times above 10 K",
+            "summary": "Researchers demonstrate fast photodetection above liquid-helium temperature using an hBN-encapsulated microbridge of the iron-based superconductor Fe(Te,Se). Under pulsed 531 nm illumination, the device self-resets without latching, showing average reset times of 206 ps at 3.7 K and 268 ps at 10.1 K. These findings suggest iron-based superconductors are candidates for fast photodetectors utilizing simpler, lower-power cryocoolers.",
+            "tag": "SUPERCONDUCTOR",
+            "url": "http://arxiv.org/abs/2612.07899v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261207-13",
+            "source": "Nature News",
+            "date": "2026-12-07",
+            "headline": "Nature highlights ten individuals who shaped science in 2026",
+            "summary": "Nature News has released its annual 'Nature's 10' list, recognizing ten people who helped to shape science over the course of 2026. The feature highlights significant contributions made by these individuals within the global scientific community during the year.",
+            "tag": "FRONTIER",
+            "url": "https://www.nature.com/articles/d41586-026-03739-z",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "science-frontier-20261207-16",
+            "source": "ScienceDaily",
+            "date": "2026-12-07",
+            "headline": "Stretching diamonds unlocks a hidden quantum power",
+            "summary": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors. Researchers discovered that stretching or compressing diamond predictably alters the light emitted by these defects, effectively turning them into microscopic measuring instruments.",
+            "tag": "BIOTECH",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261207-17",
+            "source": "ScienceDaily",
+            "date": "2026-12-06",
+            "headline": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+            "summary": "Long-term melatonin use has been linked to a substantially higher risk of heart failure, hospitalization, and death in a large preliminary study of adults with chronic insomnia. The surprising findings raise concerns about the long-term safety of one of the world's most popular sleep supplements, although a direct causal link remains unproven.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [],
+        "voices": [
+          {
+            "id": "culture-voices-20261207-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-06",
+            "headline": "Massachusetts spent $1.1 billion on a slow commuter train line",
+            "summary": "Massachusetts built the $1.1 billion South Coast Rail project using a slow eastern route to avoid environmental hurdles through the Hockomock Swamp. Consequently, the train takes too long to attract most commuters, failing to meaningfully alleviate housing shortages or traffic congestion. The project's outcome highlights a broader governmental inability to weigh competing concerns and make final decisions.",
+            "tag": "INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 8.5,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "culture-voices-20261207-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "New York City faces critical paralysis over repairing the crumbling Brooklyn-Queens Expressway.",
+            "summary": "The deteriorating Brooklyn-Queens Expressway carries 150,000 vehicles daily and is structurally failing, leaving city officials with difficult and costly repair options. Mayor Zohran Mamdani's administration proposed a $4 billion temporary bypass plan to repair the triple cantilever, though experts and residents remain skeptical of its feasibility and disruption. Decades of political paralysis and heavy reliance on trucks for freight distribution complicate potential alternatives like highway removal or capping.",
+            "tag": "BQE_REPAIR",
+            "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "culture-voices-20261207-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Patrick Braxton Resigns as Newbern Mayor Following Legal Settlement",
+            "summary": "Patrick Braxton, who made history in 2020 as Newbern, Alabama's first Black mayor, resigned in December 2025 after settling a residency challenge with his opponent, Laird Cole. The town council subsequently elevated Barbara Patrick to acting mayor, while Braxton was later made mayor pro tempore and plans to run for a full term in 2028. The legal disputes followed years of entrenched governance issues, including a delayed transition of power and local contention over a newly installed public sewer system.",
+            "tag": "LOCAL_POLITICS",
+            "url": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.2,
+              "relevance": 9.2,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261207-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Every Two-Working-Parents Couple Needs a Wife",
+            "summary": "Dual-earner professional couples with children labor within a fragile, stressful domestic ecosystem that often leads to an exhausting resentment economy. Despite equitable partnerships and financial comfort, the structural demands of modern parenting and professional life create a constant need for domestic support. Consequently, many parents fantasize about having a traditional wife or external village to help manage the immense mental and physical load of family life.",
+            "tag": "VOICES",
+            "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 6,
+              "relevance": 9.2,
+              "total": 8
+            }
+          },
+          {
+            "id": "culture-voices-20261207-15",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Democrats and Republicans Can Agree on One Thing",
+            "summary": "Y esterday must have been difficult for Jensen Huang, because it was apparently his first day on Earth. Had he disclosed his relationship with a Chinese national on his security-clearance forms? the Nvidia chief executive was asked at a Senate Banking Committee hearing.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          }
+        ]
+      }
+    }
+  }
+}
