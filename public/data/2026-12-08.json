@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-08",
+  "label": "Today",
+  "lastUpdated": "2026-12-08T17:25:38.583Z",
+  "agentLog": [
+    {
+      "timestamp": "17:23:39",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 6c1ae77: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:23:39",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:23:46",
+      "module": "SCOUT",
+      "message": "Scouted 113 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:23:46",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:23:46",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 70 off-beat/redundant wires. 43 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:23:46",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:23:46",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:25:38",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 28 items (15 via LLM, 13 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 36440. Est cost: $0.00620.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:25:38",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:25:38",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (28 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "17:25:38",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-08 live (28 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261208-16",
+            "source": "TechCrunch AI",
+            "date": "2026-12-08",
+            "headline": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+            "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 5.2,
+              "relevance": 9.5,
+              "total": 6.8
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261208-8",
+            "source": "arXiv Preprint",
+            "date": "2026-12-07",
+            "headline": "Public Benchmarks Overestimate Text-to-SQL Execution Accuracy Due to Context Dependence",
+            "summary": "Research shows that public-benchmark execution match (EX) metrics overestimate text-to-SQL model performance when models rely on familiar names and keys despite incomplete retrieval. To address this, the authors propose grounded execution match (GEX) and grounded data match (GDM) to better estimate performance and deployment risk by enforcing grounding gates.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.11688v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261208-13",
+            "source": "arXiv Preprint",
+            "date": "2026-12-07",
+            "headline": "BadGNN Introduces Learnable Feature Perturbations for Graph Backdoor Attacks",
+            "summary": "Graph neural networks remain vulnerable to backdoor attacks, prompting the proposal of BadGNN as a unified framework for node and graph classification. BadGNN operates through learnable node-feature perturbations without modifying topology, utilizing a multi-class conditional trigger generator and an adaptive mask generator. Experiments across multiple datasets and victim models demonstrate that the framework achieves state-of-the-art performance.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.11681v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261208-18",
+            "source": "arXiv Preprint",
+            "date": "2026-12-07",
+            "headline": "Data-Aware Inductive Miner (Extended Version)",
+            "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.11704v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261208-22",
+            "source": "arXiv Preprint",
+            "date": "2026-12-07",
+            "headline": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+            "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.11717v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-research-20261208-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-07",
+            "headline": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+            "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.11691v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261208-21",
+            "source": "The Verge AI",
+            "date": "2026-12-07",
+            "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+            "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261208-23",
+            "source": "The Verge AI",
+            "date": "2026-12-06",
+            "headline": "Apple could build an App Store for AI agents",
+            "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261208-1",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC and States Sue to Block Cintas Acquisition of UniFirst",
+            "summary": "The Federal Trade Commission, seven states, and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of UniFirst. Regulators allege the deal between the chief rivals will dramatically reduce competition, raise prices, and degrade service quality. The uniform rental and laundry services involved are used by businesses employing millions of Americans.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9,
+              "total": 9.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261208-3",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "Spray Foam Genie Settles FTC Franchise Rule Deception Charges",
+            "summary": "Spray Foam Genie and its principals agreed to settle FTC allegations that they engaged in deceptive conduct violating the FTC Act and the Franchise Rule. Under the proposed order, the franchisor must pay $125,000 in redress. The settlement also requires the company to allow franchisees to rescind their franchise contracts without penalty.",
+            "tag": "FTC_SETTLEMENT",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 8.5,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "politics-regulatory-20261208-4",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Sends $19.6 Million to Consumers Harmed by Deceptive Auto Pricing",
+            "summary": "The Federal Trade Commission is sending more than $19.6 million to consumers impacted by deceptive pricing practices. The payments target harm caused by Leader Automotive Group and its parent company, AutoCanada Inc.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 8.8,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "politics-regulatory-20261208-5",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Urges Court to Reject DC Liability Theory on Gasoline Climate Impacts",
+            "summary": "The Federal Trade Commission filed an amicus brief supporting defendants in District of Columbia v. Exxon Mobil Corp. et al. The brief argues that the District's attempt to impose liability for failure to disclose alleged climate impacts departs from longstanding FTC Act precedent and the Green Guides.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261208-9",
+            "source": "FTC Press",
+            "date": "2026-12-02",
+            "headline": "FTC Releases Annual Report on Ethanol Market Concentration",
+            "summary": "The Federal Trade Commission released its 2026 Report on Ethanol Market Concentration yesterday. The publication provides annual findings regarding the ethanol market.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          }
+        ],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261208-28",
+            "source": "Foreign Policy",
+            "date": "2026-12-07",
+            "headline": "How Liberal Is the Liberal International Order?",
+            "summary": "Countries like India openly critiqued U.S. hypocrisy long before it was in vogue—and proved that only a liberal order could accommodate such debate.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261208-25",
+            "source": "MarketWatch Top",
+            "date": "2026-12-08",
+            "headline": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+            "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          },
+          {
+            "id": "markets-macro-20261208-26",
+            "source": "MarketWatch Top",
+            "date": "2026-12-08",
+            "headline": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
+            "summary": "AT&T’s broadband stumble has sent shares of Charter and Comcast surging.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261208-10",
+            "source": "ScienceDaily",
+            "date": "2026-12-08",
+            "headline": "Tiny enzyme modifications rewire cellular signaling without losing catalytic function",
+            "summary": "Scientists discovered that small changes to an enzyme can dramatically rewire cellular signaling while maintaining its catalytic ability. This breakthrough may enable precise control over cellular behavior and lead to new disease and cancer treatments.",
+            "tag": "BIOTECHNOLOGY",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "science-frontier-20261208-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-08",
+            "headline": "MIT physicists push large mechanical beam to quantum brink",
+            "summary": "MIT physicists brought a hair-width mechanical beam to the brink of the quantum world by measuring its movements and using laser light with data filtering to strip away ordinary vibrational noise. This achievement pushes quantum physics boundaries and could help determine if gravity obeys quantum rules.",
+            "tag": "QUANTUM",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261208-19",
+            "source": "ScienceDaily",
+            "date": "2026-12-08",
+            "headline": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+            "summary": "Scientists have identified an enzyme that makes aging “zombie” cells more vulnerable to death and allows them to spread that vulnerability to surrounding cells. Targeting this enzyme could offer a powerful new strategy for protecting healthy tissues and combating age-related diseases.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261208-20",
+            "source": "ScienceDaily",
+            "date": "2026-12-08",
+            "headline": "Saturn’s icy moon may be making alien life easier to find",
+            "summary": "Saturn’s moon Enceladus may have a natural mechanism that makes searching for alien life significantly easier. Researchers discovered that droplets from its hidden ocean undergo a freezing and fragmentation process that separates and concentrates chemical compounds into individual ice grains. If life exists beneath the moon’s icy crust, its molecular signatures could be concentrated in a small fraction of these particles.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261208-17",
+            "source": "arXiv Preprint",
+            "date": "2026-12-07",
+            "headline": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+            "summary": "Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. However, selection must then rely on incomplete detector records, making it challenging to assess the quality of resource states.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.11713v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261208-11",
+            "source": "Ars Technica",
+            "date": "2026-12-08",
+            "headline": "Google Launches Nano Banana 3 Image Model With Transparency and Layers",
+            "summary": "Google has released the Nano Banana 3 image model, which supports transparency and layers. The new model becomes available across Google's Gemini ecosystem starting today.",
+            "tag": "INDUSTRY",
+            "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 7.5,
+              "novelty": 7.8,
+              "magnitude": 6,
+              "relevance": 9,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-industry-20261208-27",
+            "source": "Ars Technica",
+            "date": "2026-12-08",
+            "headline": "After efficiency and performance, Lucid’s new platform focuses on cost",
+            "summary": "Lucid now has to be as thoughtful about production efficiency as range efficiency.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.7
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261208-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "New York City faces critical delays and gridlock over repairing the decaying BQE.",
+            "summary": "The Brooklyn-Queens Expressway requires urgent repairs to prevent emergency closures, yet proposed solutions face severe political, financial, and logistical hurdles. Mayor Zohran Mamdani's $4 billion temporary bypass plan is met with skepticism from experts, while alternative ideas like capping or decommissioning the highway present major obstacles in a city heavily reliant on trucks for freight.",
+            "tag": "BQE_INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.2,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261208-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-06",
+            "headline": "Massachusetts Spent $1 Billion on a Slow, Sparsely Used Rail Line",
+            "summary": "Massachusetts spent over $1 billion to complete the South Coast Rail line, but its nearly two-hour travel time to Boston has attracted only a few thousand daily riders. Former Governor Charlie Baker opted for a slower eastern route to bypass environmental permitting delays from the EPA regarding the Hockomock Swamp. The project illustrates a systemic failure within government to balance competing priorities and make decisive policy trade-offs.",
+            "tag": "GOVERNANCE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 7.2,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261208-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Two Working Parents Reveal the Exhausting Reality of Modern Family Life",
+            "summary": "Working parents struggle within a fragile ecosystem of professional demands and domestic labor, constantly navigating a resentment economy to manage family logistics. Despite splitting tasks equally and outsourcing heavily, dual-earner couples frequently find themselves overwhelmed by the invisible mental load and structural lack of community support. Ultimately, experts and parents alike suggest that modern family life requires systemic and cultural shifts to become truly sustainable.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 8
+            }
+          },
+          {
+            "id": "culture-voices-20261208-15",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-08",
+            "headline": "Texan Muslims Face Rising State-Level Scrutiny and Anti-Sharia Campaign",
+            "summary": "An anti-Sharia political movement in Texas led to state investigations of Muslim real-estate projects, mosques, and advocacy groups. Driven by conservative lawmakers and a network of activists, the campaign framed Muslim practices and communities as an existential threat to constitutional governance. Despite a recent electoral shift where Democrats won key state offices, the underlying anti-Muslim sentiment and legislative efforts remain active.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/texas-anti-muslim-politics/689400/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9,
+              "relevance": 9.2,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "culture-voices-20261208-14",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Bipartisan Senate Panel Bakes Nvidia CEO Jensen Huang Over National Security",
+            "summary": "During a Senate Banking Committee hearing, lawmakers from both parties heavily criticized Nvidia CEO Jensen Huang regarding his relationship with a Chinese national and national security concerns. Senators accused Huang of recklessness and evasiveness after he claimed ignorance about export controls and chip diversions to China. The rare bipartisan condemnation highlights growing congressional skepticism toward prominent tech industry leaders.",
+            "tag": "TECH_POLITICS",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9.2,
+              "total": 7.2
+            }
+          }
+        ]
+      }
+    }
+  }
+}
