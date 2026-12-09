@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-09",
+  "label": "Today",
+  "lastUpdated": "2026-12-09T19:36:44.572Z",
+  "agentLog": [
+    {
+      "timestamp": "19:36:08",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 4b71518: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:08",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:14",
+      "module": "SCOUT",
+      "message": "Scouted 116 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:14",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:14",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 70 off-beat/redundant wires. 46 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:14",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:14",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:44",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 30 items (6 via LLM, 24 via deterministic synthesis; top 15 LLM quota applied, 1 dropped for thin context). Tokens: 20255. Est cost: $0.00334.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:44",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:44",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (30 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "19:36:44",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-09 live (30 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261209-12",
+            "source": "TechCrunch AI",
+            "date": "2026-12-09",
+            "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+            "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261209-17",
+            "source": "TechCrunch AI",
+            "date": "2026-12-09",
+            "headline": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 5.2,
+              "relevance": 8.8,
+              "total": 6.7
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261209-20",
+            "source": "TechCrunch AI",
+            "date": "2026-12-09",
+            "headline": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+            "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261209-18",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-08",
+            "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
+            "tag": "REASONING",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261209-21",
+            "source": "arXiv Preprint",
+            "date": "2026-12-08",
+            "headline": "Why Does Deep Learning Generalize? Coherent Fitting",
+            "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.13660v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-research-20261209-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-08",
+            "headline": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+            "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.13684v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261209-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-08",
+            "headline": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+            "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.13678v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261209-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-08",
+            "headline": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+            "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.13673v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261209-14",
+            "source": "The Verge AI",
+            "date": "2026-12-08",
+            "headline": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+            "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […].",
+            "tag": "REGULATORY",
+            "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261209-22",
+            "source": "The Verge AI",
+            "date": "2026-12-08",
+            "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+            "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261209-23",
+            "source": "The Verge AI",
+            "date": "2026-12-08",
+            "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+            "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261209-1",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC and States Sue to Block Cintas's $5.5 Billion UniFirst Acquisition",
+            "summary": "The Federal Trade Commission, seven states, and the District of Columbia filed a lawsuit to block Cintas's proposed $5.5 billion acquisition of rival UniFirst. Regulators allege the deal would dramatically reduce competition, raise prices, and degrade service quality for uniform rental and laundry services nationwide.",
+            "tag": "ANTITRUST",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9,
+              "total": 9.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261209-3",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "Spray Foam Genie Settles FTC Charges Over Deceptive Franchise Conduct",
+            "summary": "Spray Foam Genie and its principals settled Federal Trade Commission charges regarding deceptive conduct that violated the FTC Act and Franchise Rule. The proposed order requires the defendants to pay $125,000 in consumer redress. It also grants franchisees the right to rescind their contracts without penalty.",
+            "tag": "FTC_SETTLEMENT",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 8.5,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "politics-regulatory-20261209-4",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Sends $19.6 Million to Consumers Harmed by Leader Automotive Group",
+            "summary": "The Federal Trade Commission is distributing over $19.6 million to affected consumers. The refunds address deceptive pricing practices by Leader Automotive Group and its parent company, AutoCanada Inc.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 8.8,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "politics-regulatory-20261209-5",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC Urges Court to Reject District of Columbia Climate Liability Lawsuit",
+            "summary": "The Federal Trade Commission filed an amicus brief supporting the defendants in District of Columbia v. Exxon Mobil Corp. et al. The agency argued that the District's attempt to impose liability for failure to disclose alleged climate impacts departs from FTC Act precedent and the Green Guides.",
+            "tag": "FTC_BRIEF",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261209-8",
+            "source": "FTC Press",
+            "date": "2026-12-02",
+            "headline": "FTC Releases Annual Report on Ethanol Market Concentration",
+            "summary": "The Federal Trade Commission yesterday released its 2026 Report on Ethanol Market Concentration .",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 7.8
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261209-27",
+            "source": "MarketWatch Top",
+            "date": "2026-12-09",
+            "headline": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
+            "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "markets-macro-20261209-29",
+            "source": "MarketWatch Top",
+            "date": "2026-12-09",
+            "headline": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
+            "summary": "Investors are blaming AI and quantum computing for the selloff in bank stocks, but they are missing a deeper message about the economy that the rest of the market hasn’t absorbed.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          },
+          {
+            "id": "markets-macro-20261209-30",
+            "source": "MarketWatch Top",
+            "date": "2026-12-09",
+            "headline": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
+            "summary": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261209-9",
+            "source": "arXiv Preprint",
+            "date": "2026-12-08",
+            "headline": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+            "summary": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Using classical networking alone, this latency may be reached for moderate $m$ via Ekerå's multi-run tradeoffs, but this requires a large fleet in which each machine independently executes the pre-key phase, and the lattice-based post-processing limits the scaling in $m$ for fixed $w$.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.13694v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 8.8,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "science-frontier-20261209-10",
+            "source": "arXiv Preprint",
+            "date": "2026-12-08",
+            "headline": "In situ phase control of nonclassical magnon-pair correlations in a hybrid electromagnonic system",
+            "summary": "Hybrid magnonic systems are a promising resource for quantum technologies and the generation of nonclassical magnon states through magnon blockade has attracted growing attention. We study two Kittel magnon modes coupled through a common microwave cavity to a superconducting qubit with both magnon modes driven which also possess a configurable relative phase between the two drives. We show that this phase is a continuous control knob for the magnon statistics at fixed coupling and drive ratios.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.13636v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 7.8,
+              "total": 7.7
+            }
+          },
+          {
+            "id": "science-frontier-20261209-11",
+            "source": "ScienceDaily",
+            "date": "2026-12-09",
+            "headline": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+            "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos possess a kind of quantum “anti-memory” that works against the formation of a concentrated beam.",
+            "tag": "PHYSICS",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261209-13",
+            "source": "ScienceDaily",
+            "date": "2026-12-09",
+            "headline": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+            "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating. The technology could unlock more powerful and reliable light-based devices for quantum computing, precision measurements, and optical computing.",
+            "tag": "PHYSICS",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "science-frontier-20261209-19",
+            "source": "ScienceDaily",
+            "date": "2026-12-08",
+            "headline": "“Zombie cells” reveal a hidden weakness that could help fight aging",
+            "summary": "Scientists have identified an enzyme that makes aging “zombie” cells more vulnerable to death and allows them to spread that vulnerability to surrounding cells. Targeting this enzyme could offer a powerful new strategy for protecting healthy tissues and combating age-related diseases.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261207182508.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261209-28",
+            "source": "Ars Technica",
+            "date": "2026-12-09",
+            "headline": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+            "summary": "And what do you need if you want to join in on the fun?",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.7
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261209-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-06",
+            "headline": "Massachusetts Built a $1 Billion Commuter Train That Remains Nearly Empty",
+            "summary": "Massachusetts spent $1.1 billion on a South Coast Rail line that takes nearly two hours to reach Boston, drawing only a few thousand daily riders. State officials selected a slower alternative route to sidestep years of EPA environmental objections over protecting the Hockomock Swamp. The project highlights a broader systemic failure in government to balance competing objectives and make decisive trade-offs.",
+            "tag": "INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 8.5,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "culture-voices-20261209-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Ashley Parker Analyzes Why Modern Working Couples Still Need Domestic Support",
+            "summary": "Journalist Ashley Parker examines the structural domestic pressures facing modern dual-earner families who struggle to balance demanding careers and intensive child care. Experts cited in the essay argue that despite shifts toward egalitarian partnerships, couples remain burdened by rigid work structures, mental labor, and a lack of public care infrastructure. Proposed remedies include government-subsidized child care, increased workplace flexibility, and discarding maternal guilt.",
+            "tag": "DOMESTIC_LABOR",
+            "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 6,
+              "relevance": 8.8,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "culture-voices-20261209-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Saving the Worst Highway in America",
+            "summary": "N obody likes the Brooklyn-Queens Expressway. The Robert Moses–era highway is ugly, filthy, hulking, and loud. It carries 150,000 vehicles a day, and connects Staten Island to Brooklyn and Long Island to the mainland.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 6.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "culture-voices-20261209-16",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-08",
+            "headline": "The Texans Who See Sharia Law Around Every Corner",
+            "summary": "One Friday night in September, I found myself on the tour bus for a documentary called Remember the Alamo: Don’t Sharia My Texas . As you might infer from the title, the film is not flattering toward Muslims. It advances several propositions: Islam is a totalitarian political ideology masquerading as a religion; Muslims are commanded by Sharia to infiltrate the United States and upend the Constitution; and a cell of Muslims intent on cultural jihad is already operational in Texas.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/magazine/2027/01/texas-anti-muslim-politics/689400/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "culture-voices-20261209-15",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Democrats and Republicans Can Agree on One Thing",
+            "summary": "Y esterday must have been difficult for Jensen Huang, because it was apparently his first day on Earth. Had he disclosed his relationship with a Chinese national on his security-clearance forms? the Nvidia chief executive was asked at a Senate Banking Committee hearing.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          }
+        ]
+      }
+    }
+  }
+}
