@@ -1,0 +1,634 @@
+{
+  "date": "2026-12-10",
+  "label": "Today",
+  "lastUpdated": "2026-12-10T21:35:28.461Z",
+  "agentLog": [
+    {
+      "timestamp": "21:34:18",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 63c8a94: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:34:18",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:34:26",
+      "module": "SCOUT",
+      "message": "Scouted 116 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:34:26",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:34:26",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 74 off-beat/redundant wires. 42 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:34:26",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:34:27",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:35:28",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 26 items (15 via LLM, 11 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 32539. Est cost: $0.00566.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:35:28",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:35:28",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (26 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:35:28",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-10 live (26 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261210-11",
+            "source": "TechCrunch AI",
+            "date": "2026-12-10",
+            "headline": "Palantir alums push Conduct valuation to $1.35 billion amid enterprise demand",
+            "summary": "Conduct has achieved a $1.35 billion valuation after its value multiplied 4.5 times in under six months. Investors are heavily backing the company's focus on AI-driven software modernization for enterprise needs.",
+            "tag": "AI-VENTURE",
+            "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9,
+              "relevance": 9.5,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261210-19",
+            "source": "TechCrunch AI",
+            "date": "2026-12-10",
+            "headline": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+            "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 5.2,
+              "relevance": 7.8,
+              "total": 6.5
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261210-10",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "AHa-3D Harness Integrates 3D Vision into Agentic Real2Sim Loops",
+            "summary": "Frontier coding agents reconstructing 3D scenes from photos face feedback and refinement limitations, such as error localization and imprecise numerical prediction. AHa-3D addresses these issues by incorporating 3D vision tools for priority queues, frame proposals, X-Ray overlays, and numerical solvers. The harness significantly reduces Chamfer Distance and photometric loss compared to prior methods on benchmarks.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.15487v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261210-14",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "MixLoop enables mixed-depth serving for looped language models through co-design",
+            "summary": "MixLoop is a system designed for mixed-depth serving of looped language models to handle requests with heterogeneous, user-specified compute budgets. It utilizes a depth-specific low-rank adaptation scheme on a shared recurrent backbone, paired with loop-level scheduling and depth-aware memory management. Evaluations demonstrate that MixLoop achieves up to 2.36x the throughput of prior approaches with reduced latency.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.15467v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261210-17",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-08",
+            "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
+            "tag": "REASONING",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261210-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+            "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.15491v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261210-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+            "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Testing active-parameter pruned open-weight models to gather ground truth regarding power draw and latency; 2) Mapping closed- and open-weight models to find the closest proxy architectures; 3) Projecting based on benchmarked power, throughput, and performance characteristics; and 4) Distributing the weighted proxies to estimate the range of energy per input and output unit.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.15475v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261210-20",
+            "source": "The Verge AI",
+            "date": "2026-12-10",
+            "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+            "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261210-21",
+            "source": "The Verge AI",
+            "date": "2026-12-10",
+            "headline": "Meet the man who designed Anthropic’s wild corporate structure",
+            "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261210-22",
+            "source": "The Verge AI",
+            "date": "2026-12-09",
+            "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+            "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261210-1",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC and States Sue to Block Cintas Acquisition of Rival UniFirst",
+            "summary": "The Federal Trade Commission, seven states, and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of chief rival UniFirst. Regulators allege the merger would dramatically reduce competition, raise prices, and lower the quality of uniform rental and laundry services. These services are used by businesses employing millions of Americans nationwide.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.2,
+              "total": 9.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261210-2",
+            "source": "FTC Press",
+            "date": "2026-12-09",
+            "headline": "FTC Blocks Cencora From Acquiring EyeSouth Retina Practices in Miami and Houston",
+            "summary": "The Federal Trade Commission accepted a proposed order preventing Cencora Inc. from acquiring EyeSouth Holdings Ultimate Topco LLC's retina specialist practices in Miami and Houston. The order resolves allegations that the proposed $1.1 billion transaction would harm market competition. This action preserves competitive retina specialist services in the specified regions.",
+            "tag": "ANTITRUST",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9,
+              "relevance": 8.8,
+              "total": 8.9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261210-4",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "Spray Foam Genie Settles FTC Franchise Rule Charges",
+            "summary": "Spray Foam Genie and its principals agreed to a proposed FTC settlement requiring a $125,000 redress payment and granting franchisees the right to rescind contracts without penalty. The settlement resolves allegations that the franchisor engaged in deceptive conduct violating the FTC Act and the Franchise Rule.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 9.2,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261210-5",
+            "source": "FTC Press",
+            "date": "2026-12-10",
+            "headline": "FTC and States Penalize Rocket Money Over Deceptive Practices",
+            "summary": "The FTC and several states are taking action against Rocket Money for trapping consumers in hard-to-cancel subscriptions and making deceptive savings claims. Under the settlement terms, Rocket Money is required to pay $27.5 million and cease unlawful conduct.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261210-6",
+            "source": "FTC Press",
+            "date": "2026-12-03",
+            "headline": "FTC distributes over 19 million dollars to consumers affected by deceptive pricing",
+            "summary": "The Federal Trade Commission is sending more than $19.6 million to consumers who were harmed by the deceptive pricing practices of Leader Automotive Group and its parent company, AutoCanada Inc.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9,
+              "total": 8.5
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261210-25",
+            "source": "MarketWatch Top",
+            "date": "2026-12-10",
+            "headline": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+            "summary": "You may be surprised by the stock market’s average return in the wake of past rate hikes.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261210-9",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "Researchers simulate 60-mode thermal bath on superconducting processor",
+            "summary": "An exact method mapping baths between tree geometries introduces excitation pathways to reduce truncation error in electron transfer simulations. Researchers simulated a 60-mode thermal bath on a superconducting processor, varying spectral density to isolate broadband thermalisation, resonant transfer, and frequency renormalisation. This applicable method for any Gaussian bath provides a path toward scalable quantum simulation of open systems.",
+            "tag": "QUANTUM",
+            "url": "http://arxiv.org/abs/2612.15371v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261210-12",
+            "source": "Nature News",
+            "date": "2026-12-10",
+            "headline": "Take Nature's festive science quiz on seasonal topics",
+            "summary": "Nature has released a festive science quiz covering various holiday-themed topics. Readers can test their knowledge on seasonal subjects ranging from ski jumps to Santa Claws.",
+            "tag": "SCIENCE",
+            "url": "https://www.nature.com/articles/d41586-026-03855-w",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "science-frontier-20261210-18",
+            "source": "ScienceDaily",
+            "date": "2026-12-10",
+            "headline": "Scientists discover a hidden switch that could shut down arthritis pain",
+            "summary": "Scientists have discovered that a protein responsible for sensing harmless warmth also acts as a powerful switch for chronic pain. Blocking this protein with a single injection completely reversed arthritis pain in mice for two days, revealing a promising new avenue for pain relief without suppressing the immune system.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261210-16",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
+            "summary": "Constant-depth quantum circuits can solve relation problems that their classical counterparts provably cannot solve. Until now, the strongest complexity-theoretic separation for $QNC^0$-circuits was against $AC^0$, the class of constant-depth, polynomial-size classical circuits composed of unbounded fan-in AND and OR gates, as well as NOT gates. The classical lower bounds in all demonstrations of that separation rely on random restrictions and switching lemmas.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.15452v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261210-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-09",
+            "headline": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
+            "summary": "Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment instead records quanta, whose statistics are given by full counting statistics (FCS). We compare heat and spin currents with the currents measured by photodetection of the bath, and derive exact relations between them.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.15480v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [],
+        "voices": [
+          {
+            "id": "culture-voices-20261210-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "New York City faces a looming crisis over the deteriorating Brooklyn-Queens Expressway.",
+            "summary": "The decaying Brooklyn-Queens Expressway carries 150,000 vehicles daily and is structurally failing, prompting a contentious $4 billion repair plan by Mayor Zohran Mamdani's administration. Critics and experts remain skeptical that the temporary bypass strategy will avoid gridlock, legal challenges, or community backlash. Meanwhile, closing the vital freight and commuter artery without a clear alternative poses severe logistical challenges for the city.",
+            "tag": "INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 9.2,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261210-3",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-06",
+            "headline": "Environmental disputes force Massachusetts to build a slow, low-ridership train line",
+            "summary": "Massachusetts spent $1.1 billion on a slow rail route to bypass EPA delays protecting the Hockomock Swamp. The nearly two-hour commute attracts few daily riders, failing to ease Boston's traffic congestion or housing crisis. This outcome highlights how conflicting regulatory mandates prevent government agencies from balancing competing public priorities.",
+            "tag": "INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 7.5,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261210-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Why Dual-Earner Families Need a Wife to Survive",
+            "summary": "Dual-earner parents face an unsustainable, hyper-fragile domestic ecosystem marked by endless negotiation and the burden of carrying both professional and care work. Despite shared labor arrangements, families lack structural support and communities, leaving parents perpetually overwhelmed. The modern crisis of balancing careers and children ultimately reveals a systemic failure rather than an individual failing.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 8
+            }
+          },
+          {
+            "id": "culture-voices-20261210-13",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-10",
+            "headline": "New York City Must Restore Order and Prevent Subway Violence",
+            "summary": "Subway homicides and violent assaults in New York City have risen sharply since the coronavirus pandemic began, with perpetrators often exhibiting warning signs like fare evasion and prior criminal or psychiatric histories. The author argues that the city can reduce these tragedies by returning to preventative policing and enforcing penalties for small, quality-of-life transit infractions. Despite previous successes with broken-windows policing in the 1990s, current judicial leniency and political resistance to policing minor infractions have left the transit system dangerously vulnerable.",
+            "tag": "SUBWAY_CRIME",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261210-15",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-04",
+            "headline": "Bipartisan Senate Panel Bakes Nvidia CEO Jensen Huang Over National Security",
+            "summary": "During a Senate Banking Committee hearing, lawmakers from both parties heavily criticized Nvidia CEO Jensen Huang over his relationship with a Chinese tech executive and national security concerns regarding chip exports to China. Huang claimed ignorance and memory lapses regarding security forms, export controls, and his company's operations, drawing sharp bipartisan skepticism. Both Democrats and Republicans seized the opportunity to scrutinize the billionaire tech leader, exposing deep political frustration with Silicon Valley.",
+            "tag": "CONGRESS",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 7.3
+            }
+          }
+        ]
+      }
+    }
+  }
+}
