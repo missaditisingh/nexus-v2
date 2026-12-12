@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-12",
+  "label": "Today",
+  "lastUpdated": "2026-12-12T21:13:19.151Z",
+  "agentLog": [
+    {
+      "timestamp": "21:12:35",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit ff8fbbe: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:12:35",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:12:41",
+      "module": "SCOUT",
+      "message": "Scouted 111 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:12:41",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:12:41",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 67 off-beat/redundant wires. 44 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:12:41",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:12:41",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:13:19",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 28 items (6 via LLM, 22 via deterministic synthesis; top 15 LLM quota applied, 1 dropped for thin context). Tokens: 21063. Est cost: $0.00348.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:13:19",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:13:19",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (28 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "21:13:19",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-12 live (28 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261212-7",
+            "source": "TechCrunch AI",
+            "date": "2026-12-11",
+            "headline": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+            "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 8.2,
+              "relevance": 9.5,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261212-15",
+            "source": "TechCrunch AI",
+            "date": "2026-12-12",
+            "headline": "Google may have paused its work with data labeling startup Mercor",
+            "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261212-16",
+            "source": "TechCrunch AI",
+            "date": "2026-12-12",
+            "headline": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+            "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261212-11",
+            "source": "arXiv Preprint",
+            "date": "2026-12-10",
+            "headline": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+            "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.17347v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261212-14",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-08",
+            "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
+            "tag": "REASONING",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261212-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-10",
+            "headline": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+            "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.17340v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-research-20261212-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-10",
+            "headline": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+            "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.17333v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261212-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-10",
+            "headline": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+            "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.17319v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261212-4",
+            "source": "The Verge AI",
+            "date": "2026-12-11",
+            "headline": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video Processing",
+            "summary": "OpenAI is rolling out GPT-6.3 Astra, a new flagship AI model that natively perceives audio and video for the first time. Instead of converting sound and motion into text transcripts and still images, the model processes multimedia input directly.",
+            "tag": "MODEL_LAUNCH",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261212-17",
+            "source": "The Verge AI",
+            "date": "2026-12-12",
+            "headline": "OpenAI’s new water and power numbers are missing the big picture",
+            "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261212-18",
+            "source": "The Verge AI",
+            "date": "2026-12-11",
+            "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+            "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261212-19",
+            "source": "The Verge AI",
+            "date": "2026-12-11",
+            "headline": "Meta’s Muse Charm is a little too cute",
+            "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261212-1",
+            "source": "FTC Press",
+            "date": "2026-12-09",
+            "headline": "FTC Order Blocks Cencora From Acquiring EyeSouth Retina Practices",
+            "summary": "The Federal Trade Commission accepted a proposed order resolving allegations regarding Cencora Inc.’s $1.1 billion acquisition of EyeSouth Holdings' retina specialist business. The order prohibits Cencora from acquiring practices in Miami and Houston to preserve competition in retina specialist services.",
+            "tag": "ANTITRUST",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9,
+              "relevance": 8.8,
+              "total": 8.9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261212-2",
+            "source": "FTC Press",
+            "date": "2026-12-10",
+            "headline": "FTC and Five States Penalize Rocket Money $27.5 Million Over Deceptive Subscriptions",
+            "summary": "The Federal Trade Commission and five states penalized Rocket Money over deceptive savings claims and hard-to-cancel subscriptions. Under the settlement terms, the company must pay $27.5 million and cease its unlawful conduct. The action targets allegations that the app trapped consumers in unwanted subscriptions and misrepresented savings.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9,
+              "total": 8.5
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261212-27",
+            "source": "MarketWatch Top",
+            "date": "2026-12-12",
+            "headline": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+            "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261212-10",
+            "source": "ScienceDaily",
+            "date": "2026-12-12",
+            "headline": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+            "summary": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists closer to confirming a long-sought prediction.",
+            "tag": "PHYSICS",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "science-frontier-20261212-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-12",
+            "headline": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+            "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
+            "tag": "AEROSPACE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261212-13",
+            "source": "ScienceDaily",
+            "date": "2026-12-12",
+            "headline": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+            "summary": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
+            "tag": "AEROSPACE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261212-22",
+            "source": "arXiv Preprint",
+            "date": "2026-12-10",
+            "headline": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+            "summary": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinement.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.17341v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "science-frontier-20261212-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-10",
+            "headline": "Universal local decoders for confined quantum LDPC codes",
+            "summary": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees. To address this, we develop a universal \\emph{local inference} decoder, inspired by the statistical mechanics of cooling, whose computational efficiency follows directly from the energy landscape of the code. The universality is as follows: given any CSS qLDPC code family with linear confinement, local inference provides a non-zero threshold against local stochastic errors with average decoding time $\\mathbb{E}[t_{\\mathrm{dec}}] = O(n)$.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.17305v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261212-20",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+            "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261212-21",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+            "summary": "The single biggest video game ever took home the industry’s top prize.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261212-28",
+            "source": "Ars Technica",
+            "date": "2026-12-11",
+            "headline": "VMware now requires “entitlement-verified logins” to access support articles",
+            "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.5
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261212-3",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-11",
+            "headline": "Supreme Court Hears Challenge to Trump Administration's Third-Country Removal Program",
+            "summary": "The Supreme Court heard oral arguments regarding a legal challenge to the Department of Homeland Security's third-country removal program. Immigrants sent to countries such as Equatorial Guinea and Eswatini have faced detention, abuse, or deportation back to homelands where they fled persecution. The justices evaluated procedural issues including class-action standing and notice requirements while considering whether judicial review applies to the policy.",
+            "tag": "IMMIGRATION",
+            "url": "https://www.theatlantic.com/ideas/2026/12/supreme-court-trump-dvd-dhs/689753/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.2,
+              "relevance": 7.2,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261212-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Mayor Mamdani proposes a four-billion-dollar plan to repair the deteriorating BQE",
+            "summary": "New York City Mayor Zohran Mamdani announced a $4 billion plan to build temporary bypass roads while repairing the decaying Brooklyn-Queens Expressway cantilever over 10 years starting in 2030. The proposal faces skepticism from transportation experts and residents who cite severe engineering challenges, potential lawsuits, and extreme proximity to homes. Alternate solutions such as tunneling, capping, or fully decommissioning the highway remain hindered by massive costs, structural risks, and intergovernmental obstacles.",
+            "tag": "INFRASTRUCTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.5,
+              "relevance": 8.2,
+              "total": 8.2
+            }
+          },
+          {
+            "id": "culture-voices-20261212-5",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-07",
+            "headline": "Dual-earner families face domestic burnout despite egalitarian parenting models",
+            "summary": "Dual-earner households encounter severe friction managing domestic labor and child care under outdated structural systems. Experts highlight that rising parenting expectations and demanding jobs leave working parents seeking external support or policy reforms. Potential solutions include subsidized child-care guarantees, flexible work schedules, and a broader cultural revaluation of caregiving.",
+            "tag": "CARE_ECONOMY",
+            "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 6,
+              "relevance": 8.8,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "culture-voices-20261212-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-12",
+            "headline": "The Austerity Economy Is Coming",
+            "summary": "Americans have already racked up new records in holiday shopping this year. Sure, inflation is high and consumer sentiment has been tumbling since early 2025, but personal consumption, adjusted for inflation, has risen faster than the rate of growth of the economy as a whole for the year to September . Americans may tell pollsters that they are pessimistic about the economy, but retailers are enjoying a banner season .",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "culture-voices-20261212-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-10",
+            "headline": "Why New York Sacrificed Its Safe Subways",
+            "summary": "N obody who watches the video of Liang Jie Cai, or “Jacky,” in the last moments of his life can fail to be disgusted or demoralized. Three adolescents surround Liang, 42, a Chinese immigrant taking a Brooklyn subway train home from work on Thanksgiving eve. They taunt, surround, and attack him.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 7.2
+            }
+          }
+        ]
+      }
+    }
+  }
+}
