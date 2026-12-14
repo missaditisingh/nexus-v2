@@ -1,0 +1,737 @@
+{
+  "date": "2026-12-14",
+  "label": "Today",
+  "lastUpdated": "2026-12-14T23:49:05.261Z",
+  "agentLog": [
+    {
+      "timestamp": "23:48:13",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 7e2ea5b: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:48:13",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:48:22",
+      "module": "SCOUT",
+      "message": "Scouted 112 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:48:22",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:48:22",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 66 off-beat/redundant wires. 46 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:48:22",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:48:22",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:49:05",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 31 items (13 via LLM, 18 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 15092. Est cost: $0.00294.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:49:05",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:49:05",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (31 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "23:49:05",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-14 live (31 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261214-6",
+            "source": "TechCrunch AI",
+            "date": "2026-12-14",
+            "headline": "Perplexity Secures New Funding at $35 Billion Valuation",
+            "summary": "Perplexity has successfully raised capital at a $35 billion valuation, featuring participation from Nvidia. This funding reflects the ongoing success of the company's pivot toward enterprise AI solutions.",
+            "tag": "AI-VENTURE",
+            "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9.8,
+              "relevance": 9.5,
+              "total": 7.7
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261214-16",
+            "source": "TechCrunch AI",
+            "date": "2026-12-14",
+            "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+            "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 5.2,
+              "relevance": 7.8,
+              "total": 6.5
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261214-5",
+            "source": "arXiv Preprint",
+            "date": "2026-12-11",
+            "headline": "SCHetch Benchmark Evaluates Vision-Language Models on PCB Schematic Reconstruction",
+            "summary": "Researchers introduce SCHetch, a benchmark comprising 2,171 samples designed to evaluate vision-language models on verifiable printed circuit board schematic reconstruction from images. Evaluations of 13 representative models reveal that even the strongest systems struggle with circuit connectivity, with the top model achieving a mean netlist Jaccard of only 51.9%. These findings demonstrate that complex engineering tasks expose limitations across multiple steps of the VLM reconstruction pipeline.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.19037v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261214-13",
+            "source": "arXiv Preprint",
+            "date": "2026-12-11",
+            "headline": "PolyCoSci Recurrent Agent Harness Accelerates Polymer Discovery",
+            "summary": "PolyCoSci is a recurrent agent harness powered by a large language model that mimics domain expert strategies to discover polymers with targeted thermal conductivities. By combining substructure queries, graph neural network rankings, and molecular dynamics evaluations, the agent efficiently cleared multiple thermal-conductivity targets across independent campaigns. The harness records queries, batches, and rationales, providing a transparent audit trail of the agent's search decisions.",
+            "tag": "POLYMER_AI",
+            "url": "http://arxiv.org/abs/2612.19022v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261214-12",
+            "source": "arXiv Preprint",
+            "date": "2026-12-11",
+            "headline": "PLAMI Framework Combines Agent Reasoning with Frozen VLA Policies",
+            "summary": "Researchers introduce PLAMI, an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to handle long-horizon manipulation. By constructing structured execution reports and compact visual summaries, the system assesses progress, diagnoses failures, and selectively applies direct control. Evaluated on RoboCasa365, RoboVoLo, and a real UR5 robot, the approach achieves state-of-the-art performance and reduces inference costs.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.19034v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261214-15",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-08",
+            "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
+            "tag": "REASONING",
+            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261214-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-11",
+            "headline": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+            "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.19029v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261214-2",
+            "source": "The Verge AI",
+            "date": "2026-12-14",
+            "headline": "OpenAI upgrades macOS desktop app with Skydive computer control",
+            "summary": "OpenAI is updating the ChatGPT macOS desktop app with a faster interface called Skydive, powered by the new GPT-6.1 Terra model. The system is designed to control a user's computer to complete tasks quickly by clicking through applications.",
+            "tag": "AI_VENTURE",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261214-17",
+            "source": "The Verge AI",
+            "date": "2026-12-14",
+            "headline": "Apple is delaying Siri Recap and Live Rewind",
+            "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 7.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261214-18",
+            "source": "The Verge AI",
+            "date": "2026-12-14",
+            "headline": "Apple’s iOS 27.3 update expands Siri AI",
+            "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261214-19",
+            "source": "The Verge AI",
+            "date": "2026-12-14",
+            "headline": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+            "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261214-20",
+            "source": "The Verge AI",
+            "date": "2026-12-14",
+            "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+            "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261214-1",
+            "source": "FTC Press",
+            "date": "2026-12-09",
+            "headline": "FTC Proposed Order Preserves Competition in Retina Specialist Markets",
+            "summary": "The Federal Trade Commission accepted a proposed order to resolve allegations that Cencora Inc.'s $1.1 billion acquisition of EyeSouth Holdings would harm competition. The order prohibits Cencora from acquiring EyeSouth's retina specialist practices in Miami and Houston.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9,
+              "relevance": 9,
+              "total": 9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261214-3",
+            "source": "FTC Press",
+            "date": "2026-12-10",
+            "headline": "FTC and States Penalize Rocket Money Over Subscriptions and Deceptive Claims",
+            "summary": "The Federal Trade Commission and multiple state attorneys general are taking action against Rocket Money for trapping users in difficult-to-cancel subscriptions and making deceptive savings claims. Under the settlement terms, the company must pay $27.5 million and cease unlawful conduct.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 8.5
+            }
+          }
+        ],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261214-30",
+            "source": "Foreign Policy",
+            "date": "2026-12-14",
+            "headline": "Europe’s ‘China Shock’ Is Really a German Malaise",
+            "summary": "An economy betting the house on cars isn’t ready to compete in future markets.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/14/europe-germany-china-shock-eu-economy-electric-cars-quotas-trade/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261214-26",
+            "source": "MarketWatch Top",
+            "date": "2026-12-14",
+            "headline": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+            "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261214-31",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-12-14",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-12-14.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261214-8",
+            "source": "Nature News",
+            "date": "2026-12-14",
+            "headline": "Nature publishes its picks for the top science images of 2026",
+            "summary": "Nature News has released its selections for the best science images of 2026. The curated collection highlights notable visual achievements and photography in scientific fields for the year.",
+            "tag": "SCIENCE",
+            "url": "https://www.nature.com/articles/d41586-026-03984-2",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "science-frontier-20261214-11",
+            "source": "ScienceDaily",
+            "date": "2026-12-14",
+            "headline": "Stanford experts reveal common misconceptions about American protein consumption",
+            "summary": "America's obsession with protein has driven products from protein chips to fortified water into the mainstream. However, Stanford Medicine experts state that the scientific evidence may not support this hype, noting that most Americans already consume sufficient protein.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "science-frontier-20261214-21",
+            "source": "Phys.org",
+            "date": "2026-12-14",
+            "headline": "Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+            "summary": "The sun was just cracking the horizon as Roger Hanlon, a senior scientist at the Marine Biological Laboratory, waited patiently in the shallows of the Caribbean Sea for an octopus to emerge from its den. With a career studying octopuses that spans 50 years, Hanlon has spent thousands of hours underwater, waiting for them to emerge and go about their days so he can record and decipher their adaptive camouflaging tactics.",
+            "tag": "SCIENCE",
+            "url": "https://phys.org/news/2026-12-plain-sight-effective-octopus-camouflage.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "science-frontier-20261214-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-11",
+            "headline": "Quantum selection of classical attractors",
+            "summary": "Multistable quantum systems with identical phase-space drift and diffusion can select different stationary states, even in the semiclassical limit. We demonstrate this for two driven Kerr resonators, one coupled to vacuum and the other to a thermal reservoir, whose truncated Wigner equations coincide. Their deterministic dynamics and leading local fluctuations agree, yet their stationary states, with the long-time limit taken first, concentrate on opposite attractors as the noise strength $ε$ vanishes at fixed reservoir occupation.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.18913v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261214-28",
+            "source": "arXiv Preprint",
+            "date": "2026-12-11",
+            "headline": "Multifractality meets Quantum Designs",
+            "summary": "Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity. In this work, we ask whether multifractal (MF) states can be Haar-like, and show that the answer is controlled by their fractal dimensions $D_k$. First, we derive a general lower bound on the frame potential in terms of the inverse participation ratios of the ensemble, which shows that ensembles with $D_k 1/2$, with a sharp threshold at $D_k = 1/2$, even though they are non-ergodic and, for sparse states, supported on a vanishing fraction of the Hilbert space.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.19025v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261214-22",
+            "source": "Wired Culture",
+            "date": "2026-12-13",
+            "headline": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+            "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261214-23",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+            "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261214-24",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+            "summary": "The single biggest video game ever took home the industry’s top prize.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261214-29",
+            "source": "Ars Technica",
+            "date": "2026-12-14",
+            "headline": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+            "summary": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.7
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261214-4",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-11",
+            "headline": "Supreme Court Hears Arguments on Third-Country Immigrant Removals",
+            "summary": "The Supreme Court heard oral arguments regarding the legality of the Department of Homeland Security's third-country removal program, which has sent thousands of immigrants to nations like Equatorial Guinea. Detainees face imprisonment without criminal charges and threats of being returned to countries they originally fled from to escape persecution. The Court previously allowed the removals to continue via shadow docket rulings while the current legal challenge proceeds.",
+            "tag": "IMMIGRATION",
+            "url": "https://www.theatlantic.com/ideas/2026/12/supreme-court-trump-dvd-dhs/689753/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.2,
+              "relevance": 9,
+              "total": 8.6
+            }
+          },
+          {
+            "id": "culture-voices-20261214-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-12",
+            "headline": "America's Postwar Consumer Era Faces Looming Austerity and Economic Shift",
+            "summary": "Market dynamics that propelled consumer spending as the main engine of American economic growth are changing due to massive capital investments in AI, infrastructure, and federal debt. These shifts threaten to increase borrowing costs, drive up prices, and force households into a period of creeping austerity. Although consumer spending has historically driven U.S. economic activity, the resulting consumerism has coincided with declining personal satisfaction and social well-being.",
+            "tag": "ECONOMY",
+            "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 7.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "culture-voices-20261214-10",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-10",
+            "headline": "New York City Must Restore Preventative Policing to Secure Subways",
+            "summary": "Subway killings and violent crimes in New York City have risen sharply since the coronavirus pandemic, totaling 50 murders in under seven years. The text argues that the city can reduce these homicides by returning to preventative policing strategies, such as enforcing penalties for fare evasion and low-level infractions that often precede violent offenses. Overcoming this transit safety crisis requires shifting away from recent criminal-justice leniency and addressing chronic lawbreakers through detention or mental health care.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261214-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-14",
+            "headline": "Evangelical Leaders Confront Their Complicity in Trump's Moral Compromises",
+            "summary": "Prominent evangelical leaders Tony Perkins and Al Mohler have recently begun lamenting a culture that excuses the sins of powerful leaders for utilitarian reasons. For years, however, both men provided political cover and moral \"mulligans\" for Donald Trump despite his numerous scandals and betrayals of evangelical priorities. Their recent critiques emerge amid changing political tides, though their long-term support has already severely damaged the public credibility of American Christianity.",
+            "tag": "CULTURE",
+            "url": "https://www.theatlantic.com/ideas/2026/12/evangelicals-trump/689767/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 2.5,
+              "relevance": 9.5,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "culture-voices-20261214-14",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-08",
+            "headline": "The Texans Who See Sharia Law Around Every Corner",
+            "summary": "One Friday night in September, I found myself on the tour bus for a documentary called Remember the Alamo: Don’t Sharia My Texas . As you might infer from the title, the film is not flattering toward Muslims. It advances several propositions: Islam is a totalitarian political ideology masquerading as a religion; Muslims are commanded by Sharia to infiltrate the United States and upend the Constitution; and a cell of Muslims intent on cultural jihad is already operational in Texas.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/magazine/2027/01/texas-anti-muslim-politics/689400/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          }
+        ]
+      }
+    }
+  }
+}
