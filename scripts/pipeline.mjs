@@ -15,6 +15,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 import { validateEdition, reportVerdict } from './validate-edition.mjs';
+import { validateSynthReply } from './validate-synth.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -568,7 +569,7 @@ async function listAvailableModels(apiKey) {
   try {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 6000);
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${apiKey}`, {
+    const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models', {
       headers: {
         'Content-Type': 'application/json',
         'x-goog-api-key': apiKey,
@@ -642,7 +643,7 @@ Context: ${sanitizedText || item.headline}`;
         const controller = new AbortController();
         const timeout = setTimeout(() => controller.abort(), 12000);
 
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`, {
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -1276,6 +1277,7 @@ async function synth(rankedCandidates, agentLog) {
   let totalCandidateTokens = 0;
   let estimatedCostUSD = 0;
   let droppedForLackOfSubstance = 0;
+  let rejectedModelFields = 0;
   let lastLlmErrorStatus = null;
 
   const apiKey = process.env.GEMINI_API_KEY || process.env.LLM_API_KEY;
@@ -1339,19 +1341,37 @@ async function synth(rankedCandidates, agentLog) {
           totalCandidateTokens += geminiRes.candidatesTokens;
           estimatedCostUSD += geminiRes.promptTokens * 0.00000015 + geminiRes.candidatesTokens * 0.0000006;
 
-          let finalTag = geminiRes.parsed.tag || assignTag(item, item.columnHint);
+          // --- SYNTH REPLY GUARD ------------------------------------------
+          // Untrusted article text is interpolated into the prompt above, so
+          // nothing coming back is trusted on shape alone. Every field is
+          // checked; a refused field falls back to the value this pipeline
+          // computed for itself. A refusal costs one field, never the run.
+          const checked = validateSynthReply(geminiRes.parsed, {
+            sourceText: `${item.headline} ${item.rawText || ''}`,
+            overlapFn: computeOverlapSimilarity,
+          });
+          if (checked.rejected.length > 0) {
+            rejectedModelFields += checked.rejected.length;
+            console.warn(
+              `[SYNTH GUARD] refused ${checked.rejected.join(', ')} on `
+              + `"${String(item.headline || '').slice(0, 70)}"`
+            );
+          }
+
+          let finalTag = checked.tag || assignTag(item, item.columnHint);
           // Ensure column-aware tag correctness
           if (item.columnHint === 'research' && finalTag === 'VENTURE') {
             finalTag = 'RESEARCH';
           }
 
-          const parsedRel = parseFloat(geminiRes.parsed.relevanceScore);
-          const finalRel = !isNaN(parsedRel) ? Math.min(9.5, Math.max(3.0, parsedRel)) : computeRelevance(item);
+          const finalRel = checked.relevanceScore !== null
+            ? Math.min(9.5, Math.max(3.0, checked.relevanceScore))
+            : computeRelevance(item);
 
           synthesized.push({
             ...item,
-            headline: geminiRes.parsed.headline || item.headline,
-            summary: cleanSummaryText(geminiRes.parsed.summary || sanitizedText || item.headline),
+            headline: checked.headline || item.headline,
+            summary: cleanSummaryText(checked.summary || sanitizedText || item.headline),
             tag: finalTag,
             relevanceScore: finalRel,
             synthesisMethod: 'llm',
@@ -1421,7 +1441,7 @@ async function synth(rankedCandidates, agentLog) {
     agentLog.push({
       timestamp: getFormattedTime(),
       module: 'SYNTH',
-      message: `Synthesis complete for ${synthesized.length} items (${llmSuccessCount} via LLM, ${deterministicSuccessCount} via deterministic synthesis; top 15 LLM quota applied, ${droppedForLackOfSubstance} dropped for thin context). Tokens: ${totalTokens}. Est cost: ${costStr}.`,
+      message: `Synthesis complete for ${synthesized.length} items (${llmSuccessCount} via LLM, ${deterministicSuccessCount} via deterministic synthesis; top 15 LLM quota applied, ${droppedForLackOfSubstance} dropped for thin context). Tokens: ${totalTokens}. Est cost: ${costStr}. Guard refused ${rejectedModelFields} model field(s).`,
       status: 'ok',
     });
   } else {
