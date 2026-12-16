@@ -1,72 +1,78 @@
 {
   "date": "2026-12-16",
   "label": "Today",
-  "lastUpdated": "2026-12-16T01:43:44.122Z",
+  "lastUpdated": "2026-12-16T16:28:04.368Z",
   "agentLog": [
     {
       "timestamp": "01:42:33",
-      "module": "SCOUT",
-      "message": "Pipeline active on commit b9a2578: \"feat(synth): validate the model reply before it re\"",
+      "module": "SYSTEM",
+      "message": "Earlier runs today: 11 prior audit records archived from previous execution cycles.",
       "status": "ok"
     },
     {
-      "timestamp": "01:42:33",
+      "timestamp": "16:27:14",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 8db88a9: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "16:27:14",
       "module": "SCOUT",
       "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
       "status": "ok"
     },
     {
-      "timestamp": "01:42:40",
+      "timestamp": "16:27:20",
       "module": "SCOUT",
-      "message": "Scouted 107 candidate signals across 5 beats (all within 7-day window).",
+      "message": "Scouted 116 candidate signals across 5 beats (all within 7-day window).",
       "status": "ok"
     },
     {
-      "timestamp": "01:42:40",
+      "timestamp": "16:27:20",
       "module": "RANK",
       "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
       "status": "ok"
     },
     {
-      "timestamp": "01:42:40",
+      "timestamp": "16:27:20",
       "module": "RANK",
-      "message": "Deduplication & relevance floor dropped 66 off-beat/redundant wires. 41 candidates evaluated.",
+      "message": "Deduplication & relevance floor dropped 66 off-beat/redundant wires. 50 candidates evaluated.",
       "status": "ok"
     },
     {
-      "timestamp": "01:42:40",
+      "timestamp": "16:27:20",
       "module": "SYNTH",
       "message": "Selecting candidates clearing quality floor for synthesis.",
       "status": "ok"
     },
     {
-      "timestamp": "01:42:41",
+      "timestamp": "16:27:20",
       "module": "SYNTH",
       "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
       "status": "ok"
     },
     {
-      "timestamp": "01:43:44",
+      "timestamp": "16:28:04",
       "module": "SYNTH",
-      "message": "Synthesis complete for 31 items (15 via LLM, 16 via deterministic synthesis; top 15 LLM quota applied, 1 dropped for thin context). Tokens: 18049. Est cost: $0.00344. Guard refused 14 model field(s).",
+      "message": "Deterministic synthesis (LLM temporarily unavailable, HTTP 503): 31 items via deterministic synthesis, 0 via LLM (1 dropped for thin context). Est cost: free tier.",
       "status": "ok"
     },
     {
-      "timestamp": "01:43:44",
+      "timestamp": "16:28:04",
       "module": "EDITOR",
       "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
       "status": "ok"
     },
     {
-      "timestamp": "01:43:44",
+      "timestamp": "16:28:04",
       "module": "EDITOR",
-      "message": "Enforced strict 5-item column quotas across all beats (31 total dispatches).",
+      "message": "Daily merge: retained existing dispatches, integrated new signals, enforced strict 5-item column quotas.",
       "status": "ok"
     },
     {
-      "timestamp": "01:43:44",
+      "timestamp": "16:28:04",
       "module": "PUBLISH",
-      "message": "Artifacts committed to /public/data/. Edition 2026-12-16 live (31 dispatches).",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-16 live (35 dispatches).",
       "status": "ok"
     }
   ],
@@ -74,6 +80,26 @@
     "ai-venture": {
       "columns": {
         "venture": [
+          {
+            "id": "ai-venture-venture-20261216-33",
+            "source": "TechCrunch AI",
+            "date": "2026-12-16",
+            "headline": "Ramp’s valuation nearly doubles in six months with $3B raise",
+            "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 7.6
+            }
+          },
           {
             "id": "ai-venture-venture-20261216-6",
             "source": "TechCrunch AI",
@@ -117,6 +143,26 @@
         ],
         "research": [
           {
+            "id": "ai-venture-research-20261216-32",
+            "source": "arXiv Preprint",
+            "date": "2026-12-15",
+            "headline": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+            "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-frequency pitch.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.25128v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
             "id": "ai-venture-research-20261216-12",
             "source": "arXiv Preprint",
             "date": "2026-12-14",
@@ -137,83 +183,63 @@
             }
           },
           {
-            "id": "ai-venture-research-20261216-23",
+            "id": "ai-venture-research-20261216-35",
             "source": "arXiv Preprint",
-            "date": "2026-12-14",
-            "headline": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-            "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction.",
+            "date": "2026-12-15",
+            "headline": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+            "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider.",
             "tag": "BENCHMARK",
-            "url": "http://arxiv.org/abs/2612.22952v1",
+            "url": "http://arxiv.org/abs/2612.25148v1",
             "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
             "beat": "ai-venture",
             "column": "research",
             "scores": {
               "authority": 8.5,
               "corroboration": 3,
-              "novelty": 5.2,
-              "magnitude": 4.2,
-              "relevance": 9.5,
-              "total": 6
-            }
-          },
-          {
-            "id": "ai-venture-research-20261216-24",
-            "source": "arXiv Preprint",
-            "date": "2026-12-14",
-            "headline": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
-            "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience.",
-            "tag": "BENCHMARK",
-            "url": "http://arxiv.org/abs/2612.22933v1",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "ai-venture",
-            "column": "research",
-            "scores": {
-              "authority": 8.5,
-              "corroboration": 3,
-              "novelty": 5.2,
-              "magnitude": 4.2,
-              "relevance": 9.5,
-              "total": 6
-            }
-          },
-          {
-            "id": "ai-venture-research-20261216-26",
-            "source": "arXiv Preprint",
-            "date": "2026-12-14",
-            "headline": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
-            "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate.",
-            "tag": "BENCHMARK",
-            "url": "http://arxiv.org/abs/2612.22960v1",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "ai-venture",
-            "column": "research",
-            "scores": {
-              "authority": 8.5,
-              "corroboration": 3,
-              "novelty": 5.2,
+              "novelty": 9.4,
               "magnitude": 4.2,
               "relevance": 8.8,
-              "total": 5.9
+              "total": 6.8
             }
           },
           {
-            "id": "ai-venture-research-20261216-27",
+            "id": "ai-venture-research-20261216-37",
             "source": "arXiv Preprint",
-            "date": "2026-12-14",
-            "headline": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-            "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not.",
-            "tag": "REASONING",
-            "url": "http://arxiv.org/abs/2612.22959v1",
+            "date": "2026-12-15",
+            "headline": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+            "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.25139v1",
             "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
             "beat": "ai-venture",
             "column": "research",
             "scores": {
               "authority": 8.5,
               "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261216-40",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-16",
+            "headline": "Making data security an advantage in the AI era",
+            "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.….",
+            "tag": "FRONTIER",
+            "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
               "novelty": 5.2,
               "magnitude": 4.2,
-              "relevance": 8.8,
-              "total": 5.9
+              "relevance": 6.5,
+              "total": 6.4
             }
           }
         ],
@@ -236,6 +262,46 @@
               "magnitude": 4.2,
               "relevance": 9.2,
               "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261216-39",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+            "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261216-41",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+            "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
             }
           },
           {
@@ -392,7 +458,28 @@
     },
     "markets": {
       "columns": {
-        "macro": [],
+        "macro": [
+          {
+            "id": "markets-macro-20261216-43",
+            "source": "MarketWatch Top",
+            "date": "2026-12-16",
+            "headline": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+            "summary": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
         "company-moves": [
           {
             "id": "markets-company-moves-20261216-31",
@@ -462,6 +549,46 @@
             }
           },
           {
+            "id": "science-frontier-20261216-36",
+            "source": "ScienceDaily",
+            "date": "2026-12-16",
+            "headline": "The secret to a longer life may involve less protein, not fewer calories",
+            "summary": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261216-42",
+            "source": "Phys.org",
+            "date": "2026-12-16",
+            "headline": "Bubble breakthrough: Solution to cold water pollution will help protect fish populations",
+            "summary": "A major engineering project involving UNSW's Water Research Laboratory could transform how Australia manages one of its most damaging—and least understood—river health problems.",
+            "tag": "SCIENCE",
+            "url": "https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
             "id": "science-frontier-20261216-22",
             "source": "arXiv Preprint",
             "date": "2026-12-14",
@@ -479,46 +606,6 @@
               "magnitude": 4.2,
               "relevance": 9.5,
               "total": 6.1
-            }
-          },
-          {
-            "id": "science-frontier-20261216-25",
-            "source": "arXiv Preprint",
-            "date": "2026-12-14",
-            "headline": "Reaching quantum speed limit in a photonic lattice",
-            "summary": "Optical waveguide lattices provide a natural platform to encode and coherently transfer optical information. While propagation of optical signals along the waveguides is inherently fast, the transfer in the transverse direction requires engineered couplings and sufficient propagation lengths. The tight-binding nature of waveguide lattices sets an upper limit on the speed of such transfer known as the quantum speed limit.",
-            "tag": "PHYSICS",
-            "url": "http://arxiv.org/abs/2612.22884v1",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "science",
-            "column": "frontier",
-            "scores": {
-              "authority": 8.6,
-              "corroboration": 3,
-              "novelty": 5.2,
-              "magnitude": 4.2,
-              "relevance": 8.8,
-              "total": 6
-            }
-          },
-          {
-            "id": "science-frontier-20261216-29",
-            "source": "arXiv Preprint",
-            "date": "2026-12-14",
-            "headline": "Non-Hermitian Percolation",
-            "summary": "Disorder is unavoidable in any real system, and understanding its effects has shaped much of modern lattice physics. Meanwhile, non-reciprocity, whereby interactions differ in their two directions, now pervades systems from photonic and mechanical metamaterials to quantum simulators and networks. Yet, how it interplays with disorder is not understood in generality.",
-            "tag": "BIOTECH",
-            "url": "http://arxiv.org/abs/2612.22950v1",
-            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
-            "beat": "science",
-            "column": "frontier",
-            "scores": {
-              "authority": 8.6,
-              "corroboration": 3,
-              "novelty": 5.2,
-              "magnitude": 4.2,
-              "relevance": 7.8,
-              "total": 5.8
             }
           }
         ]
@@ -710,13 +797,13 @@
             }
           },
           {
-            "id": "culture-voices-20261216-13",
+            "id": "culture-voices-20261216-34",
             "source": "The Atlantic Ideas",
-            "date": "2026-12-15",
-            "headline": "The Least Heroic Form of Government",
-            "summary": "Director Antonin Baudry condensed Charles de Gaulle's life into a two-part biographical movie focusing on his World War II leadership from June 1940 to August 1944. Initially facing sluggish ticket sales in France, the film gained massive popularity during a historic heat wave and is now available for streaming in the United States. The movie portrays de Gaulle as a scrappy underdog navigating tensions with Allied leaders like Winston Churchill and Franklin D. Roosevelt.",
+            "date": "2026-12-16",
+            "headline": "The Literary Industry Is Destroying Its Own Credibility",
+            "summary": "L iterary journals and award committees would seem like natural candidates to lead the fight against “authors” who pass off AI-generated writing as their own. Literature is a fundamentally human endeavor, after all, and its cultural legitimacy depends upon it remaining so. Yet instead of cracking down on machine-produced stories, some of these institutions are calling into doubt the best tools we have to distinguish between human and AI texts—and, in the process, helping literary charlatans deceive the public.",
             "tag": "REPORT",
-            "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
+            "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed",
             "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
             "beat": "culture",
             "column": "voices",
@@ -725,8 +812,8 @@
               "corroboration": 6.5,
               "novelty": 5.2,
               "magnitude": 4.2,
-              "relevance": 8.5,
-              "total": 6.7
+              "relevance": 9.5,
+              "total": 6.8
             }
           }
         ]
