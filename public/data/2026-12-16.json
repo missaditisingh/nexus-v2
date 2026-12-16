@@ -1,0 +1,736 @@
+{
+  "date": "2026-12-16",
+  "label": "Today",
+  "lastUpdated": "2026-12-16T01:43:44.122Z",
+  "agentLog": [
+    {
+      "timestamp": "01:42:33",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit b9a2578: \"feat(synth): validate the model reply before it re\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:42:33",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:42:40",
+      "module": "SCOUT",
+      "message": "Scouted 107 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:42:40",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:42:40",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 66 off-beat/redundant wires. 41 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:42:40",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:42:41",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:43:44",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 31 items (15 via LLM, 16 via deterministic synthesis; top 15 LLM quota applied, 1 dropped for thin context). Tokens: 18049. Est cost: $0.00344. Guard refused 14 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:43:44",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:43:44",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (31 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "01:43:44",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-16 live (31 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261216-6",
+            "source": "TechCrunch AI",
+            "date": "2026-12-15",
+            "headline": "OpenAI safety auditor Goodfire raises $200M at a $2.1B valuation",
+            "summary": "Goodfire, launched in 2024 as a safety auditor hired by OpenAI to understand and control powerful AI models, has successfully raised $200 million. This funding round brings the company's valuation to $2.1 billion. The startup operates within the artificial intelligence sector focusing on model transparency and safety.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9.5,
+              "relevance": 9.5,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261216-11",
+            "source": "TechCrunch AI",
+            "date": "2026-12-15",
+            "headline": "Freebuff Secures $15 Million to Fund Free AI Tools Through Advertising",
+            "summary": "The Y Combinator-backed startup Freebuff has raised $15 million in funding with the bet that advertisements can successfully pay for free AI tools. The company currently reports having 1 million users alongside a $7.5 million annual run rate.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9,
+              "total": 6.9
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261216-12",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "DreamPrint Traces Deployed AI Agents to Their Training World Models",
+            "summary": "Researchers introduce DreamPrint, a method to verify whether an AI agent originated from a specific world model by watermarking the environment. The technique uses a secret key to embed anchor latents and actions into the world model, which the agent absorbs through reinforcement learning without losing task performance. The watermark can be recovered by querying the agent alone to achieve high detection rates with low false positives.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.22953v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261216-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+            "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.22952v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261216-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+            "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.22933v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261216-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+            "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.22960v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261216-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+            "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.22959v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261216-15",
+            "source": "The Verge AI",
+            "date": "2026-12-15",
+            "headline": "Google releases free computer use feature for macOS Gemini app",
+            "summary": "Google has made computer use available for free in the macOS Gemini app to handle tedious or repetitive desktop tasks. The feature operates in a background window with a live preview accessible directly from the chat interface.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261216-16",
+            "source": "The Verge AI",
+            "date": "2026-12-15",
+            "headline": "Muse AI now has a Windows app",
+            "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261216-17",
+            "source": "The Verge AI",
+            "date": "2026-12-15",
+            "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+            "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261216-1",
+            "source": "FTC Press",
+            "date": "2026-12-09",
+            "headline": "FTC Proposed Order Preserves Competition in Retina Specialist Markets",
+            "summary": "The Federal Trade Commission accepted a proposed order preventing Cencora from acquiring EyeSouth's retina specialist practices in Miami and Houston. This action resolves allegations that Cencora's $1.1 billion acquisition of EyeSouth's retina business would harm market competition for retina specialist services.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 9,
+              "relevance": 9.2,
+              "total": 9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261216-2",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Approves Final Order Requiring FleetCor to Pay $100 Million",
+            "summary": "The Federal Trade Commission has finalized an administrative order requiring FleetCor to pay $100 million. This payment settles an administrative action regarding the charging of unauthorized fees.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 8.2,
+              "relevance": 9.5,
+              "total": 8.9
+            }
+          },
+          {
+            "id": "politics-regulatory-20261216-3",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Secures $16 Million Order Against Klarna Over Buyer Protection",
+            "summary": "Klarna will pay $16 million to settle Federal Trade Commission allegations that it deceived consumers. The FTC stated the buy now, pay later provider falsely claimed to offer buyer protection and fast refunds when sellers failed to deliver.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.2,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261216-4",
+            "source": "FTC Press",
+            "date": "2026-12-10",
+            "headline": "FTC and States Penalize Rocket Money Over Deceptive Subscriptions",
+            "summary": "The Federal Trade Commission and multiple states have taken action against Rocket Money for trapping consumers in hard-to-cancel subscriptions and making deceptive savings claims. Under settlement terms, the company is required to pay $27.5 million and cease unlawful conduct.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 8.5
+            }
+          }
+        ],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261216-30",
+            "source": "Foreign Policy",
+            "date": "2026-12-14",
+            "headline": "Europe’s ‘China Shock’ Is Really a German Malaise",
+            "summary": "An economy betting the house on cars isn’t ready to compete in future markets.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/14/europe-germany-china-shock-eu-economy-electric-cars-quotas-trade/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261216-31",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-12-14",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-12-14.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261216-10",
+            "source": "ScienceDaily",
+            "date": "2026-12-14",
+            "headline": "Stanford experts reveal common misconceptions about American protein consumption",
+            "summary": "America's obsession with protein has reached extraordinary levels with fortified foods and beverages. However, Stanford Medicine experts note that the science may not justify this hype because most Americans already consume plenty of protein.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 8.5,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "science-frontier-20261216-14",
+            "source": "ScienceDaily",
+            "date": "2026-12-15",
+            "headline": "Oral arginine supplement significantly reduces Alzheimer's protein damage in mice",
+            "summary": "Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins in two animal models. This naturally occurring, inexpensive, and widely available amino acid demonstrates unexpected promise in fighting Alzheimer's disease.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261216-22",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "Automated discovery of quantum-enhanced telescopes",
+            "summary": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by distributing entanglement between telescopes and estimating the relative phase of the collected stellar light through local measurements.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.22914v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "science-frontier-20261216-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "Reaching quantum speed limit in a photonic lattice",
+            "summary": "Optical waveguide lattices provide a natural platform to encode and coherently transfer optical information. While propagation of optical signals along the waveguides is inherently fast, the transfer in the transverse direction requires engineered couplings and sufficient propagation lengths. The tight-binding nature of waveguide lattices sets an upper limit on the speed of such transfer known as the quantum speed limit.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.22884v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261216-29",
+            "source": "arXiv Preprint",
+            "date": "2026-12-14",
+            "headline": "Non-Hermitian Percolation",
+            "summary": "Disorder is unavoidable in any real system, and understanding its effects has shaped much of modern lattice physics. Meanwhile, non-reciprocity, whereby interactions differ in their two directions, now pervades systems from photonic and mechanical metamaterials to quantum simulators and networks. Yet, how it interplays with disorder is not understood in generality.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.22950v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261216-21",
+            "source": "Ars Technica",
+            "date": "2026-12-15",
+            "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
+            "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261216-18",
+            "source": "Wired Culture",
+            "date": "2026-12-13",
+            "headline": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+            "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261216-19",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+            "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261216-20",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "‘GTA VI’ Wins Game of the Year Because of Course It Does",
+            "summary": "The single biggest video game ever took home the industry’s top prize.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261216-28",
+            "source": "Ars Technica",
+            "date": "2026-12-15",
+            "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+            "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.8
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261216-5",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-11",
+            "headline": "The ‘Banal Horror’ of Third-Country Removals",
+            "summary": "The Supreme Court heard oral arguments regarding the legality of the Department of Homeland Security's third-country removal program, which sends immigrants to nations like Equatorial Guinea and Eswatini. Despite facing no criminal charges, detained individuals report abuse and threats of being returned to the very countries they fled to escape persecution. The Court previously allowed the removals to continue via its emergency docket without full explanation, while the DHS defends the policy.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/supreme-court-trump-dvd-dhs/689753/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.2,
+              "relevance": 9.2,
+              "total": 8.6
+            }
+          },
+          {
+            "id": "culture-voices-20261216-8",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-12",
+            "headline": "The Austerity Economy Is Coming",
+            "summary": "Massive capital investments for AI, infrastructure, and mounting federal debt are driving up interest rates and borrowing costs. These economic shifts threaten to end America's decades-long reliance on consumer spending as the primary engine of economic growth.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261216-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-10",
+            "headline": "Why New York Sacrificed Its Safe Subways",
+            "summary": "Subway homicides and violent crime in New York City have sharply increased since 2020 following a steep decline in enforcement against minor offenses and fare evasion. The author argues that restoring preventative policing for low-level infractions and holding chronic offenders accountable are necessary steps to reduce transit violence.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261216-7",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-14",
+            "headline": "Evangelicals Suddenly Discover That Trump Might Not Be Perfect",
+            "summary": "Prominent evangelical leaders Tony Perkins and Al Mohler have recently begun lamenting a culture that excuses the sins of the powerful for utilitarian reasons. For the better part of a decade, however, both men granted Donald Trump political mulligans and provided the moral cover necessary to sustain his support despite repeated scandals. By prioritizing political utility over biblical truth, these leaders and other white evangelicals accelerated a transactional ethic that has severely damaged the credibility of American Christianity.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/evangelicals-trump/689767/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 2.5,
+              "relevance": 9.5,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "culture-voices-20261216-13",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-15",
+            "headline": "The Least Heroic Form of Government",
+            "summary": "Director Antonin Baudry condensed Charles de Gaulle's life into a two-part biographical movie focusing on his World War II leadership from June 1940 to August 1944. Initially facing sluggish ticket sales in France, the film gained massive popularity during a historic heat wave and is now available for streaming in the United States. The movie portrays de Gaulle as a scrappy underdog navigating tensions with Allied leaders like Winston Churchill and Franklin D. Roosevelt.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.7
+            }
+          }
+        ]
+      }
+    }
+  }
+}
