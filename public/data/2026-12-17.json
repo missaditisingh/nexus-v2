@@ -1,0 +1,756 @@
+{
+  "date": "2026-12-17",
+  "label": "Today",
+  "lastUpdated": "2026-12-17T12:02:52.311Z",
+  "agentLog": [
+    {
+      "timestamp": "12:01:25",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 704774f: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:01:25",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:01:37",
+      "module": "SCOUT",
+      "message": "Scouted 104 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:01:37",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:01:37",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 66 off-beat/redundant wires. 38 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:01:37",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:01:38",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:02:52",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 32 items (15 via LLM, 17 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 14327. Est cost: $0.00286. Guard refused 10 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:02:52",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:02:52",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (32 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:02:52",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-17 live (32 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261217-6",
+            "source": "TechCrunch AI",
+            "date": "2026-12-16",
+            "headline": "Cybersecurity startup Cyera raises $1 billion and achieves $20 billion valuation",
+            "summary": "Cybersecurity startup Cyera has secured $1 billion in funding to offer a software platform that helps companies monitor and approve agent behavior. Following this latest funding round, the company is now valued at $20 billion.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 9,
+              "relevance": 9.2,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261217-19",
+            "source": "TechCrunch AI",
+            "date": "2026-12-17",
+            "headline": "How Higgsfield built a fast-growing business around AI video",
+            "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261217-25",
+            "source": "TechCrunch AI",
+            "date": "2026-12-17",
+            "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+            "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261217-26",
+            "source": "TechCrunch AI",
+            "date": "2026-12-16",
+            "headline": "The unfolding Jensen Huang scandal: a timeline",
+            "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261217-8",
+            "source": "arXiv Preprint",
+            "date": "2026-12-16",
+            "headline": "Causal Parallel Decoding Distillation Enhances Few-Step Autoregressive Video Generation",
+            "summary": "Researchers introduce Causal Parallel Decoding Distillation, a single-stage framework that matches causal and bidirectional teacher models to improve video generation quality and diversity. The method also incorporates a learnable key-value compressor and selector to bound attention costs and maintain long-horizon consistency over extended time horizons.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.27215v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261217-16",
+            "source": "arXiv Preprint",
+            "date": "2026-12-16",
+            "headline": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+            "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such models, existing dynamic methods cannot easily be used, and exactly minimizing the Germano identity error at every timestep would be computationally expensive.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.27198v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261217-18",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-16",
+            "headline": "Making data security an advantage in the AI era",
+            "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.….",
+            "tag": "FRONTIER",
+            "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-research-20261217-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-16",
+            "headline": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+            "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.27214v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-research-20261217-28",
+            "source": "arXiv Preprint",
+            "date": "2026-12-16",
+            "headline": "Sampling a Language Model by Perturbing Its Weights",
+            "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.27227v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261217-10",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "Google drops policy forcing AI overviews on school search",
+            "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products as part of a settlement with the Federal Trade Commission. School administrators will soon be able to choose a version of Search without these AI features, according to a blog post by Google VP and General Manager of Education Chris Phillips.",
+            "tag": "REGULATORY",
+            "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 7.8,
+              "relevance": 9,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261217-17",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+            "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261217-20",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+            "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261217-21",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "OpenAI thinks AI agents need to get simpler",
+            "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261217-22",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+            "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261217-1",
+            "source": "FTC Press",
+            "date": "2026-12-16",
+            "headline": "FTC Reaches Record $1 Billion Settlement With Google Over Children's Privacy Violations",
+            "summary": "Google will pay a record $1 billion to settle FTC charges that it turned on its Gemini chatbot and search services by default for children without notifying or obtaining parental consent. Additionally, the order blocks Google from requiring children to use a Gemini-powered chatbot to access Google Search.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 9.5,
+              "total": 9.4
+            }
+          },
+          {
+            "id": "politics-regulatory-20261217-2",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Approves Final Order Requiring FleetCor to Pay $100 Million",
+            "summary": "The Federal Trade Commission has finalized an administrative order requiring FleetCor to pay $100 million. The payment settles an action concerning the charging of unauthorized fees.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 8.2,
+              "relevance": 9,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261217-3",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Secures $16 Million Order Against Klarna Over Buyer Protection",
+            "summary": "The Federal Trade Commission has secured a $16 million order to settle allegations that Klarna deceived consumers. Klarna falsely claimed to provide buyer protection and fast refunds when sellers failed to deliver, but subsequently failed to refund buyers.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.2,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261217-4",
+            "source": "FTC Press",
+            "date": "2026-12-10",
+            "headline": "FTC and States Penalize Rocket Money Over Deceptive Subscriptions",
+            "summary": "The FTC and several states are taking action against Rocket Money for trapping consumers in unwanted subscriptions and making deceptive savings claims. Under settlement terms, the company must pay $27.5 million and halt its unlawful conduct.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261217-5",
+            "source": "FTC Press",
+            "date": "2026-12-16",
+            "headline": "Federal Trade Commission Closes Investigation Into Proposed Sysco Acquisition",
+            "summary": "The Federal Trade Commission concluded its investigation into Sysco Corporation's proposed acquisition of Jetro Restaurant Depot following a 1-1 vote. The transaction would have combined the country's largest food and restaurant supply distributor with its largest cash-and-carry food wholesaler.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261217-14",
+            "source": "MarketWatch Top",
+            "date": "2026-12-17",
+            "headline": "Hedge-Fund Founder Warns Bond Investors Face Inadequate Compensation for Deficit Risks",
+            "summary": "The founder of a $21 billion hedge-fund manager warns that bond investors are receiving insufficient compensation for risks posed by ballooning deficits and sticky inflation. Additionally, the founder characterized the AI debt market as shaky.",
+            "tag": "MARKETS",
+            "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 9.8,
+              "relevance": 9,
+              "total": 7
+            }
+          },
+          {
+            "id": "markets-macro-20261217-29",
+            "source": "MarketWatch Top",
+            "date": "2026-12-17",
+            "headline": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+            "summary": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261217-32",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-12-14",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-12-14.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261217-7",
+            "source": "ScienceDaily",
+            "date": "2026-12-14",
+            "headline": "Stanford experts reveal common misconceptions about American protein consumption",
+            "summary": "America's obsession with protein has reached extraordinary levels with fortified foods and beverages. However, Stanford Medicine experts state the science may not justify this hype because most Americans already consume plenty of protein.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "science-frontier-20261217-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-16",
+            "headline": "Protein restriction extends lifespan via coordinated whole-body survival response",
+            "summary": "Researchers at LSU's Pennington Biomedical Research Center found that eating less protein triggers a survival response involving the brain, hormones, and metabolism. The hormone FGF21 plays a central role by signaling protein scarcity and orchestrating physiological changes throughout the body.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261217-15",
+            "source": "ScienceDaily",
+            "date": "2026-12-15",
+            "headline": "Oral arginine supplement significantly reduces amyloid accumulation in Alzheimer's mice",
+            "summary": "Researchers from Kindai University found that oral administration of arginine, an inexpensive and widely available amino acid, reduced the accumulation of toxic amyloid proteins in two animal models. This naturally occurring supplement demonstrates unexpected potential in addressing a major hallmark of Alzheimer's disease.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261217-30",
+            "source": "Phys.org",
+            "date": "2026-12-17",
+            "headline": "The link between protein synthesis errors and hereditary diseases is stronger than previously thought",
+            "summary": "Metabolic activity between cells rapidly breaks down proteins. Since faulty proteins are quickly degraded, errors made by the ribosomes that produce them have mostly been considered a relatively harmless phenomenon. According to a doctoral dissertation defended at the University of Tartu, these errors can, under certain conditions, occur often enough to trigger permanent changes in the genome.",
+            "tag": "SCIENCE",
+            "url": "https://phys.org/news/2026-12-link-protein-synthesis-errors-hereditary.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.5
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261217-23",
+            "source": "Wired Culture",
+            "date": "2026-12-13",
+            "headline": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
+            "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261217-24",
+            "source": "Wired Culture",
+            "date": "2026-12-11",
+            "headline": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
+            "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261217-31",
+            "source": "Ars Technica",
+            "date": "2026-12-16",
+            "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+            "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.5
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261217-11",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-16",
+            "headline": "The Federal Government Tried to Avoid This Prosecution",
+            "summary": "Local Minnesota prosecutors have filed state murder charges against Border Patrol agent Jesus Ochoa for the killing of Alex Pretti, despite a lack of cooperation and withheld evidence from the federal government. The state's case relies on a detailed criminal complaint compiled from bystander videos, body camera footage, and a federal interview in which Ochoa admitted to shooting Pretti. Legal battles are expected as Ochoa may claim federal immunity and seek to move the case to federal court.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9.2,
+              "relevance": 9.2,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "culture-voices-20261217-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-16",
+            "headline": "The Literary Industry Is Destroying Its Own Credibility",
+            "summary": "Major literary journals and award committees are awarding prizes to works flagged as AI-generated by classifiers like Pangram while dismissing these tools as ineffective or biased. This resistance undermines the credibility of the literary establishment, harms human writers who lose opportunities to chatbot-generated text, and erodes reader trust. Editors and award leaders often rely on subjective intuition and flawed metadata analyses rather than acknowledging the prevalence of machine-produced writing.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "culture-voices-20261217-13",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-15",
+            "headline": "The Least Heroic Form of Government",
+            "summary": "Antonin Baudry's two-part film \"De Gaulle\" depicts Charles de Gaulle's wartime leadership from June 1940 to August 1944. Originally facing box-office failure in France, the movie gained traction during a historic heat wave and is now streaming in the United States. The film presents an entertaining adventure story that highlights de Gaulle's defiance of both German aggression and American pressure.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 6.7
+            }
+          }
+        ]
+      }
+    }
+  }
+}
