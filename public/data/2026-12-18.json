@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-18",
+  "label": "Today",
+  "lastUpdated": "2026-12-18T11:44:55.058Z",
+  "agentLog": [
+    {
+      "timestamp": "11:43:53",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 071da98: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:43:53",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:43:59",
+      "module": "SCOUT",
+      "message": "Scouted 118 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:43:59",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:43:59",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 75 off-beat/redundant wires. 43 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:43:59",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:43:59",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:44:55",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 30 items (9 via LLM, 21 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 7893. Est cost: $0.00161. Guard refused 5 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:44:55",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:44:55",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (30 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "11:44:55",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-18 live (30 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261218-17",
+            "source": "TechCrunch AI",
+            "date": "2026-12-18",
+            "headline": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+            "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261218-18",
+            "source": "TechCrunch AI",
+            "date": "2026-12-17",
+            "headline": "Small pipes could be a big business—if Autofac can automate it",
+            "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. Fluid lines — the piping, typically metal, that carries […].",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261218-23",
+            "source": "TechCrunch AI",
+            "date": "2026-12-17",
+            "headline": "Mercor acknowledges customers paused projects after security incident",
+            "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261218-24",
+            "source": "TechCrunch AI",
+            "date": "2026-12-17",
+            "headline": "Mistral takes aim at China’s open AI dominance with two new models",
+            "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261218-7",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "FrontierCutBench Evaluates AI Agents on End-to-End Professional Video Editing",
+            "summary": "Researchers introduced FrontierCutBench, an end-to-end benchmark featuring 225 real-world tasks across nine categories to evaluate AI agents in video creation and editing. Testing across 13 agents revealed that no system achieves an overall score of 60 out of 100, identifying spatiotemporal precision and narrative control as major bottlenecks. Manus 2.0 ranked first overall, followed by GPT-6.3-astra and Gemini 4 Neon in the leading tier.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.29424v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261218-14",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+            "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.29447v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261218-15",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "Joint Discrete Diffusion",
+            "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model the joint distribution over missing tokens with exact full-vocabulary normalization, marginalization, and sampling.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.29437v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261218-16",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-16",
+            "headline": "Making data security an advantage in the AI era",
+            "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.….",
+            "tag": "FRONTIER",
+            "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-research-20261218-19",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+            "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.29450v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261218-6",
+            "source": "The Verge AI",
+            "date": "2026-12-17",
+            "headline": "OpenAI's latest flagship model sparks viral privacy surveillance concerns",
+            "summary": "Viral clips show OpenAI's newest model performing complex tasks like guessing PINs, reading lips, and reconstructing shredded documents. These capabilities have sparked concern that the technology can uncover private information.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261218-10",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+            "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […].",
+            "tag": "REGULATORY",
+            "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 7.8,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261218-13",
+            "source": "The Verge AI",
+            "date": "2026-12-17",
+            "headline": "Congress found a guy they’re madder at than Jensen Huang",
+            "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261218-20",
+            "source": "The Verge AI",
+            "date": "2026-12-18",
+            "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+            "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261218-21",
+            "source": "The Verge AI",
+            "date": "2026-12-16",
+            "headline": "You can talk to Muse on Meta’s AI smart glasses now",
+            "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261218-1",
+            "source": "FTC Press",
+            "date": "2026-12-16",
+            "headline": "FTC Fines Google Record $1 Billion Over Gemini Children's Privacy Violations",
+            "summary": "Google will pay a record $1 billion to settle FTC charges that it violated children's privacy laws by enabling its Gemini chatbot and search services by default without parental consent or clear notice. Additionally, the order blocks Google from requiring children to interact with the Gemini-powered chatbot to use Google Search.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 9.5,
+              "total": 9.4
+            }
+          },
+          {
+            "id": "politics-regulatory-20261218-2",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Approves Final Order Requiring FleetCor to Pay $100 Million",
+            "summary": "The Federal Trade Commission has finalized an administrative order requiring FleetCor to pay $100 million. This payment settles an action brought against the company for charging unauthorized fees.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 8.2,
+              "relevance": 9,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261218-3",
+            "source": "FTC Press",
+            "date": "2026-12-17",
+            "headline": "FTC Launches Claims Process for Businesses Harmed by accessiBe",
+            "summary": "The Federal Trade Commission is notifying businesses potentially eligible for compensation stemming from a settlement with accessiBe. The action follows allegations that the software provider made misleading claims regarding its automated web accessibility tool, accessWidget.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 9,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "politics-regulatory-20261218-4",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Secures $16 Million Order Against Klarna Over Buyer Protection",
+            "summary": "The Federal Trade Commission has secured a $16 million order to settle allegations against Buy Now, Pay Later provider Klarna. The FTC claimed Klarna deceived consumers by falsely advertising buyer protection and full, fast refunds when sellers failed to deliver, despite failing to issue refunds.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.2,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261218-5",
+            "source": "FTC Press",
+            "date": "2026-12-17",
+            "headline": "FTC and DOJ Issue Joint Policy Statement on Reverse Acquihires",
+            "summary": "The Federal Trade Commission and Department of Justice issued a joint policy statement regarding the Hart-Scott-Rodino Act reportability of reverse acquihires. These transactions typically involve acquiring a firm's key talent and technology, which can trigger HSR Act reporting requirements.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 8
+            }
+          }
+        ],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261218-29",
+            "source": "Foreign Policy",
+            "date": "2026-12-17",
+            "headline": "Will Trump Take Military Action in Cuba?",
+            "summary": "“Something will probably happen with Cuba over the not too distant future,” Trump recently said.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [],
+        "company-moves": [
+          {
+            "id": "markets-company-moves-20261218-30",
+            "source": "SEC EDGAR / 8-K",
+            "date": "2026-12-14",
+            "headline": "National Healthcare Properties, Inc.: Form 8-K Discloses Asset Acquisition or Disposition",
+            "summary": "SEC regulatory submission filed by National Healthcare Properties, Inc. Disclosed event: Asset Acquisition or Disposition. Verified filing date 2026-12-14.",
+            "tag": "MARKETS",
+            "url": "https://www.sec.gov/edgar/browse/?CIK=0001561032",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "company-moves",
+            "scores": {
+              "authority": 7.2,
+              "corroboration": 4,
+              "novelty": 2.4,
+              "magnitude": 2.5,
+              "relevance": 7.8,
+              "total": 4.8
+            }
+          }
+        ],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261218-8",
+            "source": "Nature News",
+            "date": "2026-12-17",
+            "headline": "Simplifying the synthesis of anaerobic proteins without oxygen",
+            "summary": "Recent scientific context explores methods for simplifying the synthesis of anaerobic proteins. This research addresses processes involving conditions without oxygen. The findings contribute to the understanding of anaerobic protein production.",
+            "tag": "SCIENCE",
+            "url": "https://www.nature.com/articles/d41586-026-04022-x",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 9.8,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "science-frontier-20261218-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
+            "summary": "Non-Hermitian Hamiltonians naturally emerge when quantum dynamics is post-selected on the absence of quantum jumps. In this work, we establish a framework for the analysis of post-selected quantum systems in the non-Markovian regime, based on the Schwinger-Keldysh contour formalism. We start by introducing a notion of divisibility of post-selected maps, together with a set of associated witnesses.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.29436v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261218-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "Quantum phase-space lithography",
+            "summary": "For an electron in a strong perpendicular magnetic field, the guiding-center coordinates form a canonical pair, $[\\hat X,\\hat Y]=+i\\lB^2$: the drift plane is a phase space whose both coordinates are laboratory coordinates, and the frozen-index guiding-center mode has no frequency of its own, so a laboratory-static electrode pattern is its complete Hamiltonian. We develop this fact into a quantitative design method, quantum phase-space lithography: a constructive transfer function mapping gate voltages to projected guiding-center Hamiltonians through the electrostatic standoff kernel and the Landau form factor. There is no rotating frame, no resonant drive, and no rotating-wave approximation anywhere.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.29426v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261218-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+            "summary": "Lattice surgery implements logical operations on encoded qubits by merging and splitting surface-code patches. For a fixed two-dimensional quantum-double model based on a finite-dimensional $C^*$-Hopf algebra $H$, we consider a rectangular patch with alternating rough and smooth boundaries. The merge and split maps realize the Hopf--Frobenius structure of $H$ on the encoded states.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.29440v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "science-frontier-20261218-28",
+            "source": "arXiv Preprint",
+            "date": "2026-12-17",
+            "headline": "Information-Optimal Correlated Decoding of Quantum LDPC Codes",
+            "summary": "We introduce a variational framework for correlated decoding in quantum error correction and derive from it two general and efficient reweighting algorithms. Many practical decoders map the detector error model (DEM) of a noisy circuit onto a simpler DEM that is more efficient to decode, for example by decomposing hyperedges into the edges of a matching graph or by splitting the decoding problem of a CSS code into separate $X$ and $Z$ components. Such mappings discard correlations between error mechanisms, which correlated decoders aim to recover through syndrome-dependent reweighting.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.29412v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261218-22",
+            "source": "Ars Technica",
+            "date": "2026-12-17",
+            "headline": "LG announces \"AI sidekick\" software for its 2027 monitors",
+            "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.2
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261218-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-16",
+            "headline": "The Literary Industry Is Destroying Its Own Credibility",
+            "summary": "Major literary journals and award committees are awarding prizes to works flagged as machine-generated while dismissing AI-detection tools like Pangram as ineffective or biased. This widespread resistance undermines trust in the literary establishment and harms honest writers who struggle to compete against chatbot-produced content. Critics of the detection software often push disproven narratives, leaving editors vulnerable to deception by automated writing.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "culture-voices-20261218-11",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-16",
+            "headline": "The Federal Government Tried to Avoid This Prosecution",
+            "summary": "In the 11 months since two federal officers shot and killed Alex Pretti, the Trump administration has shown itself to be remarkably uninterested in investigating his death. Yesterday, local Minnesota prosecutors moved forward on their own, filing state murder charges against Jesus Ochoa, a Border Patrol agent. “Unfortunately, the federal government didn’t cooperate in the investigation,” Minnesota Attorney General Keith Ellison said at a press conference yesterday afternoon, standing beside Hennepin County Attorney Mary Moriarty, whose office is bringing the charges.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9.2,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "culture-voices-20261218-12",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-15",
+            "headline": "The Least Heroic Form of Government",
+            "summary": "Since his death, in 1970, Charles de Gaulle has become a French national monument. The site of the Arc de Triomphe, in Paris, was renamed for him, as was the capital’s airport; in 2005, a poll declared him the greatest Frenchman of all time. In the face of all this reverence, it’s easy to forget how divisive de Gaulle was during his lifetime.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.7
+            }
+          }
+        ]
+      }
+    }
+  }
+}
