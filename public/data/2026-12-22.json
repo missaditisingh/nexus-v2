@@ -1,0 +1,735 @@
+{
+  "date": "2026-12-22",
+  "label": "Today",
+  "lastUpdated": "2026-12-22T13:09:01.962Z",
+  "agentLog": [
+    {
+      "timestamp": "13:07:40",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 7dfd738: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:07:40",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:07:47",
+      "module": "SCOUT",
+      "message": "Scouted 114 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:07:47",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:07:47",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 61 off-beat/redundant wires. 53 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:07:47",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:07:47",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:09:01",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 31 items (13 via LLM, 18 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 12296. Est cost: $0.00249. Guard refused 13 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:09:01",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:09:01",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (31 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:09:01",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-22 live (31 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261222-8",
+            "source": "TechCrunch AI",
+            "date": "2026-12-21",
+            "headline": "Earendil secures $25 million seed funding and launches Pi Roam",
+            "summary": "Earendil, creator of the coding harness Pi, has raised $25 million in seed funding. Alongside the funding announcement, the company released Pi Roam, an open source agentic operating system.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 7.5
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261222-7",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "LLM agents design and implement competitive EDA tools from scratch",
+            "summary": "Researchers demonstrate that Large Language Model agents can build placement and routing algorithms from scratch that outperform OpenROAD and commercial flows across PPA metrics. Guided solely by PPA and verification feedback, the agents jointly optimize placement and routing, achieve recursive self-improvement, and generate DRC-free layouts. These results highlight a new path toward self-evolving development of industry-level software.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.35488v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261222-16",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "Signals and Limits of Black-Box Text Watermark Detection",
+            "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as \"I ate 1111 ___.\" A watermark that biases the next token using recent context can make the same digits favor the same fruit across verbs.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.35509v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 9.4,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261222-20",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-16",
+            "headline": "Making data security an advantage in the AI era",
+            "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.….",
+            "tag": "FRONTIER",
+            "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-research-20261222-21",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+            "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.35528v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-research-20261222-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+            "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.35527v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261222-11",
+            "source": "The Verge AI",
+            "date": "2026-12-21",
+            "headline": "Anthropic debuts new models with controversial AI research restrictions",
+            "summary": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 as smarter models for everyday coding and professional work. However, the release is accompanied by controversial restrictions blocking the models from assisting with more forms of AI research.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 7.5,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261222-14",
+            "source": "The Verge AI",
+            "date": "2026-12-21",
+            "headline": "When we look at AI all we see is ourselves",
+            "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261222-15",
+            "source": "The Verge AI",
+            "date": "2026-12-21",
+            "headline": "Instinct is the first AI agent given access to Amazon listings",
+            "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […].",
+            "tag": "PARTNERSHIP",
+            "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 4.4,
+              "magnitude": 6,
+              "relevance": 8.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261222-22",
+            "source": "The Verge AI",
+            "date": "2026-12-22",
+            "headline": "Meta Muses can now talk to each other",
+            "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261222-23",
+            "source": "The Verge AI",
+            "date": "2026-12-21",
+            "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+            "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261222-1",
+            "source": "FTC Press",
+            "date": "2026-12-16",
+            "headline": "FTC Reaches Record $1 Billion Settlement With Google Over Children's Privacy",
+            "summary": "Google will pay a record $1 billion to settle FTC charges that it enabled its Gemini chatbot and search services by default for children without notifying or obtaining parental consent. Additionally, the order blocks Google from requiring children to interact with a Gemini-powered chatbot to use Google Search.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 9.5,
+              "total": 9.4
+            }
+          },
+          {
+            "id": "politics-regulatory-20261222-3",
+            "source": "FTC Press",
+            "date": "2026-12-17",
+            "headline": "FTC Announces Claims Process for Businesses Harmed by accessiBe",
+            "summary": "The Federal Trade Commission is notifying eligible businesses about a claims process for compensation stemming from a settlement with accessiBe. The action follows allegations that the software provider made misleading claims regarding its automated accessibility tool, accessWidget.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 9.5,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261222-2",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Approves Final Order Requiring FleetCor to Pay $100 Million",
+            "summary": "The Federal Trade Commission has finalized an administrative order requiring FleetCor to pay $100 million. The payment settles an action concerning the company charging unauthorized fees.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 8.2,
+              "relevance": 9,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261222-4",
+            "source": "FTC Press",
+            "date": "2026-12-15",
+            "headline": "FTC Secures $16 Million Settlement Against Klarna Over False Buyer Protection Claims",
+            "summary": "The Federal Trade Commission has secured a $16 million order against buy now, pay later fintech Klarna to settle allegations of deceptive practices. The FTC alleged Klarna falsely promised comprehensive buyer protection and rapid refunds that it failed to deliver to consumers.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 6.5,
+              "relevance": 9.2,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "politics-regulatory-20261222-6",
+            "source": "FTC Press",
+            "date": "2026-12-17",
+            "headline": "FTC and DOJ Issue Policy Statement on Reverse Acquihires",
+            "summary": "The FTC and DOJ have issued a joint policy statement addressing the HSR Act reportability of reverse acquihires. These transactions generally involve acquiring a firm's key talent and technology, which can trigger HSR Act reporting requirements.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 8
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261222-17",
+            "source": "MarketWatch Top",
+            "date": "2026-12-22",
+            "headline": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+            "summary": "A record high may come in 2027, but investors should not try and time the market.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "markets-macro-20261222-29",
+            "source": "MarketWatch Top",
+            "date": "2026-12-22",
+            "headline": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
+            "summary": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "markets-macro-20261222-30",
+            "source": "MarketWatch Top",
+            "date": "2026-12-22",
+            "headline": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+            "summary": "Fundstrat’s Tom Lee found a rare pattern in the December rebound. Plus, Anthropic’s short stay in the $2 trillion club and 13 stocks a value investor likes for the AI buildout.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261222-13",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "Empirical laws and graph-free model $\\chi_0$ scale atomistic modeling",
+            "summary": "Researchers developed $\\chi_0$, a graph-free model that learns atomic locality to achieve state-of-the-art performance across molecules, catalysts, and materials using a single set of weights. Empirical laws systematically guide the scaling of resources, informing data sampling, model sizes, and hyperparameters while predicting physical property improvements. Furthermore, distillation and brief fine-tuning enable practical deployment across diverse applications ranging from electrolytes to billion-atom systems.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.35451v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "science-frontier-20261222-18",
+            "source": "ScienceDaily",
+            "date": "2026-12-20",
+            "headline": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+            "summary": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer serious adverse events among women receiving the supplement, with no safety concerns identified.",
+            "tag": "BIOTECH",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261222-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "Quantum capacity of qubit channels in Gaussian-land",
+            "summary": "This paper is concerned with quantum capacity for qubit channels, focusing on whether the capacity is positive or zero. We provide a simple criterion for positive quantum capacity for many qubit channels which vastly extends the previously known region, narrows down the gap to the antidegradable region, and entirely eliminates it for two important channel families. More specifically, we derive analytic lower bounds for the quantum capacity in two steps, each of independent interest.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.35474v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261222-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
+            "summary": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards scalable fault-tolerant quantum computation, and naturally provide the non-local connectivity required by high-rate quantum low-density parity-check (qLDPC) codes. However, inter-module stabiliser measurements mediated by photons rely on probabilistic heralded entanglement generation, complicating the synchronisation of quantum error-correction (QEC) cycles. To address this, we introduce a multi-level framework for scheduling the syndrome extraction of qLDPC codes in such architectures.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.35472v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "science-frontier-20261222-28",
+            "source": "arXiv Preprint",
+            "date": "2026-12-21",
+            "headline": "Approximate quantum Fourier transform with linear gate complexity",
+            "summary": "The quantum Fourier transform is a ubiquitous subroutine in quantum algorithms, yet the optimal gate complexity of approximating it has remained unknown. Here we give an adaptive circuit that approximates the $n$-qubit quantum Fourier transform to any fixed inverse-polynomial accuracy in diamond norm using $Θ(n)$ elementary quantum operations, which is asymptotically optimal. The algorithm has near-linear classical runtime and can be compiled into an adaptive Clifford+$T$ circuit with a linear total gate count.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.35432v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261222-24",
+            "source": "Wired Culture",
+            "date": "2026-12-22",
+            "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+            "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261222-31",
+            "source": "Ars Technica",
+            "date": "2026-12-21",
+            "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+            "summary": "Developers are turning free data export into shareable cards.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.5
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261222-5",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-21",
+            "headline": "The Baseball Owners Are Right, Actually",
+            "summary": "Major League Baseball owners have locked out players to demand a salary cap and floor system, arguing it will create a fairer league similar to the NFL, NBA, and NHL. While critics argue the cap is driven by corporate greed, the proposal would increase overall wages by forcing low-spending teams to raise payrolls. The players' union resists the change, defending the status quo of extreme payroll disparities where wealthy franchises dominate free agency.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/baseball-owners-are-right-actually/689873/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 8.8,
+              "relevance": 9,
+              "total": 8.5
+            }
+          },
+          {
+            "id": "culture-voices-20261222-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-18",
+            "headline": "Elon Musk Says He Isn’t MAGA. He’s Worse.",
+            "summary": "Elon Musk recently claimed he is ideologically moderate and not MAGA, despite previously declaring himself \"dark, gothic MAGA\" and spending heavily on Republican candidates. According to the source text, Musk frequently amplifies racist, white-nationalist content on X, calls for the deportation of nonwhite people, and has expressed openness toward monarchy over democracy.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/musk-trump-maga-democracy/689814/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 8.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261222-10",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-20",
+            "headline": "America’s Debt Game Can Go On Only So Long",
+            "summary": "The U.S. national debt is projected to surpass its post-WWII record relative to GDP by 2030, driven by bipartisan deficit spending and increasing interest payments. Meanwhile, European nations like France face immediate fiscal pressures amid rising populist political movements and a lack of reform. Economists warn that continued high borrowing without a crisis to spur discipline risks a severe market reckoning.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/us-national-debt-deficit/689871/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "culture-voices-20261222-12",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-21",
+            "headline": "Security Clearances Aren’t What They Used to Be",
+            "summary": "Nvidia CEO Jensen Huang held a high-level security clearance despite engaging in foreign affairs and conducting business that diverted sensitive chips to China, endangering national security. Following a public scandal and his resignation, Huang was reinstated as CEO due to presidential pressure, while Commerce Secretary Howard Lutnick showed a lack of contrition during Senate hearings regarding the policing of these business practices.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "culture-voices-20261222-19",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-18",
+            "headline": "Speaking Power to Truth",
+            "summary": "A recent court filing by two Trump-administration attorneys begins, “Washington, D.C., is the only great Capital, and one of the few Cities, which does not have a Triumphal Arch.” The interesting question raised by this claim is not whether it is true (answer: absolutely not) or whether, if true, it would have any legal relevance (also no) but What language is this? Even though the document’s authors are listed as Justice Department lawyers, the passage in question is obviously written in Trumplish, the distinct English-language variant whose sole native speaker is the current president. Trumplish employs certain unique grammatical conventions.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/trump-dialect-washington-spread/689824/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.5
+            }
+          }
+        ]
+      }
+    }
+  }
+}
