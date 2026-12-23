@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-23",
+  "label": "Today",
+  "lastUpdated": "2026-12-23T12:52:08.040Z",
+  "agentLog": [
+    {
+      "timestamp": "12:50:45",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 599940d: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:50:45",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:50:50",
+      "module": "SCOUT",
+      "message": "Scouted 117 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:50:50",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:50:51",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 70 off-beat/redundant wires. 47 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:50:51",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:50:51",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:52:08",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 30 items (12 via LLM, 18 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 13010. Est cost: $0.00254. Guard refused 12 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:52:08",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:52:08",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (30 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:52:08",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-23 live (30 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261223-22",
+            "source": "TechCrunch AI",
+            "date": "2026-12-22",
+            "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+            "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261223-15",
+            "source": "MIT Tech Review AI",
+            "date": "2026-12-16",
+            "headline": "Making data security an advantage in the AI era",
+            "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.….",
+            "tag": "FRONTIER",
+            "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 9,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-research-20261223-16",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+            "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.37718v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-research-20261223-20",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "VoxWM: A Self-Evolving Voxel World Model",
+            "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix).",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.37697v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 4.4,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "ai-venture-research-20261223-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+            "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.37744v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261223-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+            "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.37735v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261223-14",
+            "source": "The Verge AI",
+            "date": "2026-12-22",
+            "headline": "Mathematicians challenge OpenAI to show its receipts",
+            "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261223-17",
+            "source": "The Verge AI",
+            "date": "2026-12-23",
+            "headline": "Meta is glasslighting me on smart glasses privacy",
+            "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261223-18",
+            "source": "The Verge AI",
+            "date": "2026-12-22",
+            "headline": "Meta Muses can now talk to each other",
+            "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261223-19",
+            "source": "The Verge AI",
+            "date": "2026-12-21",
+            "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+            "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261223-1",
+            "source": "FTC Press",
+            "date": "2026-12-16",
+            "headline": "FTC Reaches Record $1 Billion Settlement With Google Over Children's Privacy",
+            "summary": "Google will pay a record $1 billion to settle FTC charges that it violated children's privacy law by turning on its Gemini chatbot and search services by default without clear notice or parental consent. The resulting order also blocks Google from requiring children to interact with a Gemini-powered chatbot to access Google Search.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 9.4,
+              "magnitude": 9,
+              "relevance": 9.5,
+              "total": 9.4
+            }
+          },
+          {
+            "id": "politics-regulatory-20261223-2",
+            "source": "FTC Press",
+            "date": "2026-12-17",
+            "headline": "FTC Announces Claims Process for Businesses Harmed by accessiBe",
+            "summary": "The Federal Trade Commission is notifying businesses eligible for compensation regarding a settlement with accessiBe. The settlement addresses allegations that the software provider made misleading claims concerning its automated accessibility tool, accessWidget.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 7.8,
+              "relevance": 9.2,
+              "total": 8.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261223-7",
+            "source": "FTC Press",
+            "date": "2026-12-21",
+            "headline": "FTC Order Requires U.S. Anesthesia Partners to Unwind Texas Acquisitions",
+            "summary": "The Federal Trade Commission secured a major healthcare provider divestiture by requiring U.S. Anesthesia Partners to unwind its decade-long acquisition spree in Texas. This proposed order aims to restore competition for anesthesia services within the state following massive market consolidation.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 8.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261223-5",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC Warns Four Companies Over Children’s Privacy Law Compliance",
+            "summary": "The Federal Trade Commission sent warning letters to four operators of child-directed apps and websites. The notices state that their data collection and use practices, specifically regarding persistent identifiers, may violate the Children’s Online Privacy Protection Rule.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261223-6",
+            "source": "FTC Press",
+            "date": "2026-12-17",
+            "headline": "FTC and DOJ Issue Joint Antitrust Policy on Reverse Acquihires",
+            "summary": "The Federal Trade Commission and Department of Justice issued a joint policy statement addressing the Hart-Scott-Rodino Act reportability of reverse acquihires. These transactions typically involve acquiring a firm's key talent and technology and can trigger HSR Act reporting requirements.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 8
+            }
+          }
+        ],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261223-30",
+            "source": "Foreign Policy",
+            "date": "2026-12-22",
+            "headline": "Eisenkot Heads to Mar-a-Lago",
+            "summary": "The Israeli prime minister is meeting with Trump to discuss Iran, Gaza, and the future of the U.S.-Israel relationship.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261223-26",
+            "source": "MarketWatch Top",
+            "date": "2026-12-23",
+            "headline": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+            "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days and the trading day before were removed.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          },
+          {
+            "id": "markets-macro-20261223-28",
+            "source": "MarketWatch Top",
+            "date": "2026-12-23",
+            "headline": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+            "summary": "regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "markets-macro-20261223-29",
+            "source": "MarketWatch Top",
+            "date": "2026-12-23",
+            "headline": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+            "summary": "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261223-8",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "Neural Controller Manages Vortex Pairing in Superconducting Arrays",
+            "summary": "Researchers use a neural controller to govern vortex pairing in simulated multiterminal Josephson junction arrays while maintaining global coherence. The controller successfully adjusts pairing frequencies near the ordering crossover, demonstrating an advantage over field-independent mixtures. However, changing array size or temperature reduces policy accuracy, and reflection symmetry hides circulation direction from binary phase measurements.",
+            "tag": "SCIENCE",
+            "url": "http://arxiv.org/abs/2612.37745v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.2,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "science-frontier-20261223-11",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "Apollo 17 lunar samples reveal mysterious sulfur signature",
+            "summary": "Scientists analyzing sealed Moon rocks from the 1972 Apollo 17 mission have discovered a sulfur signature unlike anything found on Earth. This finding could potentially reveal evidence of the Moon's ancient atmosphere or preserve chemical traces of the planetary collision that formed it.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261223-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-21",
+            "headline": "Boosting brain protein clears Alzheimer's plaques and preserves cognition in mice",
+            "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer's-related plaques and preserves cognitive function in mice. This discovery could pave the way for new therapies that harness the abilities of the brain's own support cells.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261223-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "Quantum Fourier Transforms over Unitary Groups",
+            "summary": "Efficient implementations of the quantum Fourier transform are known almost exclusively for finite or abelian groups, yet most fundamental symmetry groups of physics, such as $SU(2)$ and $SO(3)$, are neither. In this work, we construct efficient quantum Fourier transforms over all unitary groups $U(d)$ and $SU(d)$. On the irreducible representations whose highest weights have entries bounded by a bandlimit $B$, our circuits implement the transform up to error $\\varepsilon$ with $\\mathrm{poly}(d,\\log B,\\log(1/\\varepsilon))$ gates.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.37677v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261223-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-22",
+            "headline": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
+            "summary": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter, we focus on ways to improve the QFI bounds on entanglement depth by imposing the symmetries that are known to be already present in the system, such as the $SU(2)$ symmetry or $U(1)$ symmetry.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.37741v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261223-21",
+            "source": "Wired Culture",
+            "date": "2026-12-22",
+            "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+            "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261223-4",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-23",
+            "headline": "The Case for Making Primary Care Free",
+            "summary": "The Cherry Hill Free Clinic provides comprehensive, zero-fee primary care to uninsured patients using low overhead, volunteer providers, and donated resources. By eliminating traditional administrative bloat and reducing expensive emergency room visits and hospital readmissions, the clinic lowers regional health expenditures.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.8,
+              "relevance": 9.2,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "culture-voices-20261223-3",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-21",
+            "headline": "The Baseball Owners Are Right, Actually",
+            "summary": "Major League Baseball team owners have locked out players to advocate for a salary cap and floor system, arguing it will create a fairer league similar to the NFL, NBA, and NHL. The players' union resists the cap, defending the status quo where massive payroll disparities allow wealthy franchises like the Dodgers and Mets to dominate free agency. The owners' proposal would actually increase total player wages overall by forcing low-spending teams to raise payrolls while capping high spenders.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/baseball-owners-are-right-actually/689873/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 8.8,
+              "relevance": 8.5,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "culture-voices-20261223-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-20",
+            "headline": "America’s Debt Game Can Go On Only So Long",
+            "summary": "The U.S. national debt is projected to surpass its post-WWII peak relative to GDP by 2030, driven by bipartisan deficit spending and mounting interest payments. Political management of public finances resembles unsustainable debt Jenga, which economists warn will eventually result in a painful mix of austerity, tax increases, or a loss of market confidence. Meanwhile, European nations like France face immediate fiscal pressures amid rising populism and investor skittishness over debt.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/us-national-debt-deficit/689871/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "culture-voices-20261223-10",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-22",
+            "headline": "The Demographic Crisis Comes for Colleges",
+            "summary": "American colleges and universities are experiencing a 15 percent enrollment decline over the past decade, driven by demographic shifts and growing skepticism about the value of higher education. Institutions are offering significantly higher tuition discounts and competing aggressively for wealthy students, leading to budget shortfalls, layoffs, and program cuts at numerous schools.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 9.5,
+              "total": 7.3
+            }
+          },
+          {
+            "id": "culture-voices-20261223-13",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-22",
+            "headline": "The Booing of J. D. Vance Wasn’t Funny",
+            "summary": "Sign up for Inside the Trump Presidency , a newsletter featuring coverage of the second Trump term. Hecklers jeered and rattled Vice President Vance during his speech this past weekend at the Turning Point USA conference. Vance’s debacle appeared to be a richly deserved comeuppance for a rizzless politician defending an unpopular administration.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/jd-vance-mcentee-2028-republican/689923/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 4.4,
+              "magnitude": 6,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          }
+        ]
+      }
+    }
+  }
+}
