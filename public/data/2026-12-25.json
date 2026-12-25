@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-25",
+  "label": "Today",
+  "lastUpdated": "2026-12-25T12:48:30.829Z",
+  "agentLog": [
+    {
+      "timestamp": "12:47:17",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 9aff4fa: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:47:17",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:47:23",
+      "module": "SCOUT",
+      "message": "Scouted 106 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:47:23",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:47:23",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 61 off-beat/redundant wires. 45 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:47:23",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:47:23",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:48:30",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 29 items (11 via LLM, 18 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 13514. Est cost: $0.00262. Guard refused 9 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:48:30",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:48:30",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (29 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "12:48:30",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-25 live (29 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261225-17",
+            "source": "TechCrunch AI",
+            "date": "2026-12-24",
+            "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+            "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261225-16",
+            "source": "TechCrunch AI",
+            "date": "2026-12-22",
+            "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+            "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 7.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.3
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261225-4",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "RSIBench measures whether AI agents can improve their own harnesses",
+            "summary": "Researchers introduced RSIBench to evaluate whether AI agents can recursively improve their own open-source Pi harnesses while keeping model weights fixed. The benchmark tests generalization to held-out tasks across Terminal, Environment Learning, Software Engineering, and Science. Results show varying performance, with Claude Opus 5 achieving an RSI lift of +8.33 percentage points and GPT-5.5 gaining only +0.55 pp overall while losing 8.33 pp on held-out tasks.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.41450v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261225-8",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "RUA-R1 scales reinforcement learning across heterogeneous simulators for robot-use agents",
+            "summary": "Researchers introduce RUA-R1, a generalist robot-use agent trained from Qwen3.8-27B via online reinforcement learning across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. Utilizing RUA-Harness, RUA-Infra, and DAGPO, the system achieves an 80.0% average success rate across benchmark suites while preserving core multimodal, math, and coding capabilities. Furthermore, RUA-R1 transfers zero-shot to four physical robot platforms, matching GPT-6 Astra with up to a 3.1x end-to-end speedup.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.41437v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261225-5",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+            "summary": "Researchers introduce EdgeCase-EHR, a knowledge base derived from clinical case reports to evaluate AI systems on anomaly detection and insight generation. Testing across fifteen large language models reveals low precision in predicting outcomes like sepsis, alongside challenges in identifying underlying mechanisms. Fine-tuning open models demonstrates performance improvements on acute organ failure prediction tasks.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.41423v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261225-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.41454v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261225-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "Strongly Language-Centric Causal World Models",
+            "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.41447v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261225-18",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+            "summary": "An unredacted filing in the One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261225-19",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+            "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261225-20",
+            "source": "The Verge AI",
+            "date": "2026-12-23",
+            "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+            "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261225-22",
+            "source": "The Verge AI",
+            "date": "2026-12-25",
+            "headline": "Jensen Huang and the dark side of the founder myth",
+            "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261225-23",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "The night sky is not your server farm",
+            "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261225-6",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC and States Sue Roblox Over Child Safety and Privacy Violations",
+            "summary": "The Federal Trade Commission alongside Pennsylvania and Utah have sued Roblox and its CEO. The lawsuit alleges the company failed to protect children from online predators, deceived users regarding safety and control features, and violated children's privacy.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 8.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261225-2",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC Warns Four Companies Over Children’s Privacy Law Compliance",
+            "summary": "The Federal Trade Commission sent warning letters to four operators of child-directed apps and websites. The notices caution that the collection and use of persistent identifiers may violate the Children's Online Privacy Protection Rule.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261225-7",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC Approves Order Preserving Competition in Surgical Wound Care Market",
+            "summary": "The Federal Trade Commission approved a proposed order requiring MiMedx Group Inc. to relinquish exclusive distribution rights for a specialized surgical wound care product. This action addresses FTC allegations that MiMedx's acquisition of Sanara MedTech Inc. could reduce the availability of competing surgical hydrolyzed collagen products.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261225-3",
+            "source": "FTC Press",
+            "date": "2026-12-21",
+            "headline": "FTC Order Requires U.S. Anesthesia Partners to Unwind Texas Acquisitions",
+            "summary": "The Federal Trade Commission secured the largest healthcare provider divestiture in recent history by ordering U.S. Anesthesia Partners to unwind its decade-long acquisition spree in Texas. This proposed order aims to restore competition for anesthesia services within the state.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 8
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261225-28",
+            "source": "MarketWatch Top",
+            "date": "2026-12-24",
+            "headline": "Is the stock market open on Christmas? Will the post office deliver mail?",
+            "summary": "25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+            "tag": "MARKETS",
+            "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261225-11",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "Apollo 17 lunar samples reveal mysterious sulfur signature",
+            "summary": "Scientists analyzing sealed Moon rocks from the 1972 Apollo 17 mission discovered a sulfur signature unlike anything on Earth. This finding could reveal evidence of the Moon's ancient atmosphere or preserve chemical traces from the planetary collision that formed it.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261225-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-21",
+            "headline": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+            "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261225-14",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "A bizarre contagious cancer is spreading from fish to fish",
+            "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261225-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "Quantum optics with native excitations of a quantum magnet",
+            "summary": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we show that a linear Zeeman-ramp protocol produces linear superpositions of outgoing Majorana modes propagating to the right and left.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.41438v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "science-frontier-20261225-27",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+            "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.41425v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261225-21",
+            "source": "Wired Culture",
+            "date": "2026-12-22",
+            "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+            "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261225-29",
+            "source": "Ars Technica",
+            "date": "2026-12-24",
+            "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+            "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.5
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261225-1",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-23",
+            "headline": "How to Make Free Health Care Make Sense",
+            "summary": "The Cherry Hill Free Clinic provides zero-fee primary and preventive care to uninsured patients by utilizing volunteer staff, donated space and equipment, and partnerships with local hospital groups. By eliminating administrative bloat, billing offices, and insurance middlemen, the clinic lowers per-patient costs and reduces expensive emergency room visits and hospital readmissions. While scaling such a model relies on extensive volunteer hours and donations, it demonstrates how cutting administrative and insurance overhead could reduce overall health expenditures.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.8,
+              "relevance": 9.2,
+              "total": 8.7
+            }
+          },
+          {
+            "id": "culture-voices-20261225-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-25",
+            "headline": "The Wartime Clash That Gave America Two of Its Most Famous Songs",
+            "summary": "Irving Berlin and Woody Guthrie wrote 'God Bless America' and 'This Land Is Your Land' during the polarizing debate over foreign intervention before World War II. Although historical legend frames the two anthems as ideological opposites, their creators shared a fundamental vision and aligned in their anti-fascist efforts as the war escalated. Both songs evolved through various drafts and revisions, eventually shedding much of their original political context to become modern cultural standards.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261225-10",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-24",
+            "headline": "Trump’s Time Tax",
+            "summary": "The Trump administration has agreed to sell the century-old American Red Cross headquarters to Donald Trump's presidential-library foundation for $25 million without competitive bidding. The transaction threatens to distract the nonpartisan organization's leadership with potential litigation and relocation planning, consuming crucial time and resources away from its public mission.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 8.5,
+              "total": 7.1
+            }
+          },
+          {
+            "id": "culture-voices-20261225-13",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-23",
+            "headline": "The Second Second Amendment",
+            "summary": "O ur drill sergeants called them our wives. infantry soldier at Fort Benning, Georgia, my M16 was never to leave my side, because it would be the only thing keeping me alive in battle. The M16 was designed for one purpose: not merely to kill but to conduct war.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/milwaukee-shooting-gun-control/689915/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 7.4,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "culture-voices-20261225-15",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-23",
+            "headline": "The Shame of the Christian Right",
+            "summary": "Last week, James Talarico, the Democratic senator-elect from Texas, described Jesus as a “refugee”: “If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work. Mary would be detained when she left the maternity ward,” Talarico said . “And Baby Jesus would be locked in a cell at the Dilley Detention Center.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.5
+            }
+          }
+        ]
+      }
+    }
+  }
+}
