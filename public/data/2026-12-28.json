@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-28",
+  "label": "Today",
+  "lastUpdated": "2026-12-28T15:02:00.384Z",
+  "agentLog": [
+    {
+      "timestamp": "15:01:18",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 0ee4571: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:01:18",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:01:23",
+      "module": "SCOUT",
+      "message": "Scouted 101 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:01:23",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:01:23",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 59 off-beat/redundant wires. 42 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:01:23",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:01:23",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:02:00",
+      "module": "SYNTH",
+      "message": "Deterministic synthesis (LLM temporarily unavailable, HTTP 503): 28 items via deterministic synthesis, 0 via LLM (0 dropped for thin context). Est cost: free tier.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:02:00",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:02:00",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (28 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "15:02:00",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-28 live (28 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261228-16",
+            "source": "TechCrunch AI",
+            "date": "2026-12-24",
+            "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+            "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261228-4",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses?",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.41450v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261228-5",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+            "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.41423v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261228-8",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+            "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments.",
+            "tag": "REASONING",
+            "url": "http://arxiv.org/abs/2612.41437v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 6.5,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261228-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.41454v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261228-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "Strongly Language-Centric Causal World Models",
+            "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.41447v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261228-17",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+            "summary": "An unredacted filing in the One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261228-18",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+            "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261228-20",
+            "source": "The Verge AI",
+            "date": "2026-12-28",
+            "headline": "The AI race to where?",
+            "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261228-21",
+            "source": "The Verge AI",
+            "date": "2026-12-25",
+            "headline": "Jensen Huang and the dark side of the founder myth",
+            "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261228-22",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "The night sky is not your server farm",
+            "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261228-2",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+            "summary": "Collection and use of persistent identifiers may violate the FTC’s COPPA Rule The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online Privacy Protection Rule.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 8.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261228-3",
+            "source": "FTC Press",
+            "date": "2026-12-21",
+            "headline": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+            "summary": "The proposed order will help restore competition for anesthesia services in Texas by unwinding USAP’s decade-long acquisition spree The Federal Trade Commission secured the largest healthcare provider divestiture in recent history by requiring U.S. Anesthesia Partners (USAP), a dominant provider of anesthesia services, to unwind its massive consolidation of anesthesia services in Texas.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261228-6",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+            "summary": "FTC, Pennsylvania and Utah allege Roblox violated federal and state laws that protect children’s safety and privacy The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections—including parents’ ability to block children from connecting with adults and sexual predators—and violating the.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261228-7",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
+            "summary": "FTC alleged MiMedx’s acquisition of Sanara could reduce availability of surgical hydrolyzed collagen products The Federal Trade Commission has approved a proposed order requiring MiMedx Group Inc. to relinquish exclusive distribution rights for a specialized surgical wound care product before it can acquire Sanara MedTech Inc., which makes a competing surgical wound care product.",
+            "tag": "POLICY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 7.6
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261228-27",
+            "source": "MarketWatch Top",
+            "date": "2026-12-28",
+            "headline": "Google just pulled off a surprising AI comeback. Here’s how.",
+            "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261228-13",
+            "source": "ScienceDaily",
+            "date": "2026-12-27",
+            "headline": "Blocking just one protein supercharges the immune system against cancer",
+            "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261228-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+            "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "science-frontier-20261228-14",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "A bizarre contagious cancer is spreading from fish to fish",
+            "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261228-25",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "Quantum optics with native excitations of a quantum magnet",
+            "summary": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we show that a linear Zeeman-ramp protocol produces linear superpositions of outgoing Majorana modes propagating to the right and left.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.41438v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "science-frontier-20261228-26",
+            "source": "arXiv Preprint",
+            "date": "2026-12-24",
+            "headline": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+            "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that jointly learns what to measure on the hardware and how to use those measurements to correct a target circuit.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.41425v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261228-19",
+            "source": "Wired Culture",
+            "date": "2026-12-22",
+            "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+            "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          },
+          {
+            "id": "culture-industry-20261228-28",
+            "source": "Ars Technica",
+            "date": "2026-12-24",
+            "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+            "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.5
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261228-1",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-26",
+            "headline": "Your AI Agent Isn’t Working for You",
+            "summary": "This is peak shopping season—and shoppers have been relying heavily on AI agents to find and score the best deals. According to the cloud-software company Salesforce, of the record $352 billion that shoppers spent globally during Cyber Week, nearly $1 of every $4 was on items recommended by AI—either via branded retail agents such as Walmart’s Sparky or third-party tools such as ChatGPT or Meta’s Muse. The commerce platform Shopify has duly declared this “the first holiday season of the agentic era.” When AI companies aren’t warning of mass extinction, they are promising a future in which hyper-smart assistants live in our pocket and handle all of the drudgeries of life: checking into flights, filing medical paperwork, organizing our cluttered inboxes, figuring out what we should buy.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 9.8,
+              "relevance": 6.5,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261228-9",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-25",
+            "headline": "The Misunderstood Story of Two of America’s Most Famous Songs",
+            "summary": "I rving Berlin’s “God Bless America” and Woody Guthrie’s “This Land Is Your Land” have long been grade-school standbys. Children learn them as patriotic anthems that can be sung anywhere: at parades, Fourth of July celebrations, civil-rights demonstrations, labor protests, campaign rallies, and presidential inaugurations, and in moments of national mourning. These songs are also staples of TV ads and seventh-inning stretches.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 7.4
+            }
+          },
+          {
+            "id": "culture-voices-20261228-11",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-28",
+            "headline": "The Strange Case of the First Amendment’s Press Clause",
+            "summary": "President Trump makes no effort to hide his disdain for America’s free press. Since retaking office almost two years ago, he has denied disfavored news outlets access to the White House, Air Force One, and the Pentagon. His Justice Department has authorized the search of a journalist’s home and the seizure of her electronic devices.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/press-clause-first-amendment/689885/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9.2,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "culture-voices-20261228-10",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-24",
+            "headline": "Trump’s Time Tax",
+            "summary": "The Trump administration has signed a deal to sell the American Red Cross headquarters, which spans an entire block across the street from the White House, to Donald Trump’s presidential-library foundation. The potential sale of the federally owned property was not advertised, and there were no other bidders. The grand, century-old building went to the foundation run by Trump’s son for $25 million, though it is valued at more than $100 million.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6.5,
+              "relevance": 6.5,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "culture-voices-20261228-15",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-28",
+            "headline": "Trump Is No Jack Kennedy",
+            "summary": "The United States bombed Cuban military and naval sites overnight. I heard the news just as I was preparing to visit the John F. Kennedy Library in Boston.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/trump-jfk-cuba/689984/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          }
+        ]
+      }
+    }
+  }
+}
