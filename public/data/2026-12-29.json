@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-29",
+  "label": "Today",
+  "lastUpdated": "2026-12-29T14:11:22.907Z",
+  "agentLog": [
+    {
+      "timestamp": "14:10:06",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 6df4cb8: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:10:06",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:10:18",
+      "module": "SCOUT",
+      "message": "Scouted 90 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:10:18",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:10:18",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 60 off-beat/redundant wires. 30 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:10:18",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:10:18",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:11:22",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 26 items (11 via LLM, 15 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 10907. Est cost: $0.00216. Guard refused 6 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:11:22",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:11:22",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (26 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "14:11:22",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-29 live (26 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261229-13",
+            "source": "TechCrunch AI",
+            "date": "2026-12-28",
+            "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+            "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.6
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261229-7",
+            "source": "arXiv Preprint",
+            "date": "2026-12-28",
+            "headline": "Saved LLM reinforcement learning checkpoints can unscramble actual rewarded responses",
+            "summary": "Copies of language models saved during reinforcement learning retain a record of training weight changes that reveals what was actually rewarded. This allows outsiders to verify training logs, as weight residuals and checkpoints can expose falsified logs and hidden behavioral rules.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.45376v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261229-9",
+            "source": "arXiv Preprint",
+            "date": "2026-12-28",
+            "headline": "Universal Hamiltonian Flow Maps Accelerate Molecular Dynamics Simulations",
+            "summary": "Researchers have developed universal Hamiltonian flow maps (UHFMs) trained on static datasets to enable transferable, large-timestep molecular propagators without generating reference trajectories. The model achieves 27x higher throughput than state-of-the-art machine-learned force fields while reproducing conformational populations and capturing complex biomolecular processes like protein-ligand dissociation. By varying the timestep, the approach allows simulations to automatically adjust speed across metastable states and detailed molecular events.",
+            "tag": "RESEARCH",
+            "url": "http://arxiv.org/abs/2612.45361v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "ai-venture-research-20261229-14",
+            "source": "arXiv Preprint",
+            "date": "2026-12-28",
+            "headline": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+            "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.45357v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.5
+            }
+          },
+          {
+            "id": "ai-venture-research-20261229-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-28",
+            "headline": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+            "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.45385v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261229-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-28",
+            "headline": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+            "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoints (270M-8B) on three English benchmarks with 300 questions, and five of them on 600 further questions, we find that most of the measured gain is acceptance, which rises by 38.37 points against 7.84 for accuracy.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.45380v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261229-15",
+            "source": "The Verge AI",
+            "date": "2026-12-28",
+            "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+            "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261229-18",
+            "source": "The Verge AI",
+            "date": "2026-12-29",
+            "headline": "Anthropic removes Claude feature that silently scanned your devices",
+            "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261229-19",
+            "source": "The Verge AI",
+            "date": "2026-12-24",
+            "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+            "summary": "An unredacted filing in the One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261229-21",
+            "source": "The Verge AI",
+            "date": "2026-12-28",
+            "headline": "The AI race to where?",
+            "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261229-22",
+            "source": "The Verge AI",
+            "date": "2026-12-25",
+            "headline": "Jensen Huang and the dark side of the founder myth",
+            "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [
+          {
+            "id": "politics-regulatory-20261229-2",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC and States Sue Roblox Over Child Safety and Privacy Violations",
+            "summary": "The Federal Trade Commission alongside Pennsylvania and Utah have filed a lawsuit against Roblox and its CEO. The complaint alleges the platform failed to protect young users from online predators, deceived users regarding safety and control features, and violated children's privacy laws.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 8.1
+            }
+          },
+          {
+            "id": "politics-regulatory-20261229-1",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC warns four companies regarding potential children's privacy law violations",
+            "summary": "The Federal Trade Commission sent warning letters to four operators of child-directed apps and websites. The letters caution that their data collection and use practices, specifically regarding persistent identifiers, may violate the Children's Online Privacy Protection Rule.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          },
+          {
+            "id": "politics-regulatory-20261229-3",
+            "source": "FTC Press",
+            "date": "2026-12-22",
+            "headline": "FTC Approves Order Preserving Competition in Wound Care Market",
+            "summary": "The Federal Trade Commission approved a proposed order requiring MiMedx Group Inc. to relinquish exclusive distribution rights for a specialized surgical wound care product. This action precedes its acquisition of Sanara MedTech Inc., addressing allegations that the deal could reduce the availability of competing surgical hydrolyzed collagen products.",
+            "tag": "REGULATORY",
+            "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "regulatory",
+            "scores": {
+              "authority": 9.7,
+              "corroboration": 9.2,
+              "novelty": 7.8,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 8
+            }
+          }
+        ],
+        "global": [],
+        "voices": []
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261229-5",
+            "source": "MarketWatch Top",
+            "date": "2026-12-29",
+            "headline": "Weak U.S. Treasury Auctions Drive Global Bond Markets Lower",
+            "summary": "Bond markets face a difficult year driven by surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures. These factors are currently pushing global bond markets lower.",
+            "tag": "MARKETS",
+            "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 6.8
+            }
+          },
+          {
+            "id": "markets-macro-20261229-25",
+            "source": "MarketWatch Top",
+            "date": "2026-12-29",
+            "headline": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+            "summary": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261229-10",
+            "source": "ScienceDaily",
+            "date": "2026-12-28",
+            "headline": "Scientists discover strange one-dimensional quantum magnetism in sodium superoxide",
+            "summary": "Researchers found that sodium superoxide exhibits a strange form of quantum magnetism operating in just one dimension. When cooled to extremely low temperatures, neighboring electron spins pair up, causing the material to enter an unusual nonmagnetic state.",
+            "tag": "PHYSICS",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261229-8",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "Sealed Apollo 17 moon rocks reveal mysterious sulfur signature",
+            "summary": "Scientists analyzing lunar samples sealed since 1972 have discovered a mysterious sulfur signature unlike anything found on Earth. This finding could potentially reveal evidence of the Moon's ancient atmosphere or preserve chemical traces from the planetary collision that formed it.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.2,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261229-11",
+            "source": "ScienceDaily",
+            "date": "2026-12-22",
+            "headline": "Contagious cancer spreading directly between catfish discovered by scientists",
+            "summary": "Scientists have discovered a bizarre contagious cancer in catfish where living tumor cells act as infectious parasites. This disease may have existed for centuries, indicating that contagious cancers could be more common in nature than previously understood.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7
+            }
+          },
+          {
+            "id": "science-frontier-20261229-12",
+            "source": "ScienceDaily",
+            "date": "2026-12-28",
+            "headline": "Strange distortions in cosmic light could unmask dark matter",
+            "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+            "tag": "SCIENCE",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261229-26",
+            "source": "Phys.org",
+            "date": "2026-12-29",
+            "headline": "Alien rings could be brighter than their own planets",
+            "summary": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a plethora of scientific opportunities. These include using HWO to identify exomoons and exorings, as discussed in two studies published in July 2024 and May 2026, titled \"Exomoons and Exorings with the Habitable Worlds Observatory.",
+            "tag": "AEROSPACE",
+            "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.4
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261229-20",
+            "source": "Wired Culture",
+            "date": "2026-12-22",
+            "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+            "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+            "tag": "REPORT",
+            "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8.1,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.2
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261229-4",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-29",
+            "headline": "The Island That Beckons to Cranks and Scientists Alike",
+            "summary": "Rapa Nui, or Easter Island, remains a remote and isolated destination that attracts both serious scientists and theorists attempting to decode its history of nearly 900 stone statues known as moai. Scholars fiercely debate whether the island's societal transformation and deforestation resulted from internal ecocide or external pressures like European contact and introduced species. Despite the loss of much of its original culture and population collapse following European arrival, modern reconstructions like Ahu Tongariki highlight collaborative efforts to restore the island's monuments.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/easter-island-collapse-mystery/689925/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 8.5,
+              "total": 7.5
+            }
+          },
+          {
+            "id": "culture-voices-20261229-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-28",
+            "headline": "The Strange Case of the First Amendment’s Press Clause",
+            "summary": "The Trump administration has taken numerous actions against at least a dozen news organizations, yet lawyers and courts frequently avoid invoking the First Amendment's press clause due to decades of judicial skepticism. This legal avoidance leaves crucial activities like newsgathering unprotected under federal law, while legislative shields like the PRESS Act have stalled. Legal advocates argue the press clause must be actively mobilized to protect the public's right to information.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/press-clause-first-amendment/689885/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 2.4,
+              "magnitude": 9.2,
+              "relevance": 9.2,
+              "total": 7.2
+            }
+          },
+          {
+            "id": "culture-voices-20261229-16",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-28",
+            "headline": "Why Did Trump Strike Cuba Now?",
+            "summary": "Sign up for Inside the Trump Presidency , a newsletter featuring coverage of the second Trump term. Overnight, the United States destroyed four warehouses in Cuba . This might not seem like much, but it is an act of war and represents the first open U.S.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          },
+          {
+            "id": "culture-voices-20261229-17",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-28",
+            "headline": "Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+            "summary": "This article was featured in the One Story to Read Today newsletter. The United States bombed Cuban military and naval sites overnight. I heard the news just as I was preparing to visit the John F.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/trump-jfk-cuba/689984/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.4
+            }
+          }
+        ]
+      }
+    }
+  }
+}
