@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-30",
+  "label": "Today",
+  "lastUpdated": "2026-12-30T13:21:15.230Z",
+  "agentLog": [
+    {
+      "timestamp": "13:20:17",
+      "module": "SCOUT",
+      "message": "Pipeline active on commit 4563a15: \"chore(data): auto-publish daily briefing [2026-12-\"",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:20:17",
+      "module": "SCOUT",
+      "message": "Initializing ingestion pipeline across 5 beats (strict 7-day recency filter).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:20:21",
+      "module": "SCOUT",
+      "message": "Scouted 96 candidate signals across 5 beats (all within 7-day window).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:20:21",
+      "module": "RANK",
+      "message": "Initiating deduplication & 4-factor scoring heuristics (discriminating deals vs administrative noise).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:20:21",
+      "module": "RANK",
+      "message": "Deduplication & relevance floor dropped 62 off-beat/redundant wires. 34 candidates evaluated.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:20:21",
+      "module": "SYNTH",
+      "message": "Selecting candidates clearing quality floor for synthesis.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:20:22",
+      "module": "SYNTH",
+      "message": "Verified curated models: gemini-3.6-flash, gemini-3.5-flash, gemini-3.5-flash-lite.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:21:15",
+      "module": "SYNTH",
+      "message": "Synthesis complete for 27 items (5 via LLM, 22 via deterministic synthesis; top 15 LLM quota applied, 0 dropped for thin context). Tokens: 9837. Est cost: $0.00175. Guard refused 9 model field(s).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:21:15",
+      "module": "EDITOR",
+      "message": "Computing composite 5-factor scores and executing non-destructive edition merge.",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:21:15",
+      "module": "EDITOR",
+      "message": "Enforced strict 5-item column quotas across all beats (27 total dispatches).",
+      "status": "ok"
+    },
+    {
+      "timestamp": "13:21:15",
+      "module": "PUBLISH",
+      "message": "Artifacts committed to /public/data/. Edition 2026-12-30 live (27 dispatches).",
+      "status": "ok"
+    }
+  ],
+  "beats": {
+    "ai-venture": {
+      "columns": {
+        "venture": [
+          {
+            "id": "ai-venture-venture-20261230-10",
+            "source": "TechCrunch AI",
+            "date": "2026-12-28",
+            "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+            "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261230-11",
+            "source": "TechCrunch AI",
+            "date": "2026-12-29",
+            "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+            "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261230-12",
+            "source": "TechCrunch AI",
+            "date": "2026-12-29",
+            "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+            "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261230-13",
+            "source": "TechCrunch AI",
+            "date": "2026-12-29",
+            "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+            "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-venture-20261230-16",
+            "source": "TechCrunch AI",
+            "date": "2026-12-29",
+            "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+            "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+            "tag": "VENTURE",
+            "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "venture",
+            "scores": {
+              "authority": 7.8,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.1
+            }
+          }
+        ],
+        "research": [
+          {
+            "id": "ai-venture-research-20261230-3",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "WoRV-0 achieves 93.1% success on RoboMME using simulation training",
+            "summary": "Researchers introduced WoRV-0, a compact 9B vision-language model trained on 26K simulated demonstrations to perform native robot control with memory and reasoning. After 401 H200 GPU-hours of training, the model achieves a 93.1% success rate on RoboMME and utilizes Adaptive Keypose for action representation.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.47164v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 9.4,
+              "relevance": 9.5,
+              "total": 7.9
+            }
+          },
+          {
+            "id": "ai-venture-research-20261230-17",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Toner: Improving Muon and AdamW with Input Geometry",
+            "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights.",
+            "tag": "ARCHITECTURE",
+            "url": "http://arxiv.org/abs/2612.47176v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261230-18",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+            "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.47170v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261230-19",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+            "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.47169v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          },
+          {
+            "id": "ai-venture-research-20261230-20",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Trojan Workers in Decentralized LLM Inference",
+            "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers.",
+            "tag": "BENCHMARK",
+            "url": "http://arxiv.org/abs/2612.47153v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "research",
+            "scores": {
+              "authority": 8.5,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 6
+            }
+          }
+        ],
+        "titans": [
+          {
+            "id": "ai-venture-titans-20261230-7",
+            "source": "The Verge AI",
+            "date": "2026-12-30",
+            "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+            "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […].",
+            "tag": "PARTNERSHIP",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 6,
+              "relevance": 9.5,
+              "total": 6.9
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261230-14",
+            "source": "The Verge AI",
+            "date": "2026-12-29",
+            "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+            "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards.",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          },
+          {
+            "id": "ai-venture-titans-20261230-15",
+            "source": "The Verge AI",
+            "date": "2026-12-29",
+            "headline": "Anthropic removes Claude feature that silently scanned your devices",
+            "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […].",
+            "tag": "TITANS",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "ai-venture",
+            "column": "titans",
+            "scores": {
+              "authority": 7.7,
+              "corroboration": 6.5,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.3
+            }
+          }
+        ]
+      }
+    },
+    "politics": {
+      "columns": {
+        "regulatory": [],
+        "global": [],
+        "voices": [
+          {
+            "id": "politics-voices-20261230-26",
+            "source": "Foreign Policy",
+            "date": "2026-12-30",
+            "headline": "Our Most Read Stories of 2026",
+            "summary": "In a turbulent year, readers kept returning to analysis of the United States’ changing global role.",
+            "tag": "POLICY",
+            "url": "https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "politics",
+            "column": "voices",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.6
+            }
+          }
+        ]
+      }
+    },
+    "markets": {
+      "columns": {
+        "macro": [
+          {
+            "id": "markets-macro-20261230-22",
+            "source": "MarketWatch Top",
+            "date": "2026-12-30",
+            "headline": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+            "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+            "tag": "EQUITIES",
+            "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 5.9
+            }
+          },
+          {
+            "id": "markets-macro-20261230-25",
+            "source": "MarketWatch Top",
+            "date": "2026-12-30",
+            "headline": "The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.",
+            "summary": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
+            "tag": "MACRO",
+            "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "markets",
+            "column": "macro",
+            "scores": {
+              "authority": 8.4,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ],
+        "company-moves": [],
+        "analysts": []
+      }
+    },
+    "science": {
+      "columns": {
+        "frontier": [
+          {
+            "id": "science-frontier-20261230-8",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes",
+            "summary": "Matrix-product (MP) codes have been widely used in the construction of various types of quantum error-correcting codes (QECCs). A fundamental result in the theory of MP codes, due to Ozbudak and Stichtenoth, states that for any $N\\times M$ matrix $A$ over $\\mathbb{F}_q$ with rank $N$, the minimum distance $d_{\\mathcal{C}(A)}$ of the MP code $\\mathcal{C}(A):=[\\mathcal{C}_1,\\ldots,\\mathcal{C}_N]\\cdot A$ satisfies $d_{\\mathcal{C}(A)}\\geq\\min\\{D_{i}(A)d_{i}\\mid 1\\leq i\\leq N\\}$, where $D_{i}(A)$ denotes the minimum distance of the linear code on $\\mathbb{F}_{q}^{M}$ generated by the first $i$ rows of $A$, and $d_i$ denotes the minimum distance of the constituent code $\\mathcal{C}_i$ for $1\\leq i\\leq N$. In this paper, we provide the first exact characterization of the conditions under which the minimum distance lower bound for MP codes is attained or strictly exceeded.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.47182v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261230-9",
+            "source": "ScienceDaily",
+            "date": "2026-12-28",
+            "headline": "Scientists discover a strange form of magnetism that exists in just one dimension",
+            "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+            "tag": "PHYSICS",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 7.5,
+              "corroboration": 9.2,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 6.6
+            }
+          },
+          {
+            "id": "science-frontier-20261230-21",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",
+            "summary": "Real-time evolution $e^{-iHT}$ and imaginary-time evolution $e^{-KT}$ each admit efficient quantum algorithms. Can a single circuit simulate $e^{-(iH+K)T}$ while retaining their individual query complexities when $H$ and $K$ do not commute? Low and Somma [arXiv:2508.19238] posed whether a linear combination of Hamiltonian simulations can achieve a square-root dependence on the dissipation scale given square-root access to $K$.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.47144v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 8.8,
+              "total": 6
+            }
+          },
+          {
+            "id": "science-frontier-20261230-23",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+            "summary": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. These changes heavily penalize classical multireference solvers but add no qubits under standard fermion-to-qubit mappings such as Jordan-Wigner.",
+            "tag": "BIOTECH",
+            "url": "http://arxiv.org/abs/2612.47183v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          },
+          {
+            "id": "science-frontier-20261230-24",
+            "source": "arXiv Preprint",
+            "date": "2026-12-29",
+            "headline": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost",
+            "summary": "In this work, we combine symmetry projection with quantum phase estimation (QPE) and its iterative version (IQPE) to estimate the ground-state energies of many-body systems. The projection algorithm was originally formulated for spin systems. Here, we extend it to fermionic systems, where both spin and charge degrees of freedom need to be considered.",
+            "tag": "PHYSICS",
+            "url": "http://arxiv.org/abs/2612.47138v1",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "science",
+            "column": "frontier",
+            "scores": {
+              "authority": 8.6,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 5.8
+            }
+          }
+        ]
+      }
+    },
+    "culture": {
+      "columns": {
+        "industry": [
+          {
+            "id": "culture-industry-20261230-27",
+            "source": "Ars Technica",
+            "date": "2026-12-30",
+            "headline": "Smart gadget vendors made dumb devices feel smart in 2026",
+            "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+            "tag": "REPORT",
+            "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "industry",
+            "scores": {
+              "authority": 8,
+              "corroboration": 3,
+              "novelty": 5.2,
+              "magnitude": 4.2,
+              "relevance": 6.5,
+              "total": 5.5
+            }
+          }
+        ],
+        "voices": [
+          {
+            "id": "culture-voices-20261230-2",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-29",
+            "headline": "Trump’s Motives in Cuba Are Obviously Suspect",
+            "summary": "President Trump launched a military attack on Cuba despite acknowledging the absence of an imminent threat or formal authorization from Congress. Analysts and reports highlight a pattern of military actions and domestic policies that consistently fail to achieve public goals while benefiting insiders and the president's family.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 8.2,
+              "relevance": 9,
+              "total": 8.4
+            }
+          },
+          {
+            "id": "culture-voices-20261230-1",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-30",
+            "headline": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+            "summary": "While lacking the acute markers of developing-world financial collapses due to the dollar's status as the global reserve currency, the U.S. faces a chronic debt crisis resembling gradual plaque buildup. Surpassing $40 trillion in debt, the country's rising interest payments will slowly strangle public investment as older low-rate bonds are replaced with today's higher rates. Because this deterioration happens at a glacially slow rate, lawmakers face little immediate pressure to address mounting deficits.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 7.8,
+              "magnitude": 9.8,
+              "relevance": 8.5,
+              "total": 8.3
+            }
+          },
+          {
+            "id": "culture-voices-20261230-5",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-29",
+            "headline": "A Partly Convincing Rationale for the Cuba Attack",
+            "summary": "The United States launched an attack on Havana following concerns that Cuba was developing drone technology that could threaten American ships and shipping lanes. Donald Trump justified the strike using a renewed version of the Monroe Doctrine, aimed at preventing hostile regimes from positioning affordable drone and missile weapons within striking distance of the U.S. While the attack is illegal under the UN Charter, supporters argue it preempts Cuba from becoming a regional maritime pest similar to the Houthis.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/partly-convincing-rationale-cuba-attack/689990/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 7.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9,
+              "total": 7.8
+            }
+          },
+          {
+            "id": "culture-voices-20261230-4",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-30",
+            "headline": "Confessions of an AI-Obsessed CEO",
+            "summary": "An AI-obsessed media CEO describes how artificial intelligence is drastically reshaping company workforces, increasing productivity, and automating repetitive tasks at Axios. While embracing AI has driven revenue growth and expanded projects like local journalism, the executive warns of an impending white- and blue-collar job apocalypse without proper regulation.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 9.5,
+              "total": 7.6
+            }
+          },
+          {
+            "id": "culture-voices-20261230-6",
+            "source": "The Atlantic Ideas",
+            "date": "2026-12-29",
+            "headline": "The Island That Beckons to Cranks and Scientists Alike",
+            "summary": "Waiting in line to board the five-hour flight to the Pacific island of Rapa Nui, you can easily spot the returning locals. They’re the ones carrying Dunkin’ Donuts boxes. Rapa Nui, a green dot also known as Easter Island, is defined by its isolation.",
+            "tag": "REPORT",
+            "url": "https://www.theatlantic.com/ideas/2026/12/easter-island-collapse-mystery/689925/?utm_source=feed",
+            "thumbnail": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=80",
+            "beat": "culture",
+            "column": "voices",
+            "scores": {
+              "authority": 8.8,
+              "corroboration": 6.5,
+              "novelty": 9.4,
+              "magnitude": 4.2,
+              "relevance": 7.8,
+              "total": 7.4
+            }
+          }
+        ]
+      }
+    }
+  }
+}
